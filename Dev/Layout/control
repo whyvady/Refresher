@@ -1,0 +1,9 @@
+Package: com.refresher.layoutprobe
+Name: Layout Probe
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Read-only dump of SpringBoard icon layout
+Maintainer: Refresher
+Author: Refresher
+Section: Tweaks
+Depends: mobilesubstrate
