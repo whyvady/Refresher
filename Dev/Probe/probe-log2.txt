@@ -1,0 +1,1364 @@
+loaded in SpringBoard, trace=1
+
+[TRACE] DOCK UIView 0x101560ef0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 bg=UIExtendedGrayColorSpace 0 0
+   path: SBFloatingDockView > UIView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100acc704 SpringBoard + 6031108
+   bt 5   SpringBoard                         0x00000001009589cc SpringBoard + 4508108
+   bt 6   UIKitCore                           0x00000001df986224 <redacted> + 1012
+   bt 7   SpringBoard                         0x0000000100554014 SpringBoard + 294932
+   bt 8   SpringBoard                         0x000000010057d39c SpringBoard + 463772
+   bt 9   SpringBoard                         0x0000000100958e10 SpringBoard + 4509200
+   bt 10  SpringBoard                         0x0000000100958fa0 SpringBoard + 4509600
+   bt 11  SpringBoard                         0x00000001009dd2cc SpringBoard + 5051084
+
+[TRACE] DOCK SBFloatingDockPlatterView 0x10113b5e0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=1 axId=dock-platter-view
+   path: SBFloatingDockView > SBFloatingDockPlatterView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100acc794 SpringBoard + 6031252
+   bt 5   SpringBoard                         0x00000001009589cc SpringBoard + 4508108
+   bt 6   UIKitCore                           0x00000001df986224 <redacted> + 1012
+   bt 7   SpringBoard                         0x0000000100554014 SpringBoard + 294932
+   bt 8   SpringBoard                         0x000000010057d39c SpringBoard + 463772
+   bt 9   SpringBoard                         0x0000000100958e10 SpringBoard + 4509200
+   bt 10  SpringBoard                         0x0000000100958fa0 SpringBoard + 4509600
+   bt 11  SpringBoard                         0x00000001009dd2cc SpringBoard + 5051084
+
+[TRACE] DOCK UIView 0x1011511d0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 bg=UIExtendedGrayColorSpace 0 0.1
+   path: SBFloatingDockView > SBFloatingDockPlatterView > UIView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100acc844 SpringBoard + 6031428
+   bt 5   SpringBoard                         0x00000001009589cc SpringBoard + 4508108
+   bt 6   UIKitCore                           0x00000001df986224 <redacted> + 1012
+   bt 7   SpringBoard                         0x0000000100554014 SpringBoard + 294932
+   bt 8   SpringBoard                         0x000000010057d39c SpringBoard + 463772
+   bt 9   SpringBoard                         0x0000000100958e10 SpringBoard + 4509200
+   bt 10  SpringBoard                         0x0000000100958fa0 SpringBoard + 4509600
+   bt 11  SpringBoard                         0x00000001009dd2cc SpringBoard + 5051084
+
+[TRACE] DOCK SBFloatingDockView 0x101560cb0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=2 axId=Multitasking Dock
+   path: SBFTouchPassThroughView > SBFloatingDockView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x00000001009589fc SpringBoard + 4508156
+   bt 5   UIKitCore                           0x00000001df986224 <redacted> + 1012
+   bt 6   SpringBoard                         0x0000000100554014 SpringBoard + 294932
+   bt 7   SpringBoard                         0x000000010057d39c SpringBoard + 463772
+   bt 8   SpringBoard                         0x0000000100958e10 SpringBoard + 4509200
+   bt 9   SpringBoard                         0x0000000100958fa0 SpringBoard + 4509600
+   bt 10  SpringBoard                         0x00000001009dd2cc SpringBoard + 5051084
+   bt 11  UIKitCore                           0x00000001df986224 <redacted> + 1012
+
+[TRACE] DOCK SBIconView 0x1011525a0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=2
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x0000000100958a0c SpringBoard + 4508172
+   bt 11  UIKitCore                           0x00000001df986224 <redacted> + 1012
+
+[TRACE] DOCK SBIconView 0x101157300 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=2
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x0000000100958a0c SpringBoard + 4508172
+   bt 11  UIKitCore                           0x00000001df986224 <redacted> + 1012
+
+[TRACE] KEYWORD SBIconBadgeView 0x10156a6e0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=1
+   path: SBIconView > SBIconBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x00000001005fba4c SpringBoard + 981580
+   bt 5   SpringBoard                         0x00000001005c0284 SpringBoard + 737924
+   bt 6   SpringBoard                         0x00000001005befac SpringBoard + 733100
+   bt 7   SpringBoard                         0x00000001005f6d60 SpringBoard + 961888
+   bt 8   SpringBoard                         0x0000000100555cd8 SpringBoard + 302296
+   bt 9   SpringBoard                         0x0000000100796d78 SpringBoard + 2665848
+   bt 10  CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 11  SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+
+[TRACE] KEYWORD SBIconBadgeView 0x10156a6e0 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+   path: SBIconView > SBIconBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x00000001005fba4c SpringBoard + 981580
+   bt 5   SpringBoard                         0x00000001005c0284 SpringBoard + 737924
+   bt 6   SpringBoard                         0x00000001005befac SpringBoard + 733100
+   bt 7   SpringBoard                         0x00000001005f6d60 SpringBoard + 961888
+   bt 8   SpringBoard                         0x0000000100555cd8 SpringBoard + 302296
+   bt 9   SpringBoard                         0x0000000100796dc8 SpringBoard + 2665928
+   bt 10  CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 11  SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+
+[TRACE] DOCK SBIconView 0x10115a4b0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=3
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x0000000100958a0c SpringBoard + 4508172
+   bt 11  UIKitCore                           0x00000001df986224 <redacted> + 1012
+
+[TRACE] DOCK SBIconView 0x10115e580 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=2
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x0000000100958a0c SpringBoard + 4508172
+   bt 11  UIKitCore                           0x00000001df986224 <redacted> + 1012
+
+[TRACE] DOCK SBFloatingDockIconListView 0x1011520c0 frame={{0, 0}, {768, 124}} hidden=0 alpha=1.00 sublayers=4 axId=user icon list view
+   path: SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100acc984 SpringBoard + 6031748
+   bt 5   SpringBoard                         0x00000001009594c4 SpringBoard + 4510916
+   bt 6   SpringBoard                         0x0000000100958a0c SpringBoard + 4508172
+   bt 7   UIKitCore                           0x00000001df986224 <redacted> + 1012
+   bt 8   SpringBoard                         0x0000000100554014 SpringBoard + 294932
+   bt 9   SpringBoard                         0x000000010057d39c SpringBoard + 463772
+   bt 10  SpringBoard                         0x0000000100958e10 SpringBoard + 4509200
+   bt 11  SpringBoard                         0x0000000100958fa0 SpringBoard + 4509600
+
+[TRACE] KEYWORD SBDockSuggestionsIconListView 0x10115f4e0 frame={{0, 0}, {768, 124}} hidden=0 alpha=1.00 axId=Recent icon list view
+   path: SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBDockSuggestionsIconListView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100acca4c SpringBoard + 6031948
+   bt 5   SpringBoard                         0x0000000100958a54 SpringBoard + 4508244
+   bt 6   UIKitCore                           0x00000001df986224 <redacted> + 1012
+   bt 7   SpringBoard                         0x0000000100554014 SpringBoard + 294932
+   bt 8   SpringBoard                         0x000000010057d39c SpringBoard + 463772
+   bt 9   SpringBoard                         0x0000000100958e10 SpringBoard + 4509200
+   bt 10  SpringBoard                         0x0000000100958fa0 SpringBoard + 4509600
+   bt 11  SpringBoard                         0x00000001009dd2cc SpringBoard + 5051084
+
+[TRACE] DOCK UIVisualEffectView 0x10153ea50 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=2
+   path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > _UIBackdropView > UIVisualEffectView
+   bt 2   UIKitCore                           0x00000001e03b20a0 <redacted> + 888
+   bt 3   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 4   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 5   refresher.dylib                     0x00000001017bfd40 _ZL11RFDockApplyP6UIView + 1208
+   bt 6   refresher.dylib                     0x00000001017c03ac _ZL65_logos_method$DockStyle$SBFloatingDockPlatterView$didMoveToWindowP25SBFloatingDockPlatterViewP13objc_selector + 48
+   bt 7   UIKitCore                           0x00000001e03be760 <redacted> + 1604
+   bt 8   UIKitCore                           0x00000001e03be3b4 <redacted> + 664
+   bt 9   UIKitCore                           0x00000001e03be3b4 <redacted> + 664
+   bt 10  UIKitCore                           0x00000001e03be3b4 <redacted> + 664
+   bt 11  UIKitCore                           0x00000001e03be3b4 <redacted> + 664
+
+[TRACE] KEYWORD MediaControlsTimeControl 0x101575cb0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=7
+   path: MediaControlsContainerView > UIVisualEffectView > _UIVisualEffectContentView > MediaControlsTimeControl
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   MediaControls                       0x00000001d8acef98 <redacted> + 436
+   bt 5   MediaControls                       0x00000001d8a983ac <redacted> + 132
+   bt 6   MediaControls                       0x00000001d8a9e804 <redacted> + 304
+   bt 7   MediaControls                       0x00000001d8a9f024 <redacted> + 88
+   bt 8   SpringBoard                         0x0000000100aec054 SpringBoard + 6160468
+   bt 9   SpringBoard                         0x0000000100a69110 SpringBoard + 5624080
+   bt 10  SpringBoard                         0x00000001007ee4f4 SpringBoard + 3024116
+   bt 11  SpringBoard                         0x0000000100a4b1a8 SpringBoard + 5501352
+
+[TRACE] DOCK SBIconView 0x115f73c20 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBIconView 0x115f74bd0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] KEYWORD SBIconParallaxBadgeView 0x117b33970 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=1
+   path: SBIconView > SBIconParallaxBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x00000001005fba4c SpringBoard + 981580
+   bt 5   SpringBoard                         0x00000001005c0284 SpringBoard + 737924
+   bt 6   SpringBoard                         0x00000001005befac SpringBoard + 733100
+   bt 7   SpringBoard                         0x00000001005f6d60 SpringBoard + 961888
+   bt 8   SpringBoard                         0x0000000100555cd8 SpringBoard + 302296
+   bt 9   SpringBoard                         0x0000000100796d78 SpringBoard + 2665848
+   bt 10  CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 11  SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+
+[TRACE] KEYWORD SBIconParallaxBadgeView 0x117b33970 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+   path: UIView > SBIconParallaxBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x000000010090af04 SpringBoard + 4189956
+   bt 5   UIKitCore                           0x00000001e03b98f0 <redacted> + 104
+   bt 6   SpringBoard                         0x00000001005e31fc SpringBoard + 881148
+   bt 7   SpringBoard                         0x000000010095a280 SpringBoard + 4514432
+   bt 8   SpringBoard                         0x00000001005c0df8 SpringBoard + 740856
+   bt 9   SpringBoard                         0x00000001005f6d74 SpringBoard + 961908
+   bt 10  SpringBoard                         0x0000000100555cd8 SpringBoard + 302296
+   bt 11  SpringBoard                         0x0000000100796d78 SpringBoard + 2665848
+
+[TRACE] DOCK SBIconView 0x115f6a3b0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBIconView 0x117b33510 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBFloatingDockIconListView 0x115f73740 frame={{0, 0}, {768, 124}} hidden=0 alpha=1.00 sublayers=4 axId=user icon list view
+   path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100acc984 SpringBoard + 6031748
+   bt 5   SpringBoard                         0x00000001009594c4 SpringBoard + 4510916
+   bt 6   SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 7   SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+   bt 8   CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+   bt 9   CoreFoundation                      0x00000001b3a4b1e8 <redacted> + 64
+   bt 10  CoreFoundation                      0x00000001b3a4a6dc <redacted> + 392
+   bt 11  CoreFoundation                      0x00000001b3a4a388 <redacted> + 96
+
+[TRACE] DOCK SBIconView 0x117b35a80 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBIconView 0x115f6d770 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBIconView 0x115f6e290 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=2
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] KEYWORD SBIconParallaxBadgeView 0x115f6f2c0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=1
+   path: SBIconView > SBIconParallaxBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x00000001005fba4c SpringBoard + 981580
+   bt 5   SpringBoard                         0x00000001005c0284 SpringBoard + 737924
+   bt 6   SpringBoard                         0x00000001005befac SpringBoard + 733100
+   bt 7   SpringBoard                         0x00000001005f6d60 SpringBoard + 961888
+   bt 8   SpringBoard                         0x0000000100555cd8 SpringBoard + 302296
+   bt 9   SpringBoard                         0x0000000100796d78 SpringBoard + 2665848
+   bt 10  CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 11  SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+
+[TRACE] KEYWORD SBIconParallaxBadgeView 0x115f6f2c0 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+   path: UIView > SBIconParallaxBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x000000010090af04 SpringBoard + 4189956
+   bt 5   UIKitCore                           0x00000001e03b98f0 <redacted> + 104
+   bt 6   SpringBoard                         0x00000001005e31fc SpringBoard + 881148
+   bt 7   SpringBoard                         0x000000010095a280 SpringBoard + 4514432
+   bt 8   SpringBoard                         0x00000001005c0df8 SpringBoard + 740856
+   bt 9   SpringBoard                         0x00000001005f6d74 SpringBoard + 961908
+   bt 10  SpringBoard                         0x0000000100555cd8 SpringBoard + 302296
+   bt 11  SpringBoard                         0x0000000100796d78 SpringBoard + 2665848
+
+[TRACE] DOCK SBIconView 0x117b2b550 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBIconView 0x117b2c4b0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=2
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBIconView 0x115f6e9a0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=2
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBIconView 0x115f70340 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=2
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBIconView 0x115f71340 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=2
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBIconView 0x115f58140 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=2
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBIconView 0x115f585c0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=2
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+
+[TRACE] DOCK SBFloatingDockIconListView 0x115f6d490 frame={{0, 0}, {768, 124}} hidden=0 alpha=1.00 sublayers=10 axId=user icon list view
+   path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100acc984 SpringBoard + 6031748
+   bt 5   SpringBoard                         0x00000001009594c4 SpringBoard + 4510916
+   bt 6   SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 7   SpringBoard                         0x0000000100959bcc SpringBoard + 4512716
+   bt 8   CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+   bt 9   CoreFoundation                      0x00000001b3a4b1e8 <redacted> + 64
+   bt 10  CoreFoundation                      0x00000001b3a4a6dc <redacted> + 392
+   bt 11  CoreFoundation                      0x00000001b3a4a388 <redacted> + 96
+
+[TRACE] DOCK SBIconView 0x115f18b80 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+
+[TRACE] DOCK SBIconView 0x115f19810 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+
+[TRACE] DOCK SBIconView 0x117b2fef0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+
+[TRACE] KEYWORD SBIconParallaxBadgeView 0x115f5b410 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=1
+   path: SBIconView > SBIconParallaxBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x00000001005fba4c SpringBoard + 981580
+   bt 5   SpringBoard                         0x00000001005c0284 SpringBoard + 737924
+   bt 6   SpringBoard                         0x00000001005befac SpringBoard + 733100
+   bt 7   SpringBoard                         0x00000001005f6d60 SpringBoard + 961888
+   bt 8   SpringBoard                         0x0000000100555cd8 SpringBoard + 302296
+   bt 9   SpringBoard                         0x0000000100796d78 SpringBoard + 2665848
+   bt 10  CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 11  SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+
+[TRACE] KEYWORD SBIconParallaxBadgeView 0x115f5b410 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+   path: UIView > SBIconParallaxBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x000000010090af04 SpringBoard + 4189956
+   bt 5   UIKitCore                           0x00000001e03b98f0 <redacted> + 104
+   bt 6   SpringBoard                         0x00000001005e31fc SpringBoard + 881148
+   bt 7   SpringBoard                         0x000000010095a280 SpringBoard + 4514432
+   bt 8   SpringBoard                         0x00000001005c0df8 SpringBoard + 740856
+   bt 9   SpringBoard                         0x00000001005f6d74 SpringBoard + 961908
+   bt 10  SpringBoard                         0x0000000100555cd8 SpringBoard + 302296
+   bt 11  SpringBoard                         0x0000000100796d78 SpringBoard + 2665848
+
+[TRACE] DOCK SBIconView 0x115f5a0b0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+
+[TRACE] DOCK SBIconView 0x115f5afb0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+
+[TRACE] DOCK SBIconView 0x117b290b0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+
+[TRACE] DOCK SBIconView 0x115f5c740 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+
+[TRACE] DOCK SBIconView 0x115f5da30 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+
+[TRACE] DOCK SBIconView 0x115f5ecb0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+
+[TRACE] DOCK SBIconView 0x115f5fe60 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBFloatingDockIconListView > SBIconView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100796e90 SpringBoard + 2666128
+   bt 5   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 6   SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 7   SpringBoard                         0x0000000100555688 SpringBoard + 300680
+   bt 8   SpringBoard                         0x00000001007254a0 SpringBoard + 2200736
+   bt 9   SpringBoard                         0x0000000100959474 SpringBoard + 4510836
+   bt 10  SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 11  CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+
+[TRACE] DOCK SBFloatingDockIconListView 0x117b2ef40 frame={{0, 0}, {768, 124}} hidden=0 alpha=1.00 sublayers=10 axId=user icon list view
+   path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x0000000100acc984 SpringBoard + 6031748
+   bt 5   SpringBoard                         0x00000001009594c4 SpringBoard + 4510916
+   bt 6   SpringBoard                         0x00000001009595c0 SpringBoard + 4511168
+   bt 7   CoreFoundation                      0x00000001b3a4b21c <redacted> + 20
+   bt 8   CoreFoundation                      0x00000001b3a4b1e8 <redacted> + 64
+   bt 9   CoreFoundation                      0x00000001b3a4a6dc <redacted> + 392
+   bt 10  CoreFoundation                      0x00000001b3a4a388 <redacted> + 96
+   bt 11  CoreFoundation                      0x00000001b39c3c54 <redacted> + 1496
+
+[TRACE] KEYWORD SBClockApplicationIconImageView 0x117b57f80 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=5
+   path: SBIconView > SBClockApplicationIconImageView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x00000001005bf11c SpringBoard + 733468
+   bt 5   SpringBoard                         0x00000001005bef64 SpringBoard + 733028
+   bt 6   SpringBoard                         0x00000001005f6d60 SpringBoard + 961888
+   bt 7   SpringBoard                         0x0000000100555cd8 SpringBoard + 302296
+   bt 8   SpringBoard                         0x0000000100796d78 SpringBoard + 2665848
+   bt 9   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+   bt 10  SpringBoard                         0x00000001005559c0 SpringBoard + 301504
+   bt 11  SpringBoard                         0x0000000100555688 SpringBoard + 300680
+
+[TRACE] DOCK UIImageView 0x117b6eaa0 frame={{31.75, 633}, {0, 0}} hidden=0 alpha=1.00 image=[143x143@2x asset=B08BF61D-5227-4C0C-8A42-299133ED6F43 tmpl=0] hasContents
+   path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > UIImageView
+   bt 2   Foundation                          0x00000001b44554a4 <redacted> + 108
+   bt 3   UIKitCore                           0x00000001e03b1ca8 <redacted> + 788
+   bt 4   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 5   SpringBoard                         0x0000000100559808 SpringBoard + 317448
+   bt 6   refresher.dylib                     0x00000001017c0368 _ZL64_logos_method$DockStyle$SBFloatingDockPlatterView$layoutSubviewsP25SBFloatingDockPlatterViewP13objc_selector + 40
+   bt 7   UIKitCore                           0x00000001e03c7170 <redacted> + 1292
+   bt 8   QuartzCore                          0x00000001b8019c60 <redacted> + 184
+   bt 9   QuartzCore                          0x00000001b801ec08 <redacted> + 332
+   bt 10  QuartzCore                          0x00000001b7f813e4 <redacted> + 348
+   bt 11  QuartzCore                          0x00000001b7faf620 <redacted> + 640
+
+[TRACE] KEYWORD SBIconContinuityBadgeView 0x10113f3f0 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+   path: SBIconView > UIView > SBIconContinuityBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x00000001005fba4c SpringBoard + 981580
+   bt 5   SpringBoard                         0x00000001005c0284 SpringBoard + 737924
+   bt 6   SpringBoard                         0x00000001005e3d08 SpringBoard + 883976
+   bt 7   SpringBoard                         0x0000000100601e08 SpringBoard + 1007112
+   bt 8   SpringBoard                         0x00000001005c0df8 SpringBoard + 740856
+   bt 9   SpringBoard                         0x00000001005f6d74 SpringBoard + 961908
+   bt 10  SpringBoard                         0x0000000100555cd8 SpringBoard + 302296
+   bt 11  SpringBoard                         0x0000000100871638 SpringBoard + 3561016
+
+[TRACE] DOCK SBIconView 0x10113d710 frame={{933.75, 652}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+   path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBDockSuggestionsIconListView > SBIconView
+   bt 2   Foundation                          0x00000001b44554a4 <redacted> + 108
+   bt 3   UIKitCore                           0x00000001e03b1ca8 <redacted> + 788
+   bt 4   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 5   SpringBoard                         0x00000001006003b4 SpringBoard + 1000372
+   bt 6   SpringBoard                         0x0000000100873418 SpringBoard + 3568664
+   bt 7   SpringBoard                         0x00000001008716d4 SpringBoard + 3561172
+   bt 8   SpringBoard                         0x0000000100871550 SpringBoard + 3560784
+   bt 9   SpringBoard                         0x00000001005f2048 SpringBoard + 942152
+   bt 10  SpringBoard                         0x0000000100b00de0 SpringBoard + 6245856
+   bt 11  SpringBoard                         0x0000000100b00a78 SpringBoard + 6244984
+
+[TRACE] DOCK UIImageView 0x115f9e180 frame={{25.5, 646}, {0, 0}} hidden=0 alpha=1.00 image=[127x127@2x asset=DE07979A-C4EA-406A-B9D8-B15569B7F442 tmpl=0] hasContents
+   path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > UIImageView
+   bt 2   Foundation                          0x00000001b44554a4 <redacted> + 108
+   bt 3   UIKitCore                           0x00000001e03b1ca8 <redacted> + 788
+   bt 4   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 5   SpringBoard                         0x000000010082069c SpringBoard + 3229340
+   bt 6   UIKitCore                           0x00000001e03b98f0 <redacted> + 104
+   bt 7   SpringBoard                         0x0000000100559580 SpringBoard + 316800
+   bt 8   refresher.dylib                     0x00000001017c0368 _ZL64_logos_method$DockStyle$SBFloatingDockPlatterView$layoutSubviewsP25SBFloatingDockPlatterViewP13objc_selector + 40
+   bt 9   UIKitCore                           0x00000001e03c7170 <redacted> + 1292
+   bt 10  QuartzCore                          0x00000001b8019c60 <redacted> + 184
+   bt 11  QuartzCore                          0x00000001b801ec08 <redacted> + 332
+
+[TRACE] KEYWORD MediaControlsTimeControl 0x117b8f3b0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=7
+   path: MediaControlsContainerView > UIVisualEffectView > _UIVisualEffectContentView > MediaControlsTimeControl
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   MediaControls                       0x00000001d8acef98 <redacted> + 436
+   bt 5   MediaControls                       0x00000001d8a983ac <redacted> + 132
+   bt 6   MediaControls                       0x00000001d8a9e804 <redacted> + 304
+   bt 7   MediaControls                       0x00000001d8a9f378 <redacted> + 28
+   bt 8   MediaControls                       0x00000001d8aab888 <redacted> + 224
+   bt 9   MediaControls                       0x00000001d8abe128 <redacted> + 92
+   bt 10  MediaControls                       0x00000001d8abacf4 <redacted> + 160
+   bt 11  Foundation                          0x00000001b4513a6c <redacted> + 756
+
+[TRACE] KEYWORD SBIconParallaxBadgeView 0x117b33970 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+   path: SBIconView > SBIconParallaxBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x00000001005e32b4 SpringBoard + 881332
+   bt 5   SpringBoard                         0x00000001005e2d20 SpringBoard + 879904
+   bt 6   SpringBoard                         0x00000001005bf398 SpringBoard + 734104
+   bt 7   SpringBoard                         0x00000001005e2808 SpringBoard + 878600
+   bt 8   SpringBoard                         0x00000001005e27a8 SpringBoard + 878504
+   bt 9   SpringBoard                         0x0000000100917664 SpringBoard + 4240996
+   bt 10  SpringBoard                         0x0000000100916870 SpringBoard + 4237424
+   bt 11  SpringBoard                         0x000000010069c54c SpringBoard + 1639756
+
+[TRACE] KEYWORD SBIconParallaxBadgeView 0x115f6f2c0 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+   path: SBIconView > SBIconParallaxBadgeView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   SpringBoard                         0x00000001005e32b4 SpringBoard + 881332
+   bt 5   SpringBoard                         0x00000001005e2d20 SpringBoard + 879904
+   bt 6   SpringBoard                         0x00000001005bf398 SpringBoard + 734104
+   bt 7   SpringBoard                         0x00000001005e2808 SpringBoard + 878600
+   bt 8   SpringBoard                         0x00000001005e27a8 SpringBoard + 878504
+   bt 9   SpringBoard                         0x0000000100917664 SpringBoard + 4240996
+   bt 10  SpringBoard                         0x0000000100916870 SpringBoard + 4237424
+   bt 11  SpringBoard                         0x000000010069c54c SpringBoard + 1639756
+
+[TRACE] KEYWORD UIStatusBarTimeItemView 0x117bae5c0 frame={{53, 0}, {55, 20}} hidden=0 alpha=0.00 sublayers=1
+   path: UIStatusBarWindow > UIStatusBar > UIStatusBarForegroundView > UIStatusBarTimeItemView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   UIKitCore                           0x00000001e00aebac <redacted> + 412
+   bt 5   UIKitCore                           0x00000001e00ae54c <redacted> + 184
+   bt 6   UIKitCore                           0x00000001e00aaa08 <redacted> + 80
+   bt 7   UIKitCore                           0x00000001e03b98f0 <redacted> + 104
+   bt 8   UIKitCore                           0x00000001e00aa860 <redacted> + 236
+   bt 9   UIKitCore                           0x00000001e00a3d30 <redacted> + 636
+   bt 10  SpringBoard                         0x0000000100620c38 SpringBoard + 1133624
+   bt 11  SpringBoard                         0x000000010063744c SpringBoard + 1225804
+
+[TRACE] KEYWORD UIStatusBarTimeItemView 0x115fba5d0 frame={{6, 0}, {61, 24}} hidden=0 alpha=0.00 sublayers=1
+   path: UIWindow > UIStatusBar > UIStatusBarForegroundView > UIStatusBarTimeItemView
+   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+   bt 4   UIKitCore                           0x00000001e00aebac <redacted> + 412
+   bt 5   UIKitCore                           0x00000001e00ae54c <redacted> + 184
+   bt 6   UIKitCore                           0x00000001e00a9ddc <redacted> + 720
+   bt 7   UIKitCore                           0x00000001e00aa4f0 <redacted> + 1060
+   bt 8   UIKitCore                           0x00000001e009ef1c <redacted> + 152
+   bt 9   UIKitCore                           0x00000001e00b3960 <redacted> + 220
+   bt 10  UIKitCore                           0x00000001e03b20a0 <redacted> + 888
+   bt 11  UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+trace = 0
+
+########## DUMP START
+=== TCLASS SBFloatingDockView : SBFTouchPassThroughView : UIView : UIResponder : NSObject
+    ivar _userIconListView  @"SBDockIconListView"
+    ivar _recentIconListView  @"SBDockIconListView"
+    ivar _additionalWallpaperRelativeFrameOffset  d
+    ivar _minimumUserIconSpaces  Q
+    ivar _mainPlatterView  @"SBFloatingDockPlatterView"
+    ivar _dividerView  @"UIView"
+    ivar _touchReceivingView  @"UIView"
+    ivar _iconContentScale  d
+    ivar _paddingEdgeInsets  {UIEdgeInsets="top"d"left"d"bottom"d"right"d}
+    -iconContentScale   d16@0:8
+    -setIconContentScale:   v24@0:8d16
+    -userIconListView   @16@0:8
+    -setRecentIconListView:   v24@0:8@16
+    -recentIconListView   @16@0:8
+    -contentHeightForBounds:   d48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+    -interIconSpacing   d16@0:8
+    -platterShadowOutsetsForBounds:   {UIEdgeInsets=dddd}48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+    -platterFrame   {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+    -setPaddingEdgeInsets:   v48@0:8{UIEdgeInsets=dddd}16
+    -setUserIconListView:   v24@0:8@16
+    -setHasPlatterShadow:   v20@0:8B16
+    -setMinimumUserIconSpaces:   v24@0:8Q16
+    -setAdditionalWallpaperRelativeFrameOffset:   v24@0:8d16
+    -mainPlatterView   @16@0:8
+    -getMetrics:forBounds:   v56@0:8^{?={CGRect={CGPoint=dd}{CGSize=dd}}{UIEdgeInsets=dddd}{CGRect={CGPoint=dd}{CGSize=dd}}{CGRect={CGPoint=dd}{CGSize=dd}}{CGRect={CGPoint=dd}{CGSize=dd}}d}16{CGRect={CGPoint=dd}{CGSize=dd}}24
+    -minimumUserIconSpaces   Q16@0:8
+    -additionalWallpaperRelativeFrameOffset   d16@0:8
+    -hasPlatterShadow   B16@0:8
+    -platterShadowOutsets   {UIEdgeInsets=dddd}16@0:8
+    -iconContentScaleForNumberOfUserIcons:   d24@0:8Q16
+    -paddingEdgeInsets   {UIEdgeInsets=dddd}16@0:8
+    -setMainPlatterView:   v24@0:8@16
+    -touchReceivingView   @16@0:8
+    -setTouchReceivingView:   v24@0:8@16
+    -contentHeight   d16@0:8
+    -.cxx_destruct   v16@0:8
+    -initWithFrame:   @48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+    -layoutSubviews   v16@0:8
+    -pointInside:withEvent:   B40@0:8{CGPoint=dd}16@32
+    -bounce   v16@0:8
+    -dividerView   @16@0:8
+    -setDividerView:   v24@0:8@16
+    +maximumDockContinuousCornerRadius   d16@0:8
+    +_referenceIconSize   {CGSize=dd}16@0:8
+    +maximumPlatterHeight   d16@0:8
+    +_referenceInterIconSpacing   d16@0:8
+    +maximumInterIconSpacing   d16@0:8
+    +contentHeightForBounds:mainPlatterViewFrame:   d80@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16{CGRect={CGPoint=dd}{CGSize=dd}}48
+    +getMetrics:forBounds:numberOfUserIcons:numberOfRecentIcons:paddingEdgeInsets:   v104@0:8^{?={CGRect={CGPoint=dd}{CGSize=dd}}{UIEdgeInsets=dddd}{CGRect={CGPoint=dd}{CGSize=dd}}{CGRect={CGPoint=dd}{CGSize=dd}}{CGRect={CGPoint=dd}{CGSize=dd}}d}16{CGRect={CGPoint=dd}{CGSize=dd}}24Q56Q64{UIEdgeInsets=dddd}72
+    +minimumPlatterMargin   d16@0:8
+    +maximumIconSize   {CGSize=dd}16@0:8
+=== TCLASS SBFloatingDockSuggestionsModel : NSObject
+    ivar _recentsEnabled  B
+    ivar _switcherTransitioning  B
+    ivar _dockFolderTransitioning  B
+    ivar _pendingSuggestionUpdateForTransition  B
+    ivar _currentAppSuggestion  @"SBBestAppSuggestion"
+    ivar _delegate  @"<SBFloatingDockSuggestionsModelDelegate>"
+    ivar _maxSuggestions  Q
+    ivar _appSuggestionManager  @"SBAppSuggestionManager"
+    ivar _recentsController  @"SBRecentDisplayItemsController"
+    ivar _recentsDataStore  @"SBRecentDisplayItemsDataStore"
+    ivar _recentsDefaults  @"SBRecentDisplayItemsDefaults"
+    ivar _userDockListModel  @"SBIconListModel"
+    ivar _iconController  @"SBIconController"
+    ivar _applicationController  @"SBApplicationController"
+    ivar _iconModel  @"SBIconModel"
+    ivar _floatingDockDefaults  @"SBFloatingDockDefaults"
+    ivar _analyticsClient  @"SBAnalyticsClient"
+    ivar _currentRecentDisplayItems  @"NSMutableOrderedSet"
+    ivar _currentRecentDisplayItemsSortedByRecency  @"NSMutableOrderedSet"
+    -_initializeAndObserveDefaults   v16@0:8
+    -_addStateCaptureHandlers   v16@0:8
+    -recentDisplayItemsController:shouldAddItem:   B32@0:8@16@24
+    -recentDisplayItemsController:didAddItem:   v32@0:8@16@24
+    -recentDisplayItemsController:didAddItem:andDropItem:   v40@0:8@16@24@32
+    -recentDisplayItemsController:didMoveItemToFront:   v32@0:8@16@24
+    -recentDisplayItemsController:didRemoveItem:   v32@0:8@16@24
+    -_iconModelDidLayout:   v24@0:8@16
+    -iconController   @16@0:8
+    -currentDisplayItems   @16@0:8
+    -dockViewDidResignVisible   v16@0:8
+    -dockViewDidBecomeVisible   v16@0:8
+    -dockFolderWillBeginTransitioning   v16@0:8
+    -dockFolderDidEndTransitioning   v16@0:8
+    -currentAppSuggestion   @16@0:8
+    -recentsDataStore   @16@0:8
+    -recentsDefaults   @16@0:8
+    -appSuggestionManager   @16@0:8
+    -persistedDisplayItemsForDataStore:   @24@0:8@16
+    -dataStore:persistDisplayItems:   v32@0:8@16@24
+    -dataStore:shouldRestorePersistedDisplayItem:   B32@0:8@16@24
+    -iconList:didRemoveIcon:   v32@0:8@16@24
+    -iconList:didAddIcon:   v32@0:8@16@24
+    -iconList:didReplaceIcon:withIcon:   v40@0:8@16@24@32
+    -iconList:didMoveIcon:   v32@0:8@16@24
+    -iconModel   @16@0:8
+    -initWithMaximumNumberOfSuggestions:iconController:recentsController:recentsDataStore:recentsDefaults:floatingDockDefaults:appSuggestionManager:analyticsClient:applicationController:   @88@0:8Q16@24@32@40@48@56@64@72@80
+    -recentsController   @16@0:8
+    -analyticsClient   @16@0:8
+    -setAnalyticsClient:   v24@0:8@16
+    -recentsEnabled   B16@0:8
+    -_setRecentsEnabled:   v20@0:8B16
+    -_dockListModelFromIconController   @16@0:8
+    -setUserDockListModel:   v24@0:8@16
+    -_reloadRecentsAndSuggestions   v16@0:8
+    -_appSuggestionsChanged:   v24@0:8@16
+    -_appSwitcherWillBeginTransitioning:   v24@0:8@16
+    -_appSwitcherDidEndTransitioning:   v24@0:8@16
+    -_iconModelDidChange:   v24@0:8@16
+    -_appSwitcherOrDockFolderDidFinishTransitioning   v16@0:8
+    -_isPendingSuggestionUpdateForTransition   B16@0:8
+    -_isSwitcherTransitioning   B16@0:8
+    -_isDockFolderTransitioning   B16@0:8
+    -_performAppSuggestionChangedWithNewSuggestion:   v24@0:8@16
+    -_displayItemForAppSuggestion:   @24@0:8@16
+    -_moveOrAddRecentThenCull:   @24@0:8@16
+    -_indexForAppSuggestion:   Q24@0:8@16
+    -_oldestRecent   @16@0:8
+    -_updateCurrentDisplayItemsForUpdate:oldDiffItem:atIndex:newDiffItem:atIndex:   v56@0:8q16@24q32@40q48
+    -_displayItemContainedInUserDock:   B24@0:8@16
+    -_handleNewRecentItem:   v24@0:8@16
+    -_shouldProcessAppSuggestion:   B24@0:8@16
+    -_filterRecentDisplayItems:filteredOutItems:   @32@0:8@16^@24
+    -maxSuggestions   Q16@0:8
+    -userDockListModel   @16@0:8
+    -setIconModel:   v24@0:8@16
+    -setRecentsEnabled:   v20@0:8B16
+    -currentRecentDisplayItems   @16@0:8
+    -currentRecentDisplayItemsSortedByRecency   @16@0:8
+    -floatingDockDefaults   @16@0:8
+    -applicationController   @16@0:8
+    -init   @16@0:8
+    -dealloc   v16@0:8
+    -.cxx_destruct   v16@0:8
+    -setDelegate:   v24@0:8@16
+    -delegate   @16@0:8
+=== TCLASS SBFloatingDockSuggestionsViewController : UIViewController : UIResponder : NSObject
+    ivar _isVisible  B
+    ivar _delegate  @"<SBFloatingDockSuggestionsViewControllerDelegate>"
+    ivar _numberOfRecents  Q
+    ivar _iconController  @"SBIconController"
+    ivar _applicationController  @"SBApplicationController"
+    ivar _recentsDataStore  @"SBRecentDisplayItemsDataStore"
+    ivar _recentsDefaults  @"SBRecentDisplayItemsDefaults"
+    ivar _appSuggestionManager  @"SBAppSuggestionManager"
+    ivar _suggestionsIconListModel  @"SBIconListModel"
+    ivar _suggestionsModel  @"SBFloatingDockSuggestionsModel"
+    ivar _deferredIconUpdates  @"NSMutableArray"
+    ivar _transitionCoordinator  @"SBLayoutStateTransitionCoordinator"
+    ivar _effectiveEnvironmentMode  q
+    -setIconController:   v24@0:8@16
+    -_sizeCategoryDidChange:   v24@0:8@16
+    -iconViewForIcon:location:   @32@0:8@16q24
+    -isDisplayingIcon:inLocation:   B32@0:8@16q24
+    -viewMap:maxRecycledViewsOfClass:   Q32@0:8@16#24
+    -windowForRecycledViewsInViewMap:   @24@0:8@16
+    -viewMap:shouldRecycleView:   B32@0:8@16@24
+    -iconViewClassForIcon:location:   #32@0:8@16q24
+    -viewMap:locationForIcon:   q32@0:8@16@24
+    -viewMapShouldPrepareViewsOfClasses:   @24@0:8@16
+    -viewMap:numberOfViewsToPrepareOfClass:   Q32@0:8@16#24
+    -viewMap:configureIconView:   v32@0:8@16@24
+    -iconController   @16@0:8
+    -_placeholdersDidChange:   v24@0:8@16
+    -initWithNumberOfRecents:iconController:applicationController:transitionCoordinator:suggestionsModel:   @56@0:8Q16@24@32@40@48
+    -_loadAndPlaceIconsInViewForDisplayItems:   v24@0:8@16
+    -dockViewDidResignVisible   v16@0:8
+    -_performDeferredIconUpdates   v16@0:8
+    -dockViewDidBecomeVisible   v16@0:8
+    -dockFolderWillBeginTransitioning   v16@0:8
+    -dockFolderDidEndTransitioning   v16@0:8
+    -_onHomescreen   B16@0:8
+    -_shouldDeferUpdateEvent:   B24@0:8Q16
+    -_emitPresentedEvent:fromModel:atIndex:   v40@0:8Q16@24Q32
+    -_iconForDisplayItem:   @24@0:8@16
+    -_fadeInIcon:isReplacing:completion:   v36@0:8@16B24@?28
+    -_performOrDefer:iconUpdate:   v28@0:8B16@?20
+    -_fadeOutIcon:atIndex:isReplacing:completion:   v44@0:8@16Q24B32@?36
+    -suggestionsModel   @16@0:8
+    -_swapIcon:forPlaceholders:   v28@0:8B16@20
+    -dockSuggestionsModel:didInsertItem:atIndex:event:   v48@0:8@16@24Q32Q40
+    -dockSuggestionsModel:didRemoveItem:atIndex:event:   v48@0:8@16@24Q32Q40
+    -dockSuggestionsModel:didReplaceItem:atIndex:withItem:atIndex:event:   v64@0:8@16@24Q32@40Q48Q56
+    -dockSuggestionsModel:didReloadItems:withItems:   v40@0:8@16@24@32
+    -layoutStateTransitionCoordinator:transitionDidBeginWithTransitionContext:   v32@0:8@16@24
+    -dockViewWillBecomeVisible   v16@0:8
+    -dockViewWillResignVisible   v16@0:8
+    -numberOfRecents   Q16@0:8
+    -setNumberOfRecents:   v24@0:8Q16
+    -recentsDataStore   @16@0:8
+    -setRecentsDataStore:   v24@0:8@16
+    -recentsDefaults   @16@0:8
+    -setRecentsDefaults:   v24@0:8@16
+    -appSuggestionManager   @16@0:8
+    -setAppSuggestionManager:   v24@0:8@16
+    -suggestionsIconListModel   @16@0:8
+    -setSuggestionsIconListModel:   v24@0:8@16
+    -setSuggestionsModel:   v24@0:8@16
+    -deferredIconUpdates   @16@0:8
+    -setDeferredIconUpdates:   v24@0:8@16
+    -effectiveEnvironmentMode   q16@0:8
+    -setEffectiveEnvironmentMode:   v24@0:8q16
+    -setIsVisible:   v20@0:8B16
+    -applicationController   @16@0:8
+    -setTransitionCoordinator:   v24@0:8@16
+    -dealloc   v16@0:8
+    -.cxx_destruct   v16@0:8
+    -setDelegate:   v24@0:8@16
+    -delegate   @16@0:8
+    -isVisible   B16@0:8
+    -transitionCoordinator   @16@0:8
+    -initWithNibName:bundle:   @32@0:8@16@24
+    -loadView   v16@0:8
+    -setApplicationController:   v24@0:8@16
+    -listView   @16@0:8
+    -setListView:   v24@0:8@16
+=== TCLASS SBFloatingDockController : NSObject
+    ivar _viewController  @"SBFloatingDockRootViewController"
+    ivar _homeScreenTransitioningToTodayView  B
+    ivar _homeScreenTodayViewTransitioning  B
+    ivar _floatingDockBehaviorAssertionsByLevel  [12@"NSPointerArray"]
+    ivar _floatingDockWindowLevelAssertionsByPriority  [4@"NSPointerArray"]
+    ivar _analyticsClient  @"SBAnalyticsClient"
+    ivar _todayViewFloatingDockBehaviorAssertion  @"SBFloatingDockBehaviorAssertion"
+    ivar _iconPullSearchGestureShowingFloatingDockBehaviorAssertion  @"SBFloatingDockBehaviorAssertion"
+    ivar _openFolderOverHomeScreenFloatingDockBehaviorAssertion  @"SBFloatingDockBehaviorAssertion"
+    ivar _openFolderOverSceneLayoutFloatingDockBehaviorAssertion  @"SBFloatingDockBehaviorAssertion"
+    ivar _activeGestureFloatingDockBehaviorAssertion  @"SBFloatingDockBehaviorAssertion"
+    ivar _assistantFloatingDockBehaviorAssertion  @"SBFloatingDockBehaviorAssertion"
+    ivar _floatingDockStateDumpHandle  @"<BSInvalidatable>"
+    ivar _floatingDockWindow  @"SBMainScreenActiveInterfaceOrientationWindow"
+    ivar _dismissFloatingDockSystemGestureRecognizer  @"SBFailingSystemGestureRecognizer"
+    ivar _iconController  @"SBIconController"
+    ivar _activeAssertion  @"SBFloatingDockBehaviorAssertion"
+    -viewForSystemGestureRecognizer:   @24@0:8@16
+    -floatingDockWindow   @16@0:8
+    -isFloatingDockPresented   B16@0:8
+    -searchGesture:changedPercentComplete:   v32@0:8@16d24
+    -searchGesture:startedShowing:   v28@0:8@16B24
+    -searchGesture:completedShowing:   v28@0:8@16B24
+    -assistant:viewWillAppear:   v32@0:8@16q24
+    -isDisplayingIcon:   B24@0:8@16
+    -sceneLayoutController:didBeginLayoutStateTransitionWithContext:   v32@0:8@16@24
+    -sceneLayoutControllerDidEndLayoutStateTransition:wasInterrupted:   v28@0:8@16B24
+    -floatingDockScreenPresentationFrame   {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+    -presentedFolderController   @16@0:8
+    -userIconListView   @16@0:8
+    -suggestionsIconListView   @16@0:8
+    -presentFolderForIcon:animated:completion:   v36@0:8@16B24@?28
+    -isPresentingFolder   B16@0:8
+    -dismissPresentedFolderAnimated:withTransitionContext:completion:   v36@0:8B16@20@?28
+    -layoutUserControlledIconLists:animationType:forceRelayout:   v36@0:8d16q24B32
+    -todayViewChangedPercentPresented:   v24@0:8d16
+    -willBeginTodayViewTransitionToPresent:   v20@0:8B16
+    -didEndTodayViewTransition   v16@0:8
+    -iconViewForIcon:location:   @32@0:8@16q24
+    -isDisplayingIcon:inLocation:   B32@0:8@16q24
+    -handlePromptingUserToUninstallIcon:   B24@0:8@16
+    -shouldShowCloseBoxForIconView:proposedValue:   B28@0:8@16B24
+    -iconController:willPerformTransitionWithFolder:presenting:withTransitionCoordinator:   v44@0:8@16@24B32@36
+    -iconController   @16@0:8
+    -assistant:viewDidDisappear:   v32@0:8@16q24
+    -isGesturePossible   B16@0:8
+    -isFloatingDockFullyPresented   B16@0:8
+    -floatingDockHeight   d16@0:8
+    -floatingDockViewTopMargin   d16@0:8
+    -preferredVerticalMargin   d16@0:8
+    -floatingDockScreenFrame   {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+    -_setupStateDumper   v16@0:8
+    -initWithIconController:applicationController:recentsController:recentsDataStore:transitionCoordinator:appSuggestionManager:analyticsClient:   @72@0:8@16@24@32@40@48@56@64
+    -initWithAnalyticsClient:   @24@0:8@16
+    -_registerAsSharedInstance   v16@0:8
+    -maximumFloatingDockHeight   d16@0:8
+    -effectiveFloatingDockHeight   d16@0:8
+    -translationFromFullyPresentedFrame   d16@0:8
+    -_canPresentFloatingDock   B16@0:8
+    -_presentFloatingDockIfDismissedAnimated:completionHandler:   v28@0:8B16@?20
+    -_dismissFloatingDockIfPresentedAnimated:completionHandler:   v28@0:8B16@?20
+    -_recalculateWindowLevelForWindowLevelAssertions   v16@0:8
+    -_indexOfPointerArray:ofObject:   Q32@0:8@16^v24
+    -_clearGestureAssertion   v16@0:8
+    -_evaluateAssertions:interactive:withCompletion:   v36@0:8Q16B24@?28
+    -_deriveActiveAssertion:dockProgress:   v32@0:8^@16^d24
+    -dismissFloatingDockSystemGestureRecognizer   @16@0:8
+    -floatingDockRootViewController:modifyProgress:interactive:completion:   v44@0:8@16d24B32@?36
+    -_allowGestureRecognizers   B16@0:8
+    -_handleTransitionForFolder:atLevel:presenting:withTransitionCoordinator:   v44@0:8@16Q24B32@36
+    -_configureFloatingDockBehaviorAssertionForOpenFolder:atLevel:   v32@0:8@16Q24
+    -dismissPresentedFolderAnimated:completion:   v28@0:8B16@?20
+    -floatingDockRootViewController:willChangeToHeight:   v32@0:8@16d24
+    -floatingDockRootViewController:floatingDockWantsToBePresented:   v28@0:8@16B24
+    -floatingDockRootViewControllerShouldHandlePanGestureRecognizer:   B24@0:8@16
+    -floatingDockRootViewController:willPerformTransitionWithFolder:presenting:withTransitionCoordinator:   v44@0:8@16@24B32@36
+    -floatingDockRootViewControllerDidEndPresentationTransition:   v24@0:8@16
+    -_addFloatingDockWindowLevelAssertion:   v24@0:8@16
+    -_removeFloatingDockWindowLevelAssertion:   v24@0:8@16
+    -_addFloatingDockBehaviorAssertion:withCompletion:   v32@0:8@16@?24
+    -_removeFloatingDockBehaviorAssertion:withCompletion:   v32@0:8@16@?24
+    -_updateFloatingDockBehaviorAssertionsInteractive:completion:   v28@0:8B16@?20
+    -_handleSystemGestureRecognizer:   v24@0:8@16
+    -activeAssertion   @16@0:8
+    -setActiveAssertion:   v24@0:8@16
+    -dismissFloatingDockIfPresentedAnimated:completionHandler:   v28@0:8B16@?20
+    -presentFloatingDockIfDismissedAnimated:completionHandler:   v28@0:8B16@?20
+    -succinctDescription   @16@0:8
+    -descriptionWithMultilinePrefix:   @24@0:8@16
+    -descriptionBuilderWithMultilinePrefix:   @24@0:8@16
+    -succinctDescriptionBuilder   @16@0:8
+    -init   @16@0:8
+    -dealloc   v16@0:8
+    -.cxx_destruct   v16@0:8
+    -description   @16@0:8
+    -gestureRecognizer:shouldReceiveTouch:   B32@0:8@16@24
+    -viewController   @16@0:8
+    -_gestureRecognizerFailed:   v24@0:8@16
+    -legibilitySettings   @16@0:8
+    -setLegibilitySettings:   v24@0:8@16
+    +isFloatingDockSupported   B16@0:8
+    +sharedInstanceIfExists   @16@0:8
+    +sharedInstance   @16@0:8
+=== TCLASS SBFloatingDockViewController : SBFTouchPassThroughViewController : UIViewController : UIResponder : NSObject
+    ivar _dockView  @"SBFloatingDockView"
+    ivar _legibilitySettings  @"_UILegibilitySettings"
+    ivar _bouncedDropSessions  @"NSHashTable"
+    ivar _resizeRunLoopObserver  ^{__CFRunLoopObserver=}
+    ivar _delegate  @"<SBFloatingDockViewControllerDelegate>"
+    ivar _iconController  @"SBIconController"
+    ivar _applicationController  @"SBApplicationController"
+    ivar _dockIconViewMap  @"SBIconViewMap"
+    ivar _dockListModel  @"SBIconListModel"
+    ivar _suggestionsViewController  @"SBFloatingDockSuggestionsViewController"
+    ivar _folderPresentingViewController  @"SBFolderPresentingViewController"
+    ivar _currentFolderAnimator  @"SBHomeScreenIconTransitionAnimator"
+    ivar _currentExpandCompletions  @"NSMutableArray"
+    ivar _currentCollapseCompletions  @"NSMutableArray"
+    ivar _scalingView  @"SBFTouchPassThroughView"
+    ivar _currentTransitionContext  @"SBWorkspaceApplicationSceneTransitionContext"
+    -scalingView   @16@0:8
+    -isDisplayingIcon:   B24@0:8@16
+    -folderControllerShouldEndEditing:   v24@0:8@16
+    -floatingDockScreenPresentationFrame   {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+    -animationWindow   @16@0:8
+    -presentedFolderController   @16@0:8
+    -userIconListView   @16@0:8
+    -presentFolderForIcon:animated:completion:   v36@0:8@16B24@?28
+    -isPresentingFolder   B16@0:8
+    -dismissPresentedFolderAnimated:withTransitionContext:completion:   v36@0:8B16@20@?28
+    -layoutUserControlledIconLists:animationType:forceRelayout:   v36@0:8d16q24B32
+    -_sizeCategoryDidChange:   v24@0:8@16
+    -iconViewForIcon:location:   @32@0:8@16q24
+    -isDisplayingIcon:inLocation:   B32@0:8@16q24
+    -viewMap:maxRecycledViewsOfClass:   Q32@0:8@16#24
+    -_locationForIcon:   q24@0:8@16
+    -currentIconListView   @16@0:8
+    -iconListView:previewForDroppingIconDragItem:proposedPreview:   @40@0:8@16@24@32
+    -iconListView:iconDragItem:willAnimateDropWithAnimator:   v40@0:8@16@24@32
+    -controllerClassForFolder:   #24@0:8@16
+    -folderController:draggedIconShouldDropFromListView:   v32@0:8@16@24
+    -folderControllerShouldClose:withPinchGesture:   v32@0:8@16@24
+    -folderControllerShouldBeginEditing:   v24@0:8@16
+    -folderControllerWillBeginScrolling:   v24@0:8@16
+    -folderControllerDidEndScrolling:   v24@0:8@16
+    -folderController:iconListView:canHandleIconDropSession:   B40@0:8@16@24@32
+    -folderController:iconListView:iconDropSessionDidEnter:   v40@0:8@16@24@32
+    -folderController:iconListView:iconDropSessionDidUpdate:   @40@0:8@16@24@32
+    -folderController:iconListView:iconDropSession:didPauseAtLocation:   v56@0:8@16@24@32{CGPoint=dd}40
+    -folderController:iconListView:iconDropSessionDidExit:   v40@0:8@16@24@32
+    -folderController:iconListView:performIconDrop:   v40@0:8@16@24@32
+    -folderController:iconListView:previewForDroppingIconDragItem:proposedPreview:   @48@0:8@16@24@32@40
+    -folderController:iconListView:iconDragItem:willAnimateDropWithAnimator:   v48@0:8@16@24@32@40
+    -folderController:iconListView:shouldAllowSpringLoadedInteractionForIconDragOnIconView:   B40@0:8@16@24@32
+    -folderController:iconListView:springLoadedInteractionForIconDragDidCompleteOnIconView:   v40@0:8@16@24@32
+    -folderControllerWillOpen:   v24@0:8@16
+    -folderControllerDidOpen:   v24@0:8@16
+    -folderControllerWillClose:   v24@0:8@16
+    -folderControllerDidClose:   v24@0:8@16
+    -windowForRecycledViewsInViewMap:   @24@0:8@16
+    -viewMap:shouldRecycleView:   B32@0:8@16@24
+    -iconViewClassForIcon:location:   #32@0:8@16q24
+    -viewMap:locationForIcon:   q32@0:8@16@24
+    -viewMapShouldPrepareViewsOfClasses:   @24@0:8@16
+    -viewMap:numberOfViewsToPrepareOfClass:   Q32@0:8@16#24
+    -viewMap:configureIconView:   v32@0:8@16@24
+    -targetIconContainerView   @16@0:8
+    -iconViewMap   @16@0:8
+    -borrowScalingView   @16@0:8
+    -returnScalingView   v16@0:8
+    -folderPresentationController:animationControllerForTransitionWithFolder:presenting:animated:   @40@0:8@16@24B32B36
+    -setCurrentFolderAnimator:   v24@0:8@16
+    -currentFolderAnimator   @16@0:8
+    -folderPresentationController:willPerformTransitionWithFolder:presenting:withTransitionCoordinator:   v44@0:8@16@24B32@36
+    -iconController   @16@0:8
+    -dockViewDidResignVisible   v16@0:8
+    -dockViewDidBecomeVisible   v16@0:8
+    -floatingDockSuggestionsViewControllerDidChangeNumberOfVisibleSuggestions:   v24@0:8@16
+    -dockViewWillBecomeVisible   v16@0:8
+    -dockViewWillResignVisible   v16@0:8
+    -iconList:didRemoveIcon:   v32@0:8@16@24
+    -iconList:didAddIcon:   v32@0:8@16@24
+    -iconList:didReplaceIcon:withIcon:   v40@0:8@16@24@32
+    -iconList:didMoveIcon:   v32@0:8@16@24
+    -dockIconListView   @16@0:8
+    -initWithIconController:applicationController:suggestionsViewController:   @40@0:8@16@24@32
+    -dockListModel   @16@0:8
+    -_rebuildIconListViewAndViewMap   v16@0:8
+    -suggestionsViewController   @16@0:8
+    -setFolderPresentingViewController:   v24@0:8@16
+    -setScalingView:   v24@0:8@16
+    -iconControllerDidChangeIconModel:   v24@0:8@16
+    -iconModelDidLayout:   v24@0:8@16
+    -iconEditingDidChange:   v24@0:8@16
+    -iconDraggingDidChange:   v24@0:8@16
+    -reduceTransparencyEnabledStateDidChange:   v24@0:8@16
+    -recentIconListView   @16@0:8
+    -folderPresentingViewController   @16@0:8
+    -enumerateIconListViewsUsingBlock:   v24@0:8@?16
+    -enumerateVisibleIconViewsUsingBlock:   v24@0:8@?16
+    -_updateDockForEnvironmentMode:   v24@0:8q16
+    -dockViewIfExists   @16@0:8
+    -setDockIconViewMap:   v24@0:8@16
+    -setDockListModel:   v24@0:8@16
+    -_resizeDockForChangedNumberOfIconsAnimated:   v20@0:8B16
+    -_folderIconBackgroundStyleForEnvironmentMode:   Q24@0:8q16
+    -_updateFolderBackgroundsForEnvironmentMode:   v24@0:8q16
+    -_updatePlatterShadowForEnvironmentMode:   v24@0:8q16
+    -_rebuildAfterIconModelChange   v16@0:8
+    -_backgroundEffectForPresentedFolder   Q16@0:8
+    -_platterEffectForPresentedFolder   Q16@0:8
+    -_currentFolderIconBackgroundStyle   Q16@0:8
+    -_shouldIndicateImpossibleDrop   B16@0:8
+    -_coalesceRequestsToResizeDockForChangedNumberOfIcons   v16@0:8
+    -currentExpandCompletions   @16@0:8
+    -setCurrentExpandCompletions:   v24@0:8@16
+    -currentCollapseCompletions   @16@0:8
+    -setCurrentCollapseCompletions:   v24@0:8@16
+    -_presentFolderForIcon:animated:completion:   v36@0:8@16B24@?28
+    -setCurrentTransitionContext:   v24@0:8@16
+    -_shouldOpenFolderIcon:   B24@0:8@16
+    -_isInAppToAppTransition   B16@0:8
+    -dockIconViewMap   @16@0:8
+    -iconListView:canHandleIconDropSession:   B32@0:8@16@24
+    -iconListView:iconDropSessionDidEnter:   v32@0:8@16@24
+    -iconListView:iconDropSessionDidUpdate:   @32@0:8@16@24
+    -iconListView:iconDropSession:didPauseAtLocation:   v48@0:8@16@24{CGPoint=dd}32
+    -iconListView:iconDropSessionDidExit:   v32@0:8@16@24
+    -iconListView:performIconDrop:   v32@0:8@16@24
+    -iconListView:shouldAllowSpringLoadedInteractionForIconDragOnIconView:   B32@0:8@16@24
+    -iconListView:springLoadedInteractionForIconDragDidCompleteOnIconView:   v32@0:8@16@24
+    -fallbackIconContainerView   @16@0:8
+    -contentHeightForFrame:   d48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+    -preferredVerticalMargin   d16@0:8
+    -minimumVerticalMarginForFrame:   d48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+    -floatingDockScreenFrame   {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+    -enumerateIconListsUsingBlock:   v24@0:8@?16
+    -prepareForTransitionToEnvironmentMode:fromDockVisible:toDockVisible:   v32@0:8q16B24B28
+    -cleanupAfterTransitionToEnvironmentMode:   v24@0:8q16
+    -_addDockGestureRecognizer:   v24@0:8@16
+    -_setDockFrame:paddingEdgeInsets:   v80@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16{UIEdgeInsets=dddd}48
+    -setSuggestionsViewController:   v24@0:8@16
+    -contentHeight   d16@0:8
+    -applicationController   @16@0:8
+    -currentTransitionContext   @16@0:8
+    -dealloc   v16@0:8
+    -.cxx_destruct   v16@0:8
+    -setDelegate:   v24@0:8@16
+    -delegate   @16@0:8
+    -initWithNibName:bundle:   @32@0:8@16@24
+    -viewDidLoad   v16@0:8
+    -containerView   @16@0:8
+    -legibilitySettings   @16@0:8
+    -setLegibilitySettings:   v24@0:8@16
+    -dockView   @16@0:8
+    -setDockView:   v24@0:8@16
+=== TCLASS SBFloatingDockRootViewController : SBFTouchPassThroughViewController : UIViewController : UIResponder : NSObject
+    ivar _delegateRespondsTo  {?="floatingDockRootViewControllerShouldHandlePanGestureRecognizer"b1}
+    ivar _presentedProgress  d
+    ivar _supressingKeyboard  B
+    ivar _legibilitySettings  @"_UILegibilitySettings"
+    ivar _transitioningPresentation  B
+    ivar _useDismissHitTestPadding  B
+    ivar _delegate  @"<SBFloatingDockRootViewControllerDelegate>"
+    ivar _displayLayoutElement  @"FBDisplayLayoutElement"
+    ivar _iconController  @"SBIconController"
+    ivar _applicationController  @"SBApplicationController"
+    ivar _appSuggestionManager  @"SBAppSuggestionManager"
+    ivar _floatingDockViewController  @"SBFloatingDockViewController"
+    ivar _transitionCoordinator  @"SBLayoutStateTransitionCoordinator"
+    ivar _recentsController  @"SBRecentDisplayItemsController"
+    ivar _recentsDataStore  @"SBRecentDisplayItemsDataStore"
+    ivar _analyticsClient  @"SBAnalyticsClient"
+    -isFloatingDockPresented   B16@0:8
+    -isDisplayingIcon:   B24@0:8@16
+    -floatingDockScreenPresentationFrame   {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+    -presentedFolderController   @16@0:8
+    -userIconListView   @16@0:8
+    -suggestionsIconListView   @16@0:8
+    -presentFolderForIcon:animated:completion:   v36@0:8@16B24@?28
+    -isPresentingFolder   B16@0:8
+    -dismissPresentedFolderAnimated:withTransitionContext:completion:   v36@0:8B16@20@?28
+    -layoutUserControlledIconLists:animationType:forceRelayout:   v36@0:8d16q24B32
+    -iconViewForIcon:location:   @32@0:8@16q24
+    -isDisplayingIcon:inLocation:   B32@0:8@16q24
+    -iconController   @16@0:8
+    -recentsDataStore   @16@0:8
+    -setRecentsDataStore:   v24@0:8@16
+    -appSuggestionManager   @16@0:8
+    -isFloatingDockFullyPresented   B16@0:8
+    -floatingDockHeight   d16@0:8
+    -floatingDockViewTopMargin   d16@0:8
+    -displayLayoutElement   @16@0:8
+    -floatingDockViewController:didChangeContentHeight:   v32@0:8@16d24
+    -floatingDockViewController:willPerformTransitionWithFolder:presenting:withTransitionCoordinator:   v44@0:8@16@24B32@36
+    -floatingDockViewController:wantsToBePresented:   v28@0:8@16B24
+    -preferredVerticalMargin   d16@0:8
+    -floatingDockScreenFrame   {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+    -prepareForTransitionToEnvironmentMode:fromDockVisible:toDockVisible:   v32@0:8q16B24B28
+    -cleanupAfterTransitionToEnvironmentMode:   v24@0:8q16
+    -initWithIconController:applicationController:recentsController:recentsDataStore:appSuggestionManager:transitionCoordinator:analyticsClient:   @72@0:8@16@24@32@40@48@56@64
+    -maximumFloatingDockHeight   d16@0:8
+    -effectiveFloatingDockHeight   d16@0:8
+    -translationFromFullyPresentedFrame   d16@0:8
+    -setPresentationProgress:interactive:withCompletion:   v36@0:8d16B24@?28
+    -presentedProgress   d16@0:8
+    -isTransitioningPresentation   B16@0:8
+    -setPresentationProgress:animated:interactive:withCompletion:   v40@0:8d16B24B28@?32
+    -registerAsSharedInstance   v16@0:8
+    -setFloatingDockViewController:   v24@0:8@16
+    -floatingDockViewController   @16@0:8
+    -_layoutFloatingDockViewWithProgress:   v24@0:8d16
+    -_translationForProgress:   d24@0:8d16
+    -_setPresentedProgress:animated:interactive:completion:   v40@0:8d16B24B28@?32
+    -setPresentationProgress:interactive:   v28@0:8d16B24
+    -setUseDismissHitTestPadding:   v20@0:8B16
+    -_floatingDockViewTranslationForHeight:   d24@0:8d16
+    -_translationForProgress:dockHeight:   d32@0:8d16d24
+    -useDismissHitTestPadding   B16@0:8
+    -_calculateStandardDockFrame   {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+    -_endPresentationTransition   v16@0:8
+    -setTransitioningPresentation:   v20@0:8B16
+    -_floatingDockViewTranslation   d16@0:8
+    -setPresentationProgressInteractively:withCompletion:   v32@0:8d16@?24
+    -setPresentationProgressInteractively:   v24@0:8d16
+    -setPresentationProgress:animated:interactive:   v32@0:8d16B24B28
+    -recentsController   @16@0:8
+    -setRecentsController:   v24@0:8@16
+    -analyticsClient   @16@0:8
+    -setAnalyticsClient:   v24@0:8@16
+    -_beginPresentationTransition   v16@0:8
+    -_handlePanGestureRecognizer:   v24@0:8@16
+    -applicationController   @16@0:8
+    -setTransitionCoordinator:   v24@0:8@16
+    -initWithCoder:   @24@0:8@16
+    -.cxx_destruct   v16@0:8
+    -setDelegate:   v24@0:8@16
+    -gestureRecognizerShouldBegin:   B24@0:8@16
+    -gestureRecognizer:shouldRecognizeSimultaneouslyWithGestureRecognizer:   B32@0:8@16@24
+    -delegate   @16@0:8
+    -transitionCoordinator   @16@0:8
+    -initWithNibName:bundle:   @32@0:8@16@24
+    -viewDidLoad   v16@0:8
+    -viewWillTransitionToSize:withTransitionCoordinator:   v40@0:8{CGSize=dd}16@32
+    -viewDidLayoutSubviews   v16@0:8
+    -legibilitySettings   @16@0:8
+    -setLegibilitySettings:   v24@0:8@16
+=== TCLASS SBFloatingDockDefaults : SBAbstractSpringBoardDefaultDomain : BSAbstractDefaultDomain : NSObject
+    -setRecentsEnabled:   v@:B
+    -recentsEnabled   B@:
+    -_bindAndRegisterDefaults   v16@0:8
+=== TCLASS SBDockSuggestionsMetric : NSObject
+    ivar _trackers  @"NSArray"
+    ivar _enabledTracker  @"PETScalarEventTracker"
+    ivar _indexToSuggestionType  @"NSMutableDictionary"
+    ivar _distTracker  @"PETDistributionEventTracker"
+    -_trackEvent:withPayload:   B28@0:8B16@20
+    -init   @16@0:8
+    -.cxx_destruct   v16@0:8
+    -handleEvent:withContext:   B32@0:8Q16@24
+=== TCLASS SBAppSuggestionManager : NSObject
+    ivar _continuitySuggestionManager  @"UABestAppSuggestionManager"
+    ivar _continuityCurrentBestSuggestion  @"UABestAppSuggestion"
+    ivar _expertCenterSuggestionMonitor  @"_DECConsumer"
+    ivar _currentExpertBestSuggestion  @"_DECResult"
+    ivar _currentBestSuggestion  @"SBBestAppSuggestion"
+    ivar _listeningReasons  @"NSCountedSet"
+    ivar _isListeningForContinuitySuggestion  B
+    ivar _isListeningForExpertCenterSuggestion  B
+    ivar _screenOnDueToUserEvent  B
+    ivar _screenOnAndLookingForEvent  B
+    -noteActivatingForAppSuggestion:fromSource:   v32@0:8@16q24
+    -noteNotActivatingForAppSuggestion:fromSource:   v32@0:8@16q24
+    -startFetchingPayloadForAppSuggestion:   v24@0:8@16
+    -currentSuggestedApp   @16@0:8
+    -_createSuggestionSources   v16@0:8
+    -_listenForNotifications   v16@0:8
+    -_destroySuggestionSources   v16@0:8
+    -_supportedExpertCenterCategories   Q16@0:8
+    -_evaluateSuggestionUpdates:   v24@0:8@16
+    -_screenDidUndim:   v24@0:8@16
+    -_screenDidDim:   v24@0:8@16
+    -_handleInitialSpringBoardLaunch   v16@0:8
+    -_handleAppUninstall:   v24@0:8@16
+    -_nextUserEventOccured:   v24@0:8@16
+    -_setContinuitySuggestionUpdatesEnabled:expertCenterSuggestionUpdatesEnabled:   v24@0:8B16B20
+    -expertCenterSuggestionChanged:   v24@0:8@16
+    -_calculateBestSuggestionAndNotifyListeners   v16@0:8
+    -performWithCurrentSuggestedAppAndApplication:   v24@0:8@?16
+    -enableListeningForUpdatesForReason:   v24@0:8@16
+    -disableListeningForUpdatesForReason:   v24@0:8@16
+    -_stopListeningForNotifications   v16@0:8
+    -bestAppSuggestionChanged:   v24@0:8@16
+    -init   @16@0:8
+    -dealloc   v16@0:8
+    -.cxx_destruct   v16@0:8
+    +sharedInstance   @16@0:8
+=== TCLASS SBDockSuggestionsIconListView : SBFloatingDockIconListView : SBDockIconListView : SBRootIconListView : SBIconListView : UIView : UIResponder : NSObject
+    -iconLocation   q16@0:8
+########## DUMP END

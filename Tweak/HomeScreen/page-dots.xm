@@ -47,10 +47,10 @@ static BOOL RFPageDotsShouldHide(UIView *view) {
 %ctor {
     if (!RFIsSpringBoard()) return;
     RFPageDotsViews = [NSHashTable weakObjectsHashTable];
-    RFPageDotsHidden = RFBoolPreference(@"hidePageDots", NO);
+    RFPageDotsHidden = !RFBoolPreference(@"showPageDots", YES);
 
     RFOnPreferencesChange(^{
-        BOOL hidden = RFBoolPreference(@"hidePageDots", NO);
+        BOOL hidden = !RFBoolPreference(@"showPageDots", YES);
         if (hidden == RFPageDotsHidden) return;
         RFPageDotsHidden = hidden;
 

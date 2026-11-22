@@ -34,6 +34,30 @@
             <key>PostNotification</key>
             <string>com.refresher.tweak/reload</string>
         </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>Suggested App</string>
+            <key>key</key>
+            <string>dockSuggestion</string>
+            <key>default</key>
+            <string>Show</string>
+            <key>validValues</key>
+            <array>
+                <string>Show</string>
+                <string>Hide</string>
+            </array>
+            <key>validTitles</key>
+            <array>
+                <string>Show</string>
+                <string>Hide</string>
+            </array>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
     </array>
 </dict>
 </plist>

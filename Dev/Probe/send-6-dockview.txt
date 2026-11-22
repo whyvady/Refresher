@@ -1,0 +1,53 @@
+=== CLASS SBFloatingDockView : SBFTouchPassThroughView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+    ivar _userIconListView  @"SBDockIconListView"
+    ivar _recentIconListView  @"SBDockIconListView"
+    ivar _additionalWallpaperRelativeFrameOffset  d
+    ivar _minimumUserIconSpaces  Q
+    ivar _mainPlatterView  @"SBFloatingDockPlatterView"
+    ivar _dividerView  @"UIView"
+    ivar _touchReceivingView  @"UIView"
+    ivar _iconContentScale  d
+    ivar _paddingEdgeInsets  {UIEdgeInsets="top"d"left"d"bottom"d"right"d}
+    -iconContentScale
+    -setIconContentScale:
+    -userIconListView
+    -setRecentIconListView:
+    -recentIconListView
+    -contentHeightForBounds:
+    -interIconSpacing
+    -platterShadowOutsetsForBounds:
+    -platterFrame
+    -setPaddingEdgeInsets:
+    -setUserIconListView:
+    -setHasPlatterShadow:
+    -setMinimumUserIconSpaces:
+    -setAdditionalWallpaperRelativeFrameOffset:
+    -mainPlatterView
+    -getMetrics:forBounds:
+    -minimumUserIconSpaces
+    -additionalWallpaperRelativeFrameOffset
+    -hasPlatterShadow
+    -platterShadowOutsets
+    -iconContentScaleForNumberOfUserIcons:
+    -paddingEdgeInsets
+    -setMainPlatterView:
+    -touchReceivingView
+    -setTouchReceivingView:
+    -contentHeight
+    -.cxx_destruct
+    -initWithFrame:
+    -layoutSubviews
+    -pointInside:withEvent:
+    -bounce
+    -dividerView
+    -setDividerView:
+    +maximumDockContinuousCornerRadius
+    +_referenceIconSize
+    +maximumPlatterHeight
+    +_referenceInterIconSpacing
+    +maximumInterIconSpacing
+    +contentHeightForBounds:mainPlatterViewFrame:
+    +getMetrics:forBounds:numberOfUserIcons:numberOfRecentIcons:paddingEdgeInsets:
+    +minimumPlatterMargin
+    +maximumIconSize
+=== CLASS SBIconContinuityBadgeView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)

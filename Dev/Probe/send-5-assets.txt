@@ -1,0 +1,13 @@
+961:[TRACE] DOCK UIImageView 0x11829ec90 frame={{31.75, 633}, {0, 0}} hidden=0 alpha=1.00 image=[143x143@2x asset=8919543C-025A-4F86-94DA-3FA79FF168B4 tmpl=0] hasContents
+1104:[TRACE] DOCK UIImageView 0x117fdd2a0 frame={{25.5, 646}, {0, 0}} hidden=0 alpha=1.00 image=[127x127@2x asset=10E50E44-719B-4BBB-9C0A-0C4E7BF84539 tmpl=0] hasContents
+1182:[TRACE] DOCK UIImageView 0x101cae0c0 frame={{31.75, 774}, {0, 0}} hidden=0 alpha=1.00 image=[143x143@2x asset=C5FC5208-95F0-4896-AE86-44CEF7F95A70 tmpl=0] hasContents
+1286:[TRACE] DOCK UIImageView 0x112810220 frame={{25.5, 646}, {0, 0}} hidden=0 alpha=1.00 image=[127x127@2x asset=9B82D320-E31A-43DB-BF7E-062E4D7C8145 tmpl=0] hasContents
+1924:[TRACE] DOCK UIImageView 0x11815e340 frame={{31.75, 633}, {0, 0}} hidden=0 alpha=1.00 image=[143x143@2x asset=452B469D-DF55-4D30-9781-25108D691C90 tmpl=0] hasContents
+1963:[TRACE] DOCK UIImageView 0x101a40ed0 frame={{25.5, 646}, {0, 0}} hidden=0 alpha=1.00 image=[127x127@2x asset=D8F82E31-89F5-4AC8-9F99-77C2357490A0 tmpl=0] hasContents
+2084:            _UILegibilityImageView 0x101a3fc50 frame={{908.4375, 722.875}, {77.875, 42}} hidden=0 alpha=1.00 image=[89x48@2x asset=AB727850-A7F8-46C2-A8A6-C3263D48BD60 tmpl=0] hasContents
+2085:            _UILegibilityImageView 0x101a3e910 frame={{918.9375, 733.375}, {56.875, 21}} hidden=0 alpha=1.00 image=[65x24@2x asset=0CA5CA70-973F-4ECA-A411-5966F5F32502 tmpl=0] hasContents
+2088:            SBDarkeningImageView 0x101a404d0 frame={{966.625, 654.625}, {22.75, 22.75}} hidden=0 alpha=1.00 image=[26x26@2x asset=4A6F050A-3B37-4717-9643-D784979B74D5 tmpl=0] hasContents sublayers=1
+2089:              SBDarkeningImageView 0x101a40710 frame={{969.25, 657.25}, {17.5, 17.5}} hidden=0 alpha=1.00 image=[20x20@2x asset=39D92D53-7C2A-44EC-BDA4-5AA2DCF2B20A tmpl=0] hasContents
+2104:            SBDarkeningImageView 0x118049e00 frame={{352.625, 655.125}, {22.75, 22.75}} hidden=0 alpha=1.00 image=[26x26@2x asset=FC2CE5ED-9739-48BD-BC78-728B70AB23E6 tmpl=0] hasContents sublayers=1
+2105:              SBDarkeningImageView 0x11804a510 frame={{359.625, 657.75}, {8.75, 16.625}} hidden=0 alpha=1.00 image=[10x19@2x asset=CBB44C45-EBFF-40FA-AA4A-1340B2FB4C73 tmpl=0] hasContents
+2124:    UIImageView 0x101a40ed0 frame={{-1.5, 627}, {1027, 157.5}} hidden=0 alpha=0.00 image=[127x127@2x asset=D8F82E31-89F5-4AC8-9F99-77C2357490A0 tmpl=0] hasContents

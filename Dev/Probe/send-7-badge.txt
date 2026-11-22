@@ -1,0 +1,29 @@
+=== CLASS SBIconContinuityBadgeView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+    ivar _badgeType  q
+    ivar _backgroundImage  @"SBIconAccessoryImage"
+    ivar _foregroundImage  @"SBIconAccessoryImage"
+    ivar _backgroundView  @"SBDarkeningImageView"
+    ivar _foregroundView  @"SBDarkeningImageView"
+    -configureAnimatedForIcon:infoProvider:animator:
+    -configureForIcon:infoProvider:
+    -accessoryCenterForIconBounds:
+    -displayingAccessory
+    -setAccessoryBrightness:
+    -_clearIcon
+    -setBadgeType:
+    -badgeType
+    -setForegroundImage:
+    -foregroundImage
+    -init
+    -dealloc
+    -.cxx_destruct
+    -layoutSubviews
+    -backgroundView
+    -prepareForReuse
+    -backgroundImage
+    -foregroundView
+    +_checkoutBackgroundImage
+    +_overhang
+    +checkoutAccessoryImagesForIcon:location:
+    +_checkoutImageForContinuityBadgeType:highlighted:
+=== CLASS SBIconImageView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)

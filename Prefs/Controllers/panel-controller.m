@@ -15,6 +15,33 @@
                                                                              action:@selector(confirmReset)];
 }
 
+// Spec key "disabledWhenOn": this switch is forced OFF and greyed out while that switch is ON
+- (void)updateDependents {
+    for (PSSpecifier *specifier in self.specifiers) {
+        NSString *master = [specifier propertyForKey:@"disabledWhenOn"];
+        NSString *key = [specifier propertyForKey:@"key"];
+        if (!master || !key) continue;
+        BOOL locked = RFBoolPreference(master, YES);
+        if (locked && RFBoolPreference(key, NO)) {
+            CFPreferencesSetAppValue((__bridge CFStringRef)key, kCFBooleanFalse, RF_PREFS_DOMAIN);
+            CFPreferencesAppSynchronize(RF_PREFS_DOMAIN);
+            RFPostReload();
+            [self reloadSpecifier:specifier];
+        }
+        if ([[specifier propertyForKey:@"enabled"] boolValue] == locked) {
+            [specifier setProperty:@(!locked) forKey:@"enabled"];
+            [self reloadSpecifier:specifier];
+        }
+    }
+}
+- (void)viewWillAppear:(BOOL)animated {
+    [super viewWillAppear:animated];
+    [self updateDependents];
+}
+- (void)setPreferenceValue:(id)value specifier:(PSSpecifier *)specifier {
+    [super setPreferenceValue:value specifier:specifier];
+    [self updateDependents];
+}
 - (NSArray *)resetKeys {
     NSMutableSet *keys = [NSMutableSet set];
 

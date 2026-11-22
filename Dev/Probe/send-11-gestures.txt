@@ -1,0 +1,927 @@
+########## GESTURES START
+--- WINDOW SBIsolationTankWindow 0x103d33950 level=-4 hidden=1
+GESTURE view=SBIsolationTankWindow 0x103d33950 gr=_UISystemGestureGateGestureRecognizer 0x282c953b0 enabled=1 delegate=nil targets=
+      path: SBIsolationTankWindow
+GESTURE view=SBIsolationTankWindow 0x103d33950 gr=_UISystemGestureGateGestureRecognizer 0x282c97390 enabled=1 delegate=nil targets=
+      path: SBIsolationTankWindow
+GESTURE view=UILayoutContainerView 0x118447ab0 gr=UIScreenEdgePanGestureRecognizer 0x117f6bc40 enabled=1 delegate=_UINavigationInteractiveTransition targets= [_UINavigationInteractiveTransition handleNavigationTransition:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView
+GESTURE view=SPUITextField 0x103d6ea20 gr=UITapGestureRecognizer 0x282f83f00 enabled=1 delegate=nil targets= [SPUITextField _tapRecognized:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField
+GESTURE view=UIScrollView 0x104843e00 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f96800 enabled=1 delegate=UIScrollView targets= [UIScrollView delayed:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+GESTURE view=UIScrollView 0x104843e00 gr=UIScrollViewPanGestureRecognizer 0x103ea2140 enabled=1 delegate=UIScrollView targets= [UIScrollView handlePan:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+GESTURE view=UIScrollView 0x104843e00 gr=_UIDragAutoScrollGestureRecognizer 0x282a88540 enabled=1 delegate=nil targets= [UIScrollView _handleAutoScroll:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+SCROLL UIScrollView 0x104843e00 offset={0, 0} size={0, 0} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=1 delegate=SPUITextField
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=_UITextSelectionForceGesture 0x103e671f0 enabled=1 delegate=_UIKeyboardBasedTextSelectionInteraction targets= [_UIKeyboardBasedTextSelectionInteraction oneFingerForcePan:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=UIVariableDelayLoupeGesture 0x103d70800 enabled=1 delegate=UITextLoupeInteraction targets= [UITextLoupeInteraction loupeGesture:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=UITextTapRecognizer 0x103d706f0 enabled=1 delegate=UITextSelectionInteraction targets= [UITextSelectionInteraction oneFingerTap:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=UITapAndAHalfRecognizer 0x103d705d0 enabled=1 delegate=UITextSelectionInteraction targets= [UITextSelectionInteraction tapAndAHalf:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=UITextTapRecognizer 0x103d6cf40 enabled=1 delegate=UITextSelectionInteraction targets= [UITextSelectionInteraction oneFingerDoubleTap:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=_UIPanOrFlickGestureRecognizer 0x103d70a90 enabled=1 delegate=_UIKeyboardBasedTextSelectionInteraction targets= [_UIKeyboardBasedTextSelectionInteraction panningGesture:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=UITextTapRecognizer 0x103d70980 enabled=1 delegate=_UIKeyboardBasedTextSelectionInteraction targets= [_UIKeyboardBasedTextSelectionInteraction twoFingerTap:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f94300 enabled=0 delegate=_MFAtomFieldEditor targets= [_MFAtomFieldEditor delayed:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=UIScrollViewPanGestureRecognizer 0x103e2d130 enabled=0 delegate=_MFAtomFieldEditor targets= [_MFAtomFieldEditor handlePan:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=_UIDragAutoScrollGestureRecognizer 0x282a88620 enabled=1 delegate=nil targets= [_MFAtomFieldEditor _handleAutoScroll:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=_UIDragLiftGestureRecognizer 0x103d59cc0 enabled=1 delegate=UIDragInteraction targets= [UIDragInteraction _dragSourceGestureStateChanged:]
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=_UIRelationshipGestureRecognizer 0x282a95340 enabled=1 delegate=UIDragInteraction targets=
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=_UIDragAddItemsGesture 0x282f94800 enabled=1 delegate=UIDragInteraction targets=
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104869c00 gr=_UIRelationshipGestureRecognizer 0x282a95260 enabled=1 delegate=UIDragInteraction targets=
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+SCROLL _MFAtomFieldEditor 0x104869c00 offset={0, 0} size={500.5, 26.5} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=0 delegate=SPUITextField
+      path: SBIsolationTankWindow > SBFTouchPassThroughView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+--- WINDOW _SBWallpaperWindow 0x103e47fa0 level=-3 hidden=0
+GESTURE view=_SBWallpaperWindow 0x103e47fa0 gr=_UISystemGestureGateGestureRecognizer 0x282c881e0 enabled=1 delegate=nil targets=
+      path: _SBWallpaperWindow
+GESTURE view=_SBWallpaperWindow 0x103e47fa0 gr=_UISystemGestureGateGestureRecognizer 0x282c882d0 enabled=1 delegate=nil targets=
+      path: _SBWallpaperWindow
+--- WINDOW SBHomeScreenWindow 0x103d56540 level=-2 hidden=0
+GESTURE view=SBHomeScreenWindow 0x103d56540 gr=_UISystemGestureGateGestureRecognizer 0x282c8afd0 enabled=1 delegate=nil targets=
+      path: SBHomeScreenWindow
+GESTURE view=SBHomeScreenWindow 0x103d56540 gr=_UISystemGestureGateGestureRecognizer 0x282c8b0c0 enabled=1 delegate=nil targets=
+      path: SBHomeScreenWindow
+GESTURE view=SBHomeScreenWindow 0x103d56540 gr=UITapGestureRecognizer 0x282fae400 enabled=1 delegate=nil targets= [STSmartTapManager homescreenDoubleTapped:]
+      path: SBHomeScreenWindow
+GESTURE view=SBIconScrollView 0x104087a00 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282fcbd00 enabled=1 delegate=SBIconScrollView targets= [SBIconScrollView delayed:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView
+GESTURE view=SBIconScrollView 0x104087a00 gr=UIScrollViewPanGestureRecognizer 0x103e7b800 enabled=1 delegate=SBIconScrollView targets= [SBIconScrollView handlePan:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView
+GESTURE view=SBIconScrollView 0x104087a00 gr=_UIDragAutoScrollGestureRecognizer 0x282aa41c0 enabled=1 delegate=nil targets= [SBIconScrollView _handleAutoScroll:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView
+GESTURE view=SBIconScrollView 0x104087a00 gr=UIScrollViewPagingSwipeGestureRecognizer 0x117f75ae0 enabled=1 delegate=SBIconScrollView targets= [SBIconScrollView _handleSwipe:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView
+GESTURE view=SBIconScrollView 0x104087a00 gr=UIScrollViewPanGestureRecognizer 0x103d4c330 enabled=1 delegate=SBSearchScrollView targets= [SBSearchScrollView handlePan:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView
+SCROLL SBIconScrollView 0x104087a00 offset={1024, 0} size={2048, 597} inset={0, 0, 0, 0} paging=1 bounces=1 scrollEnabled=1 delegate=SBRootFolderView
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView
+GESTURE view=UILayoutContainerView 0x103d33ef0 gr=UIScreenEdgePanGestureRecognizer 0x103dcf1a0 enabled=1 delegate=_UINavigationInteractiveTransition targets= [_UINavigationInteractiveTransition handleNavigationTransition:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView
+GESTURE view=UIScrollView 0x1048cd800 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282fb0200 enabled=1 delegate=UIScrollView targets= [UIScrollView delayed:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView
+GESTURE view=UIScrollView 0x1048cd800 gr=UIScrollViewPanGestureRecognizer 0x103d3d7c0 enabled=1 delegate=UIScrollView targets= [UIScrollView handlePan:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView
+GESTURE view=UIScrollView 0x1048cd800 gr=_UIDragAutoScrollGestureRecognizer 0x282a989a0 enabled=1 delegate=nil targets= [UIScrollView _handleAutoScroll:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView
+SCROLL UIScrollView 0x1048cd800 offset={0, 0} size={556, 1020} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=1 delegate=WGMajorListViewController
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView
+GESTURE view=WGWidgetAttributionView 0x10417d800 gr=UITapGestureRecognizer 0x282fc7800 enabled=1 delegate=UITextLinkInteraction targets= [UITextLinkInteraction linkTapRecognizer:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+GESTURE view=WGWidgetAttributionView 0x10417d800 gr=UILongPressGestureRecognizer 0x117f55010 enabled=1 delegate=UITextLinkInteraction targets= [UITextLinkInteraction longDelayRecognizer:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+GESTURE view=WGWidgetAttributionView 0x10417d800 gr=UILongPressGestureRecognizer 0x117f4ac30 enabled=1 delegate=UITextLinkInteraction targets= [UITextLinkInteraction smallDelayRecognizer:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+GESTURE view=WGWidgetAttributionView 0x10417d800 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282fc5d00 enabled=1 delegate=WGWidgetAttributionView targets= [WGWidgetAttributionView delayed:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+GESTURE view=WGWidgetAttributionView 0x10417d800 gr=UIScrollViewPanGestureRecognizer 0x117f18c10 enabled=1 delegate=WGWidgetAttributionView targets= [WGWidgetAttributionView handlePan:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+GESTURE view=WGWidgetAttributionView 0x10417d800 gr=_UIDragAutoScrollGestureRecognizer 0x282a8a220 enabled=1 delegate=nil targets= [WGWidgetAttributionView _handleAutoScroll:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+GESTURE view=WGWidgetAttributionView 0x10417d800 gr=_UIDragLiftGestureRecognizer 0x103e578c0 enabled=1 delegate=UIDragInteraction targets= [UIDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+GESTURE view=WGWidgetAttributionView 0x10417d800 gr=_UIRelationshipGestureRecognizer 0x282a8af40 enabled=1 delegate=UIDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+GESTURE view=WGWidgetAttributionView 0x10417d800 gr=_UIDragAddItemsGesture 0x282fc6f00 enabled=1 delegate=UIDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+GESTURE view=WGWidgetAttributionView 0x10417d800 gr=_UIRelationshipGestureRecognizer 0x282a8b8e0 enabled=1 delegate=UIDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+SCROLL WGWidgetAttributionView 0x10417d800 offset={0, 0} size={328, 30} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=1 delegate=WGWidgetListFooterView
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > UINavigationTransitionView > UIViewControllerWrapperView > UIView > UIView > UIScrollView > UIStackView > WGWidgetListFooterView > WGWidgetAttributionView
+GESTURE view=SPUITextField 0x103edd670 gr=UITapGestureRecognizer 0x282fa8900 enabled=1 delegate=nil targets= [SPUITextField _tapRecognized:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField
+GESTURE view=UIScrollView 0x10406e800 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282fc2a00 enabled=1 delegate=UIScrollView targets= [UIScrollView delayed:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+GESTURE view=UIScrollView 0x10406e800 gr=UIScrollViewPanGestureRecognizer 0x117f66ec0 enabled=1 delegate=UIScrollView targets= [UIScrollView handlePan:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+GESTURE view=UIScrollView 0x10406e800 gr=_UIDragAutoScrollGestureRecognizer 0x282aa4540 enabled=1 delegate=nil targets= [UIScrollView _handleAutoScroll:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+SCROLL UIScrollView 0x10406e800 offset={0, 0} size={0, 0} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=1 delegate=SPUITextField
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=_UITextSelectionForceGesture 0x118414310 enabled=1 delegate=_UIKeyboardBasedTextSelectionInteraction targets= [_UIKeyboardBasedTextSelectionInteraction oneFingerForcePan:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=UIVariableDelayLoupeGesture 0x118403dd0 enabled=1 delegate=UITextLoupeInteraction targets= [UITextLoupeInteraction loupeGesture:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=UITextTapRecognizer 0x118420f50 enabled=1 delegate=UITextSelectionInteraction targets= [UITextSelectionInteraction oneFingerTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=UITapAndAHalfRecognizer 0x11844b400 enabled=1 delegate=UITextSelectionInteraction targets= [UITextSelectionInteraction tapAndAHalf:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=UITextTapRecognizer 0x11841bdc0 enabled=1 delegate=UITextSelectionInteraction targets= [UITextSelectionInteraction oneFingerDoubleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=_UIPanOrFlickGestureRecognizer 0x118414120 enabled=1 delegate=_UIKeyboardBasedTextSelectionInteraction targets= [_UIKeyboardBasedTextSelectionInteraction panningGesture:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=UITextTapRecognizer 0x103dece70 enabled=1 delegate=_UIKeyboardBasedTextSelectionInteraction targets= [_UIKeyboardBasedTextSelectionInteraction twoFingerTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282fc3500 enabled=0 delegate=_MFAtomFieldEditor targets= [_MFAtomFieldEditor delayed:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=UIScrollViewPanGestureRecognizer 0x103e1a870 enabled=0 delegate=_MFAtomFieldEditor targets= [_MFAtomFieldEditor handlePan:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=_UIDragAutoScrollGestureRecognizer 0x282aa4460 enabled=1 delegate=nil targets= [_MFAtomFieldEditor _handleAutoScroll:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=_UIDragLiftGestureRecognizer 0x103eaf520 enabled=1 delegate=UIDragInteraction targets= [UIDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=_UIRelationshipGestureRecognizer 0x282aa47e0 enabled=1 delegate=UIDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=_UIDragAddItemsGesture 0x282fc3d00 enabled=1 delegate=UIDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x10414e600 gr=_UIRelationshipGestureRecognizer 0x282aa4700 enabled=1 delegate=UIDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+SCROLL _MFAtomFieldEditor 0x10414e600 offset={0, 0} size={500.5, 26.5} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=0 delegate=SPUITextField
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > _SBRootFolderLayoutWrapperView > UIView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=SBIconView 0x117f621f0 gr=_UIDragLiftGestureRecognizer 0x117f1b910 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f621f0 gr=_UIRelationshipGestureRecognizer 0x282aa5b20 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f621f0 gr=_UIDragAddItemsGesture 0x282fabb00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f621f0 gr=_UIRelationshipGestureRecognizer 0x282aa5a40 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f621f0 gr=SBIconTapGestureRecognizer 0x282fa8800 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f621f0 gr=UITapGestureRecognizer 0x282fb5100 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f0e6f0 gr=_UIDragLiftGestureRecognizer 0x117f630d0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f0e6f0 gr=_UIRelationshipGestureRecognizer 0x282aa5ce0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f0e6f0 gr=_UIDragAddItemsGesture 0x282fae700 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f0e6f0 gr=_UIRelationshipGestureRecognizer 0x282aa5c00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f0e6f0 gr=SBIconTapGestureRecognizer 0x282fa4700 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f0e6f0 gr=UITapGestureRecognizer 0x282fb5300 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118459dd0 gr=_UIDragLiftGestureRecognizer 0x1184598d0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118459dd0 gr=_UIRelationshipGestureRecognizer 0x282a9f100 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118459dd0 gr=_UIDragAddItemsGesture 0x282fa2600 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118459dd0 gr=_UIRelationshipGestureRecognizer 0x282a9f020 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118459dd0 gr=SBIconTapGestureRecognizer 0x282fa3100 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118459dd0 gr=UITapGestureRecognizer 0x282fb5500 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11845a8c0 gr=_UIDragLiftGestureRecognizer 0x11845b000 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11845a8c0 gr=_UIRelationshipGestureRecognizer 0x282a9f2c0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11845a8c0 gr=_UIDragAddItemsGesture 0x282fa0b00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11845a8c0 gr=_UIRelationshipGestureRecognizer 0x282a9f1e0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11845a8c0 gr=SBIconTapGestureRecognizer 0x282fa6d00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11845a8c0 gr=UITapGestureRecognizer 0x282fb5700 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f77010 gr=_UIDragLiftGestureRecognizer 0x117f77a90 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f77010 gr=_UIRelationshipGestureRecognizer 0x282aa5ea0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f77010 gr=_UIDragAddItemsGesture 0x282fa7900 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f77010 gr=_UIRelationshipGestureRecognizer 0x282aa5dc0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f77010 gr=SBIconTapGestureRecognizer 0x282fa4000 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f77010 gr=UITapGestureRecognizer 0x282fb5900 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f79940 gr=_UIDragLiftGestureRecognizer 0x117f67e80 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f79940 gr=_UIRelationshipGestureRecognizer 0x282a9f640 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f79940 gr=_UIDragAddItemsGesture 0x282f8a200 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f79940 gr=_UIRelationshipGestureRecognizer 0x282a9f3a0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f79940 gr=SBIconTapGestureRecognizer 0x282f8d800 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f79940 gr=UITapGestureRecognizer 0x282fb5b00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f856d0 gr=_UIDragLiftGestureRecognizer 0x117f7a430 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f856d0 gr=_UIRelationshipGestureRecognizer 0x282aa6060 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f856d0 gr=_UIDragAddItemsGesture 0x282f91000 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f856d0 gr=_UIRelationshipGestureRecognizer 0x282aa5f80 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f856d0 gr=SBIconTapGestureRecognizer 0x282f90f00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f856d0 gr=UITapGestureRecognizer 0x282fb5d00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deabb0 gr=_UIDragLiftGestureRecognizer 0x11845b8c0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deabb0 gr=_UIRelationshipGestureRecognizer 0x282a9f800 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deabb0 gr=_UIDragAddItemsGesture 0x282f8c500 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deabb0 gr=_UIRelationshipGestureRecognizer 0x282a9f720 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deabb0 gr=SBIconTapGestureRecognizer 0x282f8d300 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deabb0 gr=UITapGestureRecognizer 0x282fb5f00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deb320 gr=_UIDragLiftGestureRecognizer 0x103deb620 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deb320 gr=_UIRelationshipGestureRecognizer 0x282a9f9c0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deb320 gr=_UIDragAddItemsGesture 0x282f8cc00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deb320 gr=_UIRelationshipGestureRecognizer 0x282a9f8e0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deb320 gr=SBIconTapGestureRecognizer 0x282fa8500 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x103deb320 gr=UITapGestureRecognizer 0x282fb6100 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f86740 gr=_UIDragLiftGestureRecognizer 0x117f86b60 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f86740 gr=_UIRelationshipGestureRecognizer 0x282aa6220 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f86740 gr=_UIDragAddItemsGesture 0x282f85e00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f86740 gr=_UIRelationshipGestureRecognizer 0x282aa6140 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f86740 gr=SBIconTapGestureRecognizer 0x282f84d00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f86740 gr=UITapGestureRecognizer 0x282fa7500 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118464770 gr=_UIDragLiftGestureRecognizer 0x118464a70 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118464770 gr=_UIRelationshipGestureRecognizer 0x282a9fb80 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118464770 gr=_UIDragAddItemsGesture 0x282fa8300 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118464770 gr=_UIRelationshipGestureRecognizer 0x282a9faa0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118464770 gr=SBIconTapGestureRecognizer 0x282fa8f00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118464770 gr=UITapGestureRecognizer 0x282f98e00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f87e50 gr=_UIDragLiftGestureRecognizer 0x117f889e0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f87e50 gr=_UIRelationshipGestureRecognizer 0x282aa63e0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f87e50 gr=_UIDragAddItemsGesture 0x282f86300 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f87e50 gr=_UIRelationshipGestureRecognizer 0x282aa6300 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f87e50 gr=SBIconTapGestureRecognizer 0x282f84f00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f87e50 gr=UITapGestureRecognizer 0x282f9b500 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f899e0 gr=_UIDragLiftGestureRecognizer 0x117f89020 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f899e0 gr=_UIRelationshipGestureRecognizer 0x282aa65a0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f899e0 gr=_UIDragAddItemsGesture 0x282fb0700 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f899e0 gr=_UIRelationshipGestureRecognizer 0x282aa64c0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f899e0 gr=SBIconTapGestureRecognizer 0x282fb2100 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f899e0 gr=UITapGestureRecognizer 0x282f9fa00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f7fbf0 gr=_UIDragLiftGestureRecognizer 0x117f7f6f0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f7fbf0 gr=_UIRelationshipGestureRecognizer 0x282aa6760 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f7fbf0 gr=_UIDragAddItemsGesture 0x282fb0600 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f7fbf0 gr=_UIRelationshipGestureRecognizer 0x282aa6680 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f7fbf0 gr=SBIconTapGestureRecognizer 0x282fb4000 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f7fbf0 gr=UITapGestureRecognizer 0x282f80800 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f804e0 gr=_UIDragLiftGestureRecognizer 0x117f80e50 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f804e0 gr=_UIRelationshipGestureRecognizer 0x282aa6920 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f804e0 gr=_UIDragAddItemsGesture 0x282fb4100 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f804e0 gr=_UIRelationshipGestureRecognizer 0x282aa6840 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f804e0 gr=SBIconTapGestureRecognizer 0x282fb4200 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f804e0 gr=UITapGestureRecognizer 0x282fc7e00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846ca70 gr=_UIDragLiftGestureRecognizer 0x11846ce90 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846ca70 gr=_UIRelationshipGestureRecognizer 0x282a9fd40 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846ca70 gr=_UIDragAddItemsGesture 0x282fa9200 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846ca70 gr=_UIRelationshipGestureRecognizer 0x282a9fc60 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846ca70 gr=SBIconTapGestureRecognizer 0x282fa9a00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846ca70 gr=UITapGestureRecognizer 0x282fc7600 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f81e40 gr=_UIDragLiftGestureRecognizer 0x117f49690 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f81e40 gr=_UIRelationshipGestureRecognizer 0x282a9fe20 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f81e40 gr=_UIDragAddItemsGesture 0x282fb4300 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f81e40 gr=_UIRelationshipGestureRecognizer 0x282aa6a00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f81e40 gr=SBIconTapGestureRecognizer 0x282fbf700 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f81e40 gr=UITapGestureRecognizer 0x282fcc100 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118461c10 gr=_UIDragLiftGestureRecognizer 0x118461820 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118461c10 gr=_UIRelationshipGestureRecognizer 0x282a90c40 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118461c10 gr=_UIDragAddItemsGesture 0x282fbe900 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118461c10 gr=_UIRelationshipGestureRecognizer 0x282a90b60 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118461c10 gr=SBIconTapGestureRecognizer 0x282fbc200 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x118461c10 gr=UITapGestureRecognizer 0x282fcd300 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846e4a0 gr=_UIDragLiftGestureRecognizer 0x118462260 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846e4a0 gr=_UIRelationshipGestureRecognizer 0x282a901c0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846e4a0 gr=_UIDragAddItemsGesture 0x282fbdd00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846e4a0 gr=_UIRelationshipGestureRecognizer 0x282a900e0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846e4a0 gr=SBIconTapGestureRecognizer 0x282fbdf00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x11846e4a0 gr=UITapGestureRecognizer 0x282fca700 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f83850 gr=_UIDragLiftGestureRecognizer 0x117f83b50 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f83850 gr=_UIRelationshipGestureRecognizer 0x282aa6bc0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f83850 gr=_UIDragAddItemsGesture 0x282fb4500 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f83850 gr=_UIRelationshipGestureRecognizer 0x282aa6ae0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f83850 gr=SBIconTapGestureRecognizer 0x282fb4600 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBIconView 0x117f83850 gr=UITapGestureRecognizer 0x282fc9c00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView
+GESTURE view=SBSearchScrollView 0x1048f1c00 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f99a00 enabled=1 delegate=SBSearchScrollView targets= [SBSearchScrollView delayed:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBSearchScrollView
+GESTURE view=SBSearchScrollView 0x1048f1c00 gr=_UIDragAutoScrollGestureRecognizer 0x282a83720 enabled=1 delegate=nil targets= [SBSearchScrollView _handleAutoScroll:]
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBSearchScrollView
+SCROLL SBSearchScrollView 0x1048f1c00 offset={0, 94} size={0, 134} inset={0, 0, 0, 0} paging=0 bounces=0 scrollEnabled=1 delegate=SBSearchGesture
+      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBSearchScrollView
+GESTURE view=SBIconView 0x117f1c0d0 gr=_UIDragLiftGestureRecognizer 0x117f37940 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f1c0d0 gr=_UIRelationshipGestureRecognizer 0x282aa7100 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f1c0d0 gr=_UIDragAddItemsGesture 0x282fd1500 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f1c0d0 gr=_UIRelationshipGestureRecognizer 0x282aa7020 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f1c0d0 gr=SBIconTapGestureRecognizer 0x282fd1600 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f1c0d0 gr=UITapGestureRecognizer 0x282fd1700 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f448d0 gr=_UIDragLiftGestureRecognizer 0x117f7ab90 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f448d0 gr=_UIRelationshipGestureRecognizer 0x282aa72c0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f448d0 gr=_UIDragAddItemsGesture 0x282fd1800 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f448d0 gr=_UIRelationshipGestureRecognizer 0x282aa71e0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f448d0 gr=SBIconTapGestureRecognizer 0x282fd1900 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f448d0 gr=UITapGestureRecognizer 0x282fd1a00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f9ef10 gr=_UIDragLiftGestureRecognizer 0x117f6dba0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f9ef10 gr=_UIRelationshipGestureRecognizer 0x282aa7480 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f9ef10 gr=_UIDragAddItemsGesture 0x282fd1b00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f9ef10 gr=_UIRelationshipGestureRecognizer 0x282aa73a0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f9ef10 gr=SBIconTapGestureRecognizer 0x282fd1c00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f9ef10 gr=UITapGestureRecognizer 0x282fd1d00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f427e0 gr=_UIDragLiftGestureRecognizer 0x117fa3f40 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f427e0 gr=_UIRelationshipGestureRecognizer 0x282aa7640 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f427e0 gr=_UIDragAddItemsGesture 0x282fd1e00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f427e0 gr=_UIRelationshipGestureRecognizer 0x282aa7560 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f427e0 gr=SBIconTapGestureRecognizer 0x282fd1f00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117f427e0 gr=UITapGestureRecognizer 0x282fd2000 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117fa41f0 gr=_UIDragLiftGestureRecognizer 0x117f87710 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117fa41f0 gr=_UIRelationshipGestureRecognizer 0x282aa7800 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117fa41f0 gr=_UIDragAddItemsGesture 0x282fd2100 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117fa41f0 gr=_UIRelationshipGestureRecognizer 0x282aa7720 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117fa41f0 gr=SBIconTapGestureRecognizer 0x282fd2200 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x117fa41f0 gr=UITapGestureRecognizer 0x282fd7900 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118419a00 gr=_UIDragLiftGestureRecognizer 0x103dabb10 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118419a00 gr=_UIRelationshipGestureRecognizer 0x282a90460 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118419a00 gr=_UIDragAddItemsGesture 0x282fd7800 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118419a00 gr=_UIRelationshipGestureRecognizer 0x282a90380 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118419a00 gr=SBIconTapGestureRecognizer 0x282fd7700 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118419a00 gr=UITapGestureRecognizer 0x282fd7600 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184826c0 gr=_UIDragLiftGestureRecognizer 0x11847ea10 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184826c0 gr=_UIRelationshipGestureRecognizer 0x282a90d20 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184826c0 gr=_UIDragAddItemsGesture 0x282fd7a00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184826c0 gr=_UIRelationshipGestureRecognizer 0x282a90540 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184826c0 gr=SBIconTapGestureRecognizer 0x282fd7b00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184826c0 gr=UITapGestureRecognizer 0x282fd7c00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118445ec0 gr=_UIDragLiftGestureRecognizer 0x1184462e0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118445ec0 gr=_UIRelationshipGestureRecognizer 0x282a90620 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118445ec0 gr=_UIDragAddItemsGesture 0x282fd7d00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118445ec0 gr=_UIRelationshipGestureRecognizer 0x282a90e00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118445ec0 gr=SBIconTapGestureRecognizer 0x282fd7e00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118445ec0 gr=UITapGestureRecognizer 0x282fd7f00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118485120 gr=_UIDragLiftGestureRecognizer 0x118485540 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118485120 gr=_UIRelationshipGestureRecognizer 0x282a90ee0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118485120 gr=_UIDragAddItemsGesture 0x282fcef00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118485120 gr=_UIRelationshipGestureRecognizer 0x282a90700 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118485120 gr=SBIconTapGestureRecognizer 0x282fcdd00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x118485120 gr=UITapGestureRecognizer 0x282fb7800 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184834c0 gr=_UIDragLiftGestureRecognizer 0x1184837c0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184834c0 gr=_UIRelationshipGestureRecognizer 0x282a907e0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184834c0 gr=_UIDragAddItemsGesture 0x282fb7900 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184834c0 gr=_UIRelationshipGestureRecognizer 0x282a90fc0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184834c0 gr=SBIconTapGestureRecognizer 0x282fb7a00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+GESTURE view=SBIconView 0x1184834c0 gr=UITapGestureRecognizer 0x282fb7b00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBHomeScreenWindow > SBRecycledViewsContainer > SBIconView
+--- WINDOW SBWindow 0x103ec7f10 level=-1 hidden=1
+GESTURE view=SBWindow 0x103ec7f10 gr=_UISystemGestureGateGestureRecognizer 0x282c943c0 enabled=1 delegate=nil targets=
+      path: SBWindow
+GESTURE view=SBWindow 0x103ec7f10 gr=_UISystemGestureGateGestureRecognizer 0x282c945a0 enabled=1 delegate=nil targets=
+      path: SBWindow
+--- WINDOW UIWindow 0x118405190 level=0 hidden=1
+GESTURE view=UIWindow 0x118405190 gr=_UISystemGestureGateGestureRecognizer 0x282c92d00 enabled=1 delegate=nil targets=
+      path: UIWindow
+GESTURE view=UIWindow 0x118405190 gr=_UISystemGestureGateGestureRecognizer 0x282c92df0 enabled=1 delegate=nil targets=
+      path: UIWindow
+--- WINDOW SBMainDisplaySceneLayoutWindow 0x103d478e0 level=0 hidden=1
+GESTURE view=SBMainDisplaySceneLayoutWindow 0x103d478e0 gr=_UISystemGestureGateGestureRecognizer 0x282c8c2d0 enabled=1 delegate=nil targets=
+      path: SBMainDisplaySceneLayoutWindow
+GESTURE view=SBMainDisplaySceneLayoutWindow 0x103d478e0 gr=_UISystemGestureGateGestureRecognizer 0x282c8c3c0 enabled=1 delegate=nil targets=
+      path: SBMainDisplaySceneLayoutWindow
+--- WINDOW FBRootWindow 0x103e0ecc0 level=0 hidden=0
+GESTURE view=FBRootWindow 0x103e0ecc0 gr=_UISystemGestureGateGestureRecognizer 0x282c804b0 enabled=1 delegate=nil targets=
+      path: FBRootWindow
+GESTURE view=FBRootWindow 0x103e0ecc0 gr=_UISystemGestureGateGestureRecognizer 0x282c805a0 enabled=1 delegate=nil targets=
+      path: FBRootWindow
+GESTURE view=FBSystemGestureView 0x103e07140 gr=FBImmediateEdgeSwipeGestureRecognizer 0x282a83480 enabled=1 delegate=_FBSystemGestureManager targets= [_FBSystemGestureManager _catchSwipeFailureGestureChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=FBPendingEdgeSwipeGestureRecognizer 0x282a833a0 enabled=1 delegate=_FBSystemGestureManager targets= [_FBSystemGestureManager _pendingSwipeGestureChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=FBExclusiveTouchGestureRecognizer 0x282f98000 enabled=1 delegate=_FBSystemGestureManager targets= [_FBSystemGestureManager _exclusiveTouchGestureChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBPanSystemGestureRecognizer 0x103e50bb0 enabled=1 delegate=SBMainDisplaySceneLayoutGestureManager targets= [SBMainDisplaySceneLayoutGestureManager _handleResizePanSystemGestureRecognizer:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBPanSystemGestureRecognizer 0x103d45f10 enabled=1 delegate=SBMainDisplaySceneLayoutGestureManager targets= [SBMainDisplaySceneLayoutGestureManager _handleMovePanSystemGestureRecognizer:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBPanSystemGestureRecognizer 0x103d26c80 enabled=1 delegate=SBMainDisplaySceneLayoutGestureManager targets= [SBMainDisplaySceneLayoutGestureManager _handleUnpinPanSystemGestureRecognizer:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBFluidSwitcherScreenEdgePanGestureRecognizer 0x103e1a6a0 enabled=1 delegate=SBGrabberTongue targets= [SBGrabberTongue _handlePullGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBFluidScrunchGestureRecognizer 0x103d4b980 enabled=1 delegate=SBFluidSwitcherGestureManager targets= [SBFluidSwitcherGestureManager _handleScrunchGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBFailingSystemGestureRecognizer 0x282a83aa0 enabled=1 delegate=SBFloatingDockController targets= [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBCoverSheetScreenEdgePanGestureRecognizer 0x103ec1090 enabled=0 delegate=SBCoverSheetSystemGesturesDelegate targets= [SBCoverSheetPrimarySlidingViewController _handleDismissGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBCoverSheetScreenEdgePanGestureRecognizer 0x103eb2bb0 enabled=1 delegate=SBCoverSheetSystemGesturesDelegate targets= [SBCoverSheetPrimarySlidingViewController _handleDismissGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBScreenEdgePanGestureRecognizer 0x103edc540 enabled=1 delegate=SBGrabberTongue targets= [SBGrabberTongue _handlePullGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBBarSwipeScreenEdgePanGestureRecognizer 0x103d93e70 enabled=0 delegate=SBBarSwipeAffordanceView targets= [SBBarSwipeAffordanceView _handleEdgePanGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBScreenEdgePanGestureRecognizer 0x1184096e0 enabled=1 delegate=SBGrabberTongue targets= [SBGrabberTongue _handlePullGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBHBInitialPressDownGestureRecognizer 0x282fce100 enabled=1 delegate=SBHomeHardwareButton targets= [SBHomeHardwareButton initialButtonDown:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBHBInitialPressUpGestureRecognizer 0x282fce200 enabled=1 delegate=SBHomeHardwareButton targets= [SBHomeHardwareButton initialButtonUp:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBHBSinglePressUpGestureRecognizer 0x282fce300 enabled=1 delegate=SBHomeHardwareButton targets= [SBHomeHardwareButton singlePressUp:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBHBAcceleratedSinglePressUpGestureRecognizer 0x282fce400 enabled=1 delegate=SBHomeHardwareButton targets= [SBHomeHardwareButton acceleratedSinglePressUp:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBHBLongPressGestureRecognizer 0x282c90f00 enabled=1 delegate=SBHomeHardwareButton targets= [SBHomeHardwareButton longPress:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBHBDoublePressDownGestureRecognizer 0x282fce500 enabled=1 delegate=SBHomeHardwareButton targets= [SBHomeHardwareButton doublePressDown:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBHBDoublePressUpGestureRecognizer 0x282fce600 enabled=1 delegate=SBHomeHardwareButton targets= [SBHomeHardwareButton doublePressUp:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBPressGestureRecognizer 0x11840c780 enabled=1 delegate=SBVolumeHardwareButton targets= [SBVolumeHardwareButton volumeIncreasePress:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBPressGestureRecognizer 0x103df7750 enabled=1 delegate=SBVolumeHardwareButton targets= [SBVolumeHardwareButton volumeDecreasePress:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBPressGestureRecognizer 0x117f04a40 enabled=1 delegate=SBLockHardwareButton targets= [SBLockHardwareButton buttonDown:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBClickGestureRecognizer 0x117f04b80 enabled=1 delegate=SBLockHardwareButton targets= [SBLockHardwareButton singlePress:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBLongPressGestureRecognizer 0x117f05a20 enabled=1 delegate=SBLockHardwareButton targets= [SBLockHardwareButton longPress:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBClickGestureRecognizer 0x117f734d0 enabled=0 delegate=SBLockHardwareButton targets= [SBLockHardwareButton doublePress:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBClickGestureRecognizer 0x11840aee0 enabled=1 delegate=SBCombinationHardwareButton targets= [SBHomeHardwareButton screenshotRecognizerDidRecognize:] [SBLockHardwareButton screenshotRecognizerDidRecognize:] [SBCombinationHardwareButton screenshotGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBPressGestureRecognizer 0x103df95b0 enabled=1 delegate=SBCombinationHardwareButton targets= [SBCombinationHardwareButton sosGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBBarSwipeScreenEdgePanGestureRecognizer 0x117f71110 enabled=0 delegate=SBBarSwipeAffordanceView targets= [SBBarSwipeAffordanceView _handleEdgePanGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+GESTURE view=FBSystemGestureView 0x103e07140 gr=SBModalUIFluidDismissPanGestureRecognizer 0x117fa8150 enabled=1 delegate=SBModalUIFluidDismissGestureManager targets= [SBModalUIFluidDismissGestureManager _handleBottomEdgeGesture:] [SBMainDisplaySystemGestureManager _systemGestureChanged:] [_FBSystemGestureManager _externalGestureRecognizerChanged:]
+      path: FBRootWindow > FBSystemGestureView
+--- WINDOW SBMainSwitcherWindow 0x103d454e0 level=5 hidden=1
+GESTURE view=SBMainSwitcherWindow 0x103d454e0 gr=_UISystemGestureGateGestureRecognizer 0x282c8c1e0 enabled=1 delegate=nil targets=
+      path: SBMainSwitcherWindow
+GESTURE view=SBMainSwitcherWindow 0x103d454e0 gr=_UISystemGestureGateGestureRecognizer 0x282c8c0f0 enabled=1 delegate=nil targets=
+      path: SBMainSwitcherWindow
+GESTURE view=SBAppSwitcherScrollView 0x1048d4200 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f99100 enabled=0 delegate=SBAppSwitcherScrollView targets= [SBAppSwitcherScrollView delayed:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > SBAppSwitcherScrollView
+GESTURE view=SBAppSwitcherScrollView 0x1048d4200 gr=_UIDragAutoScrollGestureRecognizer 0x282a83560 enabled=1 delegate=nil targets= [SBAppSwitcherScrollView _handleAutoScroll:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > SBAppSwitcherScrollView
+SCROLL SBAppSwitcherScrollView 0x1048d4200 offset={1024, 0} size={2048, 768} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=0 delegate=SBGridSwitcherViewController
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > SBAppSwitcherScrollView
+GESTURE view=UIView 0x103d36bc0 gr=UIScrollViewPanGestureRecognizer 0x103d46f20 enabled=0 delegate=SBAppSwitcherScrollView targets= [SBAppSwitcherScrollView handlePan:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView
+GESTURE view=UIView 0x103d36bc0 gr=UITapGestureRecognizer 0x282f98700 enabled=1 delegate=SBGridSwitcherViewController targets= [SBGridSwitcherViewController _handleDismissTapGesture:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView
+GESTURE view=SBReusableSnapshotItemContainer 0x118457a50 gr=UILongPressGestureRecognizer 0x1184c6660 enabled=1 delegate=SBReusableSnapshotItemContainer targets= [SBReusableSnapshotItemContainer _handleSelectionHighlightGesture:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer
+GESTURE view=SBReusableSnapshotItemContainer 0x118457a50 gr=UILongPressGestureRecognizer 0x118458b80 enabled=1 delegate=SBReusableSnapshotItemContainer targets= [SBReusableSnapshotItemContainer _handlePageViewPressDown:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer
+GESTURE view=SBReusableSnapshotItemContainer 0x118457a50 gr=SBFailureNotifyingTapGestureRecognizer 0x282f88900 enabled=1 delegate=SBReusableSnapshotItemContainer targets= [SBReusableSnapshotItemContainer _handlePageViewTap:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer
+GESTURE view=SBReusableSnapshotItemContainer 0x118457a50 gr=UITapGestureRecognizer 0x282f88600 enabled=1 delegate=SBReusableSnapshotItemContainer targets= [SBReusableSnapshotItemContainer _handlePageViewTap:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer
+GESTURE view=UIScrollView 0x104a08000 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f88400 enabled=0 delegate=UIScrollView targets= [UIScrollView delayed:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer > UIScrollView
+GESTURE view=UIScrollView 0x104a08000 gr=UIScrollViewPanGestureRecognizer 0x1184cafd0 enabled=0 delegate=UIScrollView targets= [UIScrollView handlePan:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer > UIScrollView
+GESTURE view=UIScrollView 0x104a08000 gr=_UIDragAutoScrollGestureRecognizer 0x282a933a0 enabled=1 delegate=nil targets= [UIScrollView _handleAutoScroll:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer > UIScrollView
+GESTURE view=UIScrollView 0x104a08000 gr=UIScrollViewPagingSwipeGestureRecognizer 0x1184c0260 enabled=0 delegate=UIScrollView targets= [UIScrollView _handleSwipe:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer > UIScrollView
+SCROLL UIScrollView 0x104a08000 offset={0, 0} size={1024, 2306.0402707816011} inset={0, 0, 0, 0} paging=1 bounces=1 scrollEnabled=0 delegate=SBReusableSnapshotItemContainer
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer > UIScrollView
+GESTURE view=SBReusableSnapshotItemContainer 0x117f71c90 gr=UILongPressGestureRecognizer 0x11842eb10 enabled=1 delegate=SBReusableSnapshotItemContainer targets= [SBReusableSnapshotItemContainer _handleSelectionHighlightGesture:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer
+GESTURE view=SBReusableSnapshotItemContainer 0x117f71c90 gr=UILongPressGestureRecognizer 0x1184c23e0 enabled=1 delegate=SBReusableSnapshotItemContainer targets= [SBReusableSnapshotItemContainer _handlePageViewPressDown:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer
+GESTURE view=SBReusableSnapshotItemContainer 0x117f71c90 gr=SBFailureNotifyingTapGestureRecognizer 0x282f9ea00 enabled=1 delegate=SBReusableSnapshotItemContainer targets= [SBReusableSnapshotItemContainer _handlePageViewTap:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer
+GESTURE view=SBReusableSnapshotItemContainer 0x117f71c90 gr=UITapGestureRecognizer 0x282f9d500 enabled=1 delegate=SBReusableSnapshotItemContainer targets= [SBReusableSnapshotItemContainer _handlePageViewTap:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer
+GESTURE view=UIScrollView 0x1040c9a00 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f9bb00 enabled=0 delegate=UIScrollView targets= [UIScrollView delayed:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer > UIScrollView
+GESTURE view=UIScrollView 0x1040c9a00 gr=UIScrollViewPanGestureRecognizer 0x117fbc620 enabled=0 delegate=UIScrollView targets= [UIScrollView handlePan:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer > UIScrollView
+GESTURE view=UIScrollView 0x1040c9a00 gr=_UIDragAutoScrollGestureRecognizer 0x282a9ce00 enabled=1 delegate=nil targets= [UIScrollView _handleAutoScroll:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer > UIScrollView
+GESTURE view=UIScrollView 0x1040c9a00 gr=UIScrollViewPagingSwipeGestureRecognizer 0x117f46810 enabled=0 delegate=UIScrollView targets= [UIScrollView _handleSwipe:]
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer > UIScrollView
+SCROLL UIScrollView 0x1040c9a00 offset={0, 0} size={1024, 2431.9730697415225} inset={0, 0, 0, 0} paging=1 bounces=1 scrollEnabled=0 delegate=SBReusableSnapshotItemContainer
+      path: SBMainSwitcherWindow > UIView > SBOrientationTransformWrapperView > _SBOrientationTransformedContentView > UIView > UIView > SBReusableSnapshotItemContainer > UIScrollView
+--- WINDOW SBMainScreenActiveInterfaceOrientationWindow 0x1184cf470 level=10 hidden=1
+GESTURE view=SBMainScreenActiveInterfaceOrientationWindow 0x1184cf470 gr=_UISystemGestureGateGestureRecognizer 0x282c932a0 enabled=1 delegate=nil targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow
+GESTURE view=SBMainScreenActiveInterfaceOrientationWindow 0x1184cf470 gr=_UISystemGestureGateGestureRecognizer 0x282c930c0 enabled=1 delegate=nil targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow
+--- WINDOW UITextEffectsWindow 0x104279200 level=10 hidden=0
+--- WINDOW SBMainScreenActiveInterfaceOrientationWindow 0x103d4dca0 level=20 hidden=0
+GESTURE view=SBMainScreenActiveInterfaceOrientationWindow 0x103d4dca0 gr=_UISystemGestureGateGestureRecognizer 0x282c8c5a0 enabled=1 delegate=nil targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow
+GESTURE view=SBMainScreenActiveInterfaceOrientationWindow 0x103d4dca0 gr=_UISystemGestureGateGestureRecognizer 0x282c8c690 enabled=1 delegate=nil targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow
+GESTURE view=SBFloatingDockView 0x103d50640 gr=UIPanGestureRecognizer 0x103e75ef0 enabled=1 delegate=SBFloatingDockRootViewController targets= [SBFloatingDockRootViewController _handlePanGestureRecognizer:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView
+GESTURE view=SBIconView 0x117f38d10 gr=_UIDragLiftGestureRecognizer 0x117f39500 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f38d10 gr=_UIRelationshipGestureRecognizer 0x282a9d0a0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f38d10 gr=_UIDragAddItemsGesture 0x282fbc400 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f38d10 gr=_UIRelationshipGestureRecognizer 0x282a9cfc0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f38d10 gr=SBIconTapGestureRecognizer 0x282fbc500 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f38d10 gr=UITapGestureRecognizer 0x282fbd600 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3ab60 gr=_UIDragLiftGestureRecognizer 0x117f39e90 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3ab60 gr=_UIRelationshipGestureRecognizer 0x282a9d260 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3ab60 gr=_UIDragAddItemsGesture 0x282fbc600 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3ab60 gr=_UIRelationshipGestureRecognizer 0x282a9d180 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3ab60 gr=SBIconTapGestureRecognizer 0x282fbc700 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3ab60 gr=UITapGestureRecognizer 0x282fbd800 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3b060 gr=_UIDragLiftGestureRecognizer 0x117f3a3c0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3b060 gr=_UIRelationshipGestureRecognizer 0x282a9d420 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3b060 gr=_UIDragAddItemsGesture 0x282fbc800 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3b060 gr=_UIRelationshipGestureRecognizer 0x282a9d340 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3b060 gr=SBIconTapGestureRecognizer 0x282fbc900 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f3b060 gr=UITapGestureRecognizer 0x282fbda00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f481f0 gr=_UIDragLiftGestureRecognizer 0x117f3b720 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f481f0 gr=_UIRelationshipGestureRecognizer 0x282a9d5e0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f481f0 gr=_UIDragAddItemsGesture 0x282fbca00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f481f0 gr=_UIRelationshipGestureRecognizer 0x282a9d500 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f481f0 gr=SBIconTapGestureRecognizer 0x282fbcb00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f481f0 gr=UITapGestureRecognizer 0x282fbdc00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118444100 gr=_UIDragLiftGestureRecognizer 0x118442f80 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118444100 gr=_UIRelationshipGestureRecognizer 0x282a91a40 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118444100 gr=_UIDragAddItemsGesture 0x282f9c700 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118444100 gr=_UIRelationshipGestureRecognizer 0x282a91960 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118444100 gr=SBIconTapGestureRecognizer 0x282f9e900 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118444100 gr=UITapGestureRecognizer 0x282fb8600 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118445300 gr=_UIDragLiftGestureRecognizer 0x118444f10 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118445300 gr=_UIRelationshipGestureRecognizer 0x282a9d7a0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118445300 gr=_UIDragAddItemsGesture 0x282fb8000 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118445300 gr=_UIRelationshipGestureRecognizer 0x282a9d6c0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118445300 gr=SBIconTapGestureRecognizer 0x282fbcc00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x118445300 gr=UITapGestureRecognizer 0x282fb8800 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f49830 gr=_UIDragLiftGestureRecognizer 0x117f533d0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f49830 gr=_UIRelationshipGestureRecognizer 0x282a9d960 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f49830 gr=_UIDragAddItemsGesture 0x282fbcd00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f49830 gr=_UIRelationshipGestureRecognizer 0x282a9d880 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f49830 gr=SBIconTapGestureRecognizer 0x282fbce00 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f49830 gr=UITapGestureRecognizer 0x282fb8a00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f4a1d0 gr=_UIDragLiftGestureRecognizer 0x117f4a4d0 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f4a1d0 gr=_UIRelationshipGestureRecognizer 0x282a9db20 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f4a1d0 gr=_UIDragAddItemsGesture 0x282fbcf00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f4a1d0 gr=_UIRelationshipGestureRecognizer 0x282a9da40 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f4a1d0 gr=SBIconTapGestureRecognizer 0x282fbd000 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f4a1d0 gr=UITapGestureRecognizer 0x282fb8c00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f44390 gr=_UIDragLiftGestureRecognizer 0x117f44c50 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f44390 gr=_UIRelationshipGestureRecognizer 0x282a9dce0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f44390 gr=_UIDragAddItemsGesture 0x282fbd100 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f44390 gr=_UIRelationshipGestureRecognizer 0x282a9dc00 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f44390 gr=SBIconTapGestureRecognizer 0x282fbd200 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f44390 gr=UITapGestureRecognizer 0x282fb8e00 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f454c0 gr=_UIDragLiftGestureRecognizer 0x117f41d40 enabled=1 delegate=SBIconDragInteraction targets= [SBIconDragInteraction _dragSourceGestureStateChanged:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f454c0 gr=_UIRelationshipGestureRecognizer 0x282a9dea0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f454c0 gr=_UIDragAddItemsGesture 0x282fbd300 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f454c0 gr=_UIRelationshipGestureRecognizer 0x282a9ddc0 enabled=1 delegate=SBIconDragInteraction targets=
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f454c0 gr=SBIconTapGestureRecognizer 0x282fbd400 enabled=1 delegate=SBIconView targets= [SBIconView tapGestureDidChange:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+GESTURE view=SBIconView 0x117f454c0 gr=UITapGestureRecognizer 0x282fb9000 enabled=1 delegate=RFPickerGestureHandler targets= [RFPickerGestureHandler handleTap:]
+      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView
+--- WINDOW SBCoverSheetWindow 0x11843b430 level=1050 hidden=1
+GESTURE view=SBCoverSheetWindow 0x11843b430 gr=_UISystemGestureGateGestureRecognizer 0x282c96940 enabled=1 delegate=nil targets=
+      path: SBCoverSheetWindow
+GESTURE view=SBCoverSheetWindow 0x11843b430 gr=_UISystemGestureGateGestureRecognizer 0x282c96a30 enabled=1 delegate=nil targets=
+      path: SBCoverSheetWindow
+GESTURE view=SBCoverSheetWindow 0x11843b430 gr=UITapGestureRecognizer 0x282fbe500 enabled=1 delegate=nil targets= [STSmartTapManager lockscreenDoubleTapped:]
+      path: SBCoverSheetWindow
+GESTURE view=SBPagedScrollView 0x104995800 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f87b00 enabled=1 delegate=SBPagedScrollView targets= [SBPagedScrollView delayed:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView
+GESTURE view=SBPagedScrollView 0x104995800 gr=UIScrollViewPanGestureRecognizer 0x103ecf160 enabled=1 delegate=SBPagedScrollView targets= [SBPagedScrollView handlePan:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView
+GESTURE view=SBPagedScrollView 0x104995800 gr=_UIDragAutoScrollGestureRecognizer 0x282a96140 enabled=1 delegate=nil targets= [SBPagedScrollView _handleAutoScroll:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView
+GESTURE view=SBPagedScrollView 0x104995800 gr=UIScrollViewPagingSwipeGestureRecognizer 0x103d98690 enabled=1 delegate=SBPagedScrollView targets= [SBPagedScrollView _handleSwipe:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView
+SCROLL SBPagedScrollView 0x104995800 offset={1024, 0} size={3072, 768} inset={0, 0, 0, 0} paging=1 bounces=1 scrollEnabled=1 delegate=SBDashBoardView
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView
+GESTURE view=UILayoutContainerView 0x103eaf6d0 gr=UIScreenEdgePanGestureRecognizer 0x103eb3200 enabled=1 delegate=_UINavigationInteractiveTransition targets= [_UINavigationInteractiveTransition handleNavigationTransition:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView
+GESTURE view=SPUITextField 0x103d8aba0 gr=UITapGestureRecognizer 0x282f9d900 enabled=1 delegate=nil targets= [SPUITextField _tapRecognized:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField
+GESTURE view=UIScrollView 0x104965c00 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f9df00 enabled=1 delegate=UIScrollView targets= [UIScrollView delayed:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+GESTURE view=UIScrollView 0x104965c00 gr=UIScrollViewPanGestureRecognizer 0x103d8b460 enabled=1 delegate=UIScrollView targets= [UIScrollView handlePan:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+GESTURE view=UIScrollView 0x104965c00 gr=_UIDragAutoScrollGestureRecognizer 0x282a95ce0 enabled=1 delegate=nil targets= [UIScrollView _handleAutoScroll:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+SCROLL UIScrollView 0x104965c00 offset={0, 0} size={0, 0} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=1 delegate=SPUITextField
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=_UITextSelectionForceGesture 0x103d8bbb0 enabled=1 delegate=_UIKeyboardBasedTextSelectionInteraction targets= [_UIKeyboardBasedTextSelectionInteraction oneFingerForcePan:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=UIVariableDelayLoupeGesture 0x103d8b730 enabled=1 delegate=UITextLoupeInteraction targets= [UITextLoupeInteraction loupeGesture:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=UITextTapRecognizer 0x103d8b620 enabled=1 delegate=UITextSelectionInteraction targets= [UITextSelectionInteraction oneFingerTap:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=UITapAndAHalfRecognizer 0x103d6f3f0 enabled=1 delegate=UITextSelectionInteraction targets= [UITextSelectionInteraction tapAndAHalf:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=UITextTapRecognizer 0x103d6f2e0 enabled=1 delegate=UITextSelectionInteraction targets= [UITextSelectionInteraction oneFingerDoubleTap:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=_UIPanOrFlickGestureRecognizer 0x103d8b9c0 enabled=1 delegate=_UIKeyboardBasedTextSelectionInteraction targets= [_UIKeyboardBasedTextSelectionInteraction panningGesture:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=UITextTapRecognizer 0x103d8b8b0 enabled=1 delegate=_UIKeyboardBasedTextSelectionInteraction targets= [_UIKeyboardBasedTextSelectionInteraction twoFingerTap:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f90600 enabled=0 delegate=_MFAtomFieldEditor targets= [_MFAtomFieldEditor delayed:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=UIScrollViewPanGestureRecognizer 0x103eadac0 enabled=0 delegate=_MFAtomFieldEditor targets= [_MFAtomFieldEditor handlePan:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=_UIDragAutoScrollGestureRecognizer 0x282a95dc0 enabled=1 delegate=nil targets= [_MFAtomFieldEditor _handleAutoScroll:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=_UIDragLiftGestureRecognizer 0x103ea9ec0 enabled=1 delegate=UIDragInteraction targets= [UIDragInteraction _dragSourceGestureStateChanged:]
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=_UIRelationshipGestureRecognizer 0x282a96060 enabled=1 delegate=UIDragInteraction targets=
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=_UIDragAddItemsGesture 0x282f91d00 enabled=1 delegate=UIDragInteraction targets=
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=_MFAtomFieldEditor 0x104197a00 gr=_UIRelationshipGestureRecognizer 0x282a95f80 enabled=1 delegate=UIDragInteraction targets=
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+SCROLL _MFAtomFieldEditor 0x104197a00 offset={0, 0} size={500.5, 26.5} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=0 delegate=SPUITextField
+      path: SBCoverSheetWindow > SBFTouchPassThroughView > SBCoverSheetPositionView > SBFTouchPassThroughView > SBDashBoardView > SBFTouchPassThroughView > SBPagedScrollView > SBDashBoardPageViewBase > SBDashBoardTodayContentView > UILayoutContainerView > SPUINavigationBar > SPUISearchHeader > UIView > SPUITextField > UIScrollView > _MFAtomFieldEditor
+GESTURE view=CCUIScrollView 0x1041e8800 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282fad700 enabled=1 delegate=CCUIScrollView targets= [CCUIScrollView delayed:]
+GESTURE view=CCUIScrollView 0x1041e8800 gr=UIScrollViewPanGestureRecognizer 0x103ede880 enabled=1 delegate=CCUIScrollView targets= [CCUIScrollView handlePan:]
+GESTURE view=CCUIScrollView 0x1041e8800 gr=_UIDragAutoScrollGestureRecognizer 0x282a96760 enabled=1 delegate=nil targets= [CCUIScrollView _handleAutoScroll:]
+GESTURE view=CCUIModuleCollectionView 0x104179400 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f94c00 enabled=1 delegate=CCUIModuleCollectionView targets= [CCUIModuleCollectionView delayed:]
+GESTURE view=CCUIModuleCollectionView 0x104179400 gr=UIScrollViewPanGestureRecognizer 0x103eca430 enabled=1 delegate=CCUIModuleCollectionView targets= [CCUIModuleCollectionView handlePan:]
+GESTURE view=CCUIModuleCollectionView 0x104179400 gr=_UIDragAutoScrollGestureRecognizer 0x282a96e60 enabled=1 delegate=nil targets= [CCUIModuleCollectionView _handleAutoScroll:]
+SCROLL CCUIModuleCollectionView 0x104179400 offset={0, 0} size={348, 412} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=1 delegate=nil
+GESTURE view=UIView 0x103ec0bf0 gr=UITouchForceGestureRecognizer 0x103dbe9a0 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x103ea42d0 gr=UITapGestureRecognizer 0x282f95200 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=UIView 0x103ea4fc0 gr=UILongPressGestureRecognizer 0x103ea4ab0 enabled=1 delegate=CCUIAppLauncherViewController targets= [CCUIAppLauncherViewController _handlePressGesture:]
+GESTURE view=CCUIButtonModuleView 0x103ea51a0 gr=UILongPressGestureRecognizer 0x103ed00d0 enabled=1 delegate=CCUIButtonModuleView targets= [CCUIButtonModuleView _handlePressGesture:]
+GESTURE view=UIView 0x103dc2dd0 gr=UITouchForceGestureRecognizer 0x103dc06e0 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x103dc3190 gr=UITapGestureRecognizer 0x282f8f700 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=CCUIModuleSliderView 0x103e9bdd0 gr=UIPanGestureRecognizer 0x103ea5610 enabled=1 delegate=CCUIModuleSliderView targets= [CCUIModuleSliderView _handleValueChangeGestureRecognizer:]
+GESTURE view=CCUIModuleSliderView 0x103e9bdd0 gr=UITapGestureRecognizer 0x282f89f00 enabled=0 delegate=CCUIModuleSliderView targets= [CCUIModuleSliderView _handleValueTapGestureRecognizer:]
+GESTURE view=UIView 0x103dc43d0 gr=UITouchForceGestureRecognizer 0x103dd5df0 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x103dc4790 gr=UITapGestureRecognizer 0x282f82400 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=UIView 0x103dc4da0 gr=UILongPressGestureRecognizer 0x103dc6600 enabled=1 delegate=MPAVAirPlayMirroringMenuModuleViewController targets= [MPAVAirPlayMirroringMenuModuleViewController _handlePressGesture:]
+GESTURE view=CCUIButtonModuleView 0x103dc4f80 gr=UILongPressGestureRecognizer 0x103dc5820 enabled=1 delegate=CCUIButtonModuleView targets= [CCUIButtonModuleView _handlePressGesture:]
+GESTURE view=UITableView 0x104939c00 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f8ec00 enabled=1 delegate=UITableView targets= [UITableView delayed:]
+GESTURE view=UITableView 0x104939c00 gr=UIScrollViewPanGestureRecognizer 0x103dccfd0 enabled=1 delegate=UITableView targets= [UITableView handlePan:]
+GESTURE view=UITableView 0x104939c00 gr=_UIDragAutoScrollGestureRecognizer 0x282a8a680 enabled=1 delegate=nil targets= [UITableView _handleAutoScroll:]
+GESTURE view=UITableView 0x104939c00 gr=_UISwipeActionPanGestureRecognizer 0x103dcd4b0 enabled=1 delegate=UISwipeHandler targets= [UISwipeHandler _swipeRecognizerDidRecognize:]
+GESTURE view=UITableView 0x104939c00 gr=UISwipeDismissalGestureRecognizer 0x282c8e490 enabled=0 delegate=UISwipeHandler targets= [UISwipeHandler _dismissalRecognizerDidRecognize:]
+SCROLL UITableView 0x104939c00 offset={0, 0} size={0, 176} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=1 delegate=MPAVOutputDeviceTableViewController
+GESTURE view=UIView 0x103dd86d0 gr=UITouchForceGestureRecognizer 0x103eeb0f0 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x103dd8a90 gr=UITapGestureRecognizer 0x282f8a800 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=CCUIButtonModuleView 0x103dd9280 gr=UILongPressGestureRecognizer 0x103d8c570 enabled=1 delegate=CCUIButtonModuleView targets= [CCUIButtonModuleView _handlePressGesture:]
+GESTURE view=UIView 0x103eec250 gr=UITouchForceGestureRecognizer 0x103de1940 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x103eec610 gr=UITapGestureRecognizer 0x282f80900 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=UIScrollView 0x104830800 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282fa0600 enabled=1 delegate=UIScrollView targets= [UIScrollView delayed:]
+GESTURE view=UIScrollView 0x104830800 gr=UIScrollViewPanGestureRecognizer 0x103db4cb0 enabled=1 delegate=UIScrollView targets= [UIScrollView handlePan:]
+GESTURE view=UIScrollView 0x104830800 gr=_UIDragAutoScrollGestureRecognizer 0x282a89f80 enabled=1 delegate=nil targets= [UIScrollView _handleAutoScroll:]
+SCROLL UIScrollView 0x104830800 offset={0, 0} size={0, 0} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=1 delegate=nil
+GESTURE view=CCUIRoundButton 0x103eed610 gr=UILongPressGestureRecognizer 0x103eee4b0 enabled=1 delegate=CCUIRoundButton targets= [CCUIRoundButton _handlePressGesture:]
+GESTURE view=CCUIRoundButton 0x103ddaf20 gr=UILongPressGestureRecognizer 0x103eef020 enabled=1 delegate=CCUIRoundButton targets= [CCUIRoundButton _handlePressGesture:]
+GESTURE view=CCUIRoundButton 0x103ddaf20 gr=UILongPressGestureRecognizer 0x103db7110 enabled=1 delegate=nil targets= [CCUIConnectivityCellularDataViewController expandCellular:]
+GESTURE view=CCUIRoundButton 0x103eef5f0 gr=UILongPressGestureRecognizer 0x103ef0300 enabled=1 delegate=CCUIRoundButton targets= [CCUIRoundButton _handlePressGesture:]
+GESTURE view=CCUIRoundButton 0x103eef5f0 gr=UILongPressGestureRecognizer 0x103ee3c70 enabled=1 delegate=nil targets= [CCUIConnectivityWifiViewController expandWifi:]
+GESTURE view=CCUIRoundButton 0x103ddc360 gr=UILongPressGestureRecognizer 0x103ddc5c0 enabled=1 delegate=CCUIRoundButton targets= [CCUIRoundButton _handlePressGesture:]
+GESTURE view=CCUIRoundButton 0x103ddc360 gr=UILongPressGestureRecognizer 0x103ee45f0 enabled=1 delegate=nil targets= [CCUIConnectivityBluetoothViewController expandBluetooth:]
+GESTURE view=CCUIRoundButton 0x103dde6b0 gr=UILongPressGestureRecognizer 0x103dc3820 enabled=1 delegate=CCUIRoundButton targets= [CCUIRoundButton _handlePressGesture:]
+GESTURE view=CCUIRoundButton 0x103de05b0 gr=UILongPressGestureRecognizer 0x103de1250 enabled=1 delegate=CCUIRoundButton targets= [CCUIRoundButton _handlePressGesture:]
+GESTURE view=CCUIRoundButton 0x103de05b0 gr=UILongPressGestureRecognizer 0x103db85d0 enabled=1 delegate=nil targets= [CCUIConnectivityHotspotViewController openHotspotSettings:]
+GESTURE view=UIView 0x103de2480 gr=UITouchForceGestureRecognizer 0x103de4760 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x103de2910 gr=UITapGestureRecognizer 0x282f82500 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=UIView 0x103de2f20 gr=UILongPressGestureRecognizer 0x103de4380 enabled=1 delegate=CCUIAppLauncherViewController targets= [CCUIAppLauncherViewController _handlePressGesture:]
+GESTURE view=CCUIButtonModuleView 0x103de3100 gr=UILongPressGestureRecognizer 0x103de37a0 enabled=1 delegate=CCUIButtonModuleView targets= [CCUIButtonModuleView _handlePressGesture:]
+GESTURE view=UIView 0x103de5540 gr=UITouchForceGestureRecognizer 0x103ef9e30 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x103de5900 gr=UITapGestureRecognizer 0x282f8bb00 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=UIView 0x103ef3bd0 gr=UIPanGestureRecognizer 0x103ea4030 enabled=1 delegate=CCUIModuleSliderView targets= [CCUIModuleSliderView _handleValueChangeGestureRecognizer:]
+GESTURE view=UIView 0x103ef3bd0 gr=UITapGestureRecognizer 0x282f8b400 enabled=1 delegate=CCUIModuleSliderView targets= [CCUIModuleSliderView _handleValueTapGestureRecognizer:]
+GESTURE view=CCUIButtonModuleView 0x103ef3e10 gr=UILongPressGestureRecognizer 0x103ef37e0 enabled=1 delegate=CCUIButtonModuleView targets= [CCUIButtonModuleView _handlePressGesture:]
+GESTURE view=UIView 0x103efa970 gr=UITouchForceGestureRecognizer 0x103de7380 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x103efad30 gr=UITapGestureRecognizer 0x282f80a00 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=UIView 0x103de5f10 gr=UILongPressGestureRecognizer 0x103de6fa0 enabled=1 delegate=CCUIAppLauncherViewController targets= [CCUIAppLauncherViewController _handlePressGesture:]
+GESTURE view=CCUIButtonModuleView 0x103ddf0c0 gr=UILongPressGestureRecognizer 0x103de60f0 enabled=1 delegate=CCUIButtonModuleView targets= [CCUIButtonModuleView _handlePressGesture:]
+GESTURE view=UIView 0x103de85a0 gr=UITouchForceGestureRecognizer 0x103de8db0 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x103de89d0 gr=UITapGestureRecognizer 0x282f83400 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=UIScrollView 0x1041e3e00 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282f90c00 enabled=0 delegate=UIScrollView targets= [UIScrollView delayed:]
+GESTURE view=UIScrollView 0x1041e3e00 gr=UIScrollViewPanGestureRecognizer 0x103ed68f0 enabled=0 delegate=UIScrollView targets= [UIScrollView handlePan:]
+GESTURE view=UIScrollView 0x1041e3e00 gr=_UIDragAutoScrollGestureRecognizer 0x282a96d80 enabled=1 delegate=nil targets= [UIScrollView _handleAutoScroll:]
+GESTURE view=UIScrollView 0x1041e3e00 gr=_MediaControlsTapHoldGestureRecognizer 0x282c94b40 enabled=0 delegate=MediaControlsEndpointsViewController targets= [MediaControlsEndpointsViewController _handleScrollViewTap:]
+SCROLL UIScrollView 0x1041e3e00 offset={0, 0} size={142, 142} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=0 delegate=MediaControlsEndpointsViewController
+GESTURE view=UITableView 0x1040d4400 gr=UIScrollViewDelayedTouchesBeganGestureRecognizer 0x282fde600 enabled=1 delegate=UITableView targets= [UITableView delayed:]
+GESTURE view=UITableView 0x1040d4400 gr=UIScrollViewPanGestureRecognizer 0x1184a2820 enabled=1 delegate=UITableView targets= [UITableView handlePan:]
+GESTURE view=UITableView 0x1040d4400 gr=_UIDragAutoScrollGestureRecognizer 0x282a94d20 enabled=1 delegate=nil targets= [UITableView _handleAutoScroll:]
+GESTURE view=UITableView 0x1040d4400 gr=_UISwipeActionPanGestureRecognizer 0x1184a2b00 enabled=1 delegate=UISwipeHandler targets= [UISwipeHandler _swipeRecognizerDidRecognize:]
+GESTURE view=UITableView 0x1040d4400 gr=UISwipeDismissalGestureRecognizer 0x282c923a0 enabled=0 delegate=UISwipeHandler targets= [UISwipeHandler _dismissalRecognizerDidRecognize:]
+SCROLL UITableView 0x1040d4400 offset={0, 0} size={142, 52} inset={0, 0, 0, 0} paging=0 bounces=1 scrollEnabled=1 delegate=MediaControlsRoutingViewController
+GESTURE view=UITableViewCellContentView 0x117fbbb70 gr=UILongPressGestureRecognizer 0x103ec4d10 enabled=1 delegate=MPAVRoutingTableViewCell targets= [MPAVRoutingTableViewCell _longPressGestureRecognized:]
+GESTURE view=MediaControlsMasterVolumeSlider 0x118491ed0 gr=UILongPressGestureRecognizer 0x118492470 enabled=1 delegate=MediaControlsMasterVolumeSlider targets= [MediaControlsMasterVolumeSlider handleLongPress:]
+GESTURE view=MediaControlsRoutingCornerView 0x11848d3d0 gr=UITapGestureRecognizer 0x282fd9100 enabled=1 delegate=nil targets= [MRPlatterViewController _routingCornerViewReceivedTap:]
+GESTURE view=UIView 0x117f06860 gr=UITouchForceGestureRecognizer 0x103dedb90 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x117f06c20 gr=UITapGestureRecognizer 0x282f82200 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=CCUIVolumeSliderView 0x103de96a0 gr=UIPanGestureRecognizer 0x117f01040 enabled=1 delegate=CCUIVolumeSliderView targets= [CCUIVolumeSliderView _handleValueChangeGestureRecognizer:]
+GESTURE view=CCUIVolumeSliderView 0x103de96a0 gr=UITapGestureRecognizer 0x282f8de00 enabled=0 delegate=CCUIVolumeSliderView targets= [CCUIVolumeSliderView _handleValueTapGestureRecognizer:]
+GESTURE view=UIView 0x103dee6d0 gr=UITouchForceGestureRecognizer 0x117f0abf0 enabled=1 delegate=_UIPreviewInteractionGestureRecognizerTouchForceProvider targets= [_UIPreviewInteractionGestureRecognizerTouchForceProvider _handleGestureRecognizer:]
+GESTURE view=CCUIContentModuleBackgroundView 0x103deea90 gr=UITapGestureRecognizer 0x282f8d500 enabled=1 delegate=nil targets= [CCUIContentModuleContainerViewController _handleTapGestureRecognizer:]
+GESTURE view=CCUIButtonModuleView 0x103def280 gr=UILongPressGestureRecognizer 0x103def920 enabled=1 delegate=CCUIButtonModuleView targets= [CCUIButtonModuleView _handlePressGesture:]
+--- WINDOW SSScreenshotsWindow 0x103df96f0 level=1115 hidden=0
+GESTURE view=SSScreenshotsWindow 0x103df96f0 gr=_UISystemGestureGateGestureRecognizer 0x282c96ee0 enabled=1 delegate=nil targets=
+      path: SSScreenshotsWindow
+GESTURE view=SSScreenshotsWindow 0x103df96f0 gr=_UISystemGestureGateGestureRecognizer 0x282c96fd0 enabled=1 delegate=nil targets=
+      path: SSScreenshotsWindow
+--- WINDOW SBAlertItemWindow 0x118400540 level=2000 hidden=1
+GESTURE view=SBAlertItemWindow 0x118400540 gr=_UISystemGestureGateGestureRecognizer 0x282c970c0 enabled=1 delegate=nil targets=
+      path: SBAlertItemWindow
+GESTURE view=SBAlertItemWindow 0x118400540 gr=_UISystemGestureGateGestureRecognizer 0x282c971b0 enabled=1 delegate=nil targets=
+      path: SBAlertItemWindow
+########## GESTURES END

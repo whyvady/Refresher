@@ -61,10 +61,10 @@ static void RFLabelsApply(SBIconView *view) {
 
 %ctor {
     if (!RFIsSpringBoard()) return;
-    RFLabelsHidden = RFBoolPreference(@"hideLabels", NO);
+    RFLabelsHidden = !RFBoolPreference(@"showLabels", YES);
 
     RFOnPreferencesChange(^{
-        BOOL hidden = RFBoolPreference(@"hideLabels", NO);
+        BOOL hidden = !RFBoolPreference(@"showLabels", YES);
         if (hidden == RFLabelsHidden) return;
         RFLabelsHidden = hidden;
         for (SBIconView *view in RFIconViews()) RFLabelsApply(view);

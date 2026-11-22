@@ -1,0 +1,250 @@
+415:[TRACE] KEYWORD SBIconBadgeView 0x1020700b0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=1
+416-   path: SBIconView > SBIconBadgeView
+417-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+418-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+419-   bt 4   SpringBoard                         0x00000001010fba4c SpringBoard + 981580
+420-   bt 5   SpringBoard                         0x00000001010c0284 SpringBoard + 737924
+421-   bt 6   SpringBoard                         0x00000001010befac SpringBoard + 733100
+422-   bt 7   SpringBoard                         0x00000001010f6d60 SpringBoard + 961888
+423-   bt 8   SpringBoard                         0x0000000101055cd8 SpringBoard + 302296
+424-   bt 9   SpringBoard                         0x0000000101296d78 SpringBoard + 2665848
+425-   bt 10  CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+426-   bt 11  SpringBoard                         0x00000001010559c0 SpringBoard + 301504
+427-
+428:[TRACE] KEYWORD SBIconBadgeView 0x1020700b0 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+429-   path: SBIconView > SBIconBadgeView
+430-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+431-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+432-   bt 4   SpringBoard                         0x00000001010fba4c SpringBoard + 981580
+433-   bt 5   SpringBoard                         0x00000001010c0284 SpringBoard + 737924
+434-   bt 6   SpringBoard                         0x00000001010befac SpringBoard + 733100
+435-   bt 7   SpringBoard                         0x00000001010f6d60 SpringBoard + 961888
+436-   bt 8   SpringBoard                         0x0000000101055cd8 SpringBoard + 302296
+437-   bt 9   SpringBoard                         0x0000000101296dc8 SpringBoard + 2665928
+438-   bt 10  CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+439-   bt 11  SpringBoard                         0x00000001010559c0 SpringBoard + 301504
+440-
+441-[TRACE] DOCK SBIconView 0x10206e850 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=3
+442-   path: SBFloatingDockIconListView > SBIconView
+--
+480:[TRACE] KEYWORD SBDockSuggestionsIconListView 0x10206f660 frame={{0, 0}, {768, 124}} hidden=0 alpha=1.00 axId=Recent icon list view
+481-   path: SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBDockSuggestionsIconListView
+482-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+483-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+484-   bt 4   SpringBoard                         0x00000001015cca4c SpringBoard + 6031948
+485-   bt 5   SpringBoard                         0x0000000101458a54 SpringBoard + 4508244
+486-   bt 6   UIKitCore                           0x00000001df986224 <redacted> + 1012
+487-   bt 7   SpringBoard                         0x0000000101054014 SpringBoard + 294932
+488-   bt 8   SpringBoard                         0x000000010107d39c SpringBoard + 463772
+489-   bt 9   SpringBoard                         0x0000000101458e10 SpringBoard + 4509200
+490-   bt 10  SpringBoard                         0x0000000101458fa0 SpringBoard + 4509600
+491-   bt 11  SpringBoard                         0x00000001014dd2cc SpringBoard + 5051084
+492-
+493-[TRACE] DOCK UIVisualEffectView 0x102075670 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=2
+494-   path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > _UIBackdropView > UIVisualEffectView
+--
+506:[TRACE] KEYWORD MediaControlsTimeControl 0x101c69880 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=7
+507-   path: MediaControlsContainerView > UIVisualEffectView > _UIVisualEffectContentView > MediaControlsTimeControl
+508-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+509-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+510-   bt 4   MediaControls                       0x00000001d8acef98 <redacted> + 436
+511-   bt 5   MediaControls                       0x00000001d8a983ac <redacted> + 132
+512-   bt 6   MediaControls                       0x00000001d8a9e804 <redacted> + 304
+513-   bt 7   MediaControls                       0x00000001d8a9f024 <redacted> + 88
+514-   bt 8   SpringBoard                         0x00000001015ec054 SpringBoard + 6160468
+515-   bt 9   SpringBoard                         0x0000000101569110 SpringBoard + 5624080
+516-   bt 10  SpringBoard                         0x00000001012ee4f4 SpringBoard + 3024116
+517-   bt 11  SpringBoard                         0x000000010154b1a8 SpringBoard + 5501352
+518-
+519-[TRACE] DOCK SBIconView 0x117f68030 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+520-   path: SBFloatingDockIconListView > SBIconView
+--
+545:[TRACE] KEYWORD SBIconParallaxBadgeView 0x11826aea0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=1
+546-   path: SBIconView > SBIconParallaxBadgeView
+547-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+548-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+549-   bt 4   SpringBoard                         0x00000001010fba4c SpringBoard + 981580
+550-   bt 5   SpringBoard                         0x00000001010c0284 SpringBoard + 737924
+551-   bt 6   SpringBoard                         0x00000001010befac SpringBoard + 733100
+552-   bt 7   SpringBoard                         0x00000001010f6d60 SpringBoard + 961888
+553-   bt 8   SpringBoard                         0x0000000101055cd8 SpringBoard + 302296
+554-   bt 9   SpringBoard                         0x0000000101296d78 SpringBoard + 2665848
+555-   bt 10  CoreFoundation                      0x00000001b39c4094 <redacted> + 144
+556-   bt 11  SpringBoard                         0x00000001010559c0 SpringBoard + 301504
+557-
+558:[TRACE] KEYWORD SBIconParallaxBadgeView 0x11826aea0 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+559-   path: UIView > SBIconParallaxBadgeView
+560-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+561-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+562-   bt 4   SpringBoard                         0x000000010140af04 SpringBoard + 4189956
+563-   bt 5   UIKitCore                           0x00000001e03b98f0 <redacted> + 104
+564-   bt 6   SpringBoard                         0x00000001010e31fc SpringBoard + 881148
+565-   bt 7   SpringBoard                         0x000000010145a280 SpringBoard + 4514432
+566-   bt 8   SpringBoard                         0x00000001010c0df8 SpringBoard + 740856
+567-   bt 9   SpringBoard                         0x00000001010f6d74 SpringBoard + 961908
+568-   bt 10  SpringBoard                         0x0000000101055cd8 SpringBoard + 302296
+569-   bt 11  SpringBoard                         0x0000000101296d78 SpringBoard + 2665848
+570-
+571-[TRACE] DOCK SBIconView 0x118269fe0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+572-   path: SBFloatingDockIconListView > SBIconView
+--
+649:[TRACE] KEYWORD SBIconParallaxBadgeView 0x117f5cbb0 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=1
+650-   path: SBIconView > SBIconParallaxBadgeView
+651-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+652-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+653-   bt 4   SpringBoard                         0x00000001010fba4c SpringBoard + 981580
+654-   bt 5   SpringBoard                         0x00000001010c0284 SpringBoard + 737924
+655-   bt 6   SpringBoard                         0x00000001010befac SpringBoard + 733100
+656-   bt 7   SpringBoard                         0x00000001010f6d60 SpringBoard + 961888
+657-   bt 8   SpringBoard                         0x0000000101055cd8 SpringBoard + 302296
+658-   bt 9   SpringBoard                         0x0000000101296d78 SpringBoard + 2665848
+659-   bt 10  CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+660-   bt 11  SpringBoard                         0x00000001010559c0 SpringBoard + 301504
+661-
+662:[TRACE] KEYWORD SBIconParallaxBadgeView 0x117f5cbb0 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+663-   path: UIView > SBIconParallaxBadgeView
+664-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+665-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+666-   bt 4   SpringBoard                         0x000000010140af04 SpringBoard + 4189956
+667-   bt 5   UIKitCore                           0x00000001e03b98f0 <redacted> + 104
+668-   bt 6   SpringBoard                         0x00000001010e31fc SpringBoard + 881148
+669-   bt 7   SpringBoard                         0x000000010145a280 SpringBoard + 4514432
+670-   bt 8   SpringBoard                         0x00000001010c0df8 SpringBoard + 740856
+671-   bt 9   SpringBoard                         0x00000001010f6d74 SpringBoard + 961908
+672-   bt 10  SpringBoard                         0x0000000101055cd8 SpringBoard + 302296
+673-   bt 11  SpringBoard                         0x0000000101296d78 SpringBoard + 2665848
+674-
+675-[TRACE] DOCK SBIconView 0x118262430 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+676-   path: SBFloatingDockIconListView > SBIconView
+--
+818:[TRACE] KEYWORD SBIconParallaxBadgeView 0x117f59d00 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=1
+819-   path: SBIconView > SBIconParallaxBadgeView
+820-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+821-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+822-   bt 4   SpringBoard                         0x00000001010fba4c SpringBoard + 981580
+823-   bt 5   SpringBoard                         0x00000001010c0284 SpringBoard + 737924
+824-   bt 6   SpringBoard                         0x00000001010befac SpringBoard + 733100
+825-   bt 7   SpringBoard                         0x00000001010f6d60 SpringBoard + 961888
+826-   bt 8   SpringBoard                         0x0000000101055cd8 SpringBoard + 302296
+827-   bt 9   SpringBoard                         0x0000000101296d78 SpringBoard + 2665848
+828-   bt 10  CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+829-   bt 11  SpringBoard                         0x00000001010559c0 SpringBoard + 301504
+830-
+831:[TRACE] KEYWORD SBIconParallaxBadgeView 0x117f59d00 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+832-   path: UIView > SBIconParallaxBadgeView
+833-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+834-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+835-   bt 4   SpringBoard                         0x000000010140af04 SpringBoard + 4189956
+836-   bt 5   UIKitCore                           0x00000001e03b98f0 <redacted> + 104
+837-   bt 6   SpringBoard                         0x00000001010e31fc SpringBoard + 881148
+838-   bt 7   SpringBoard                         0x000000010145a280 SpringBoard + 4514432
+839-   bt 8   SpringBoard                         0x00000001010c0df8 SpringBoard + 740856
+840-   bt 9   SpringBoard                         0x00000001010f6d74 SpringBoard + 961908
+841-   bt 10  SpringBoard                         0x0000000101055cd8 SpringBoard + 302296
+842-   bt 11  SpringBoard                         0x0000000101296d78 SpringBoard + 2665848
+843-
+844-[TRACE] DOCK SBIconView 0x1182544f0 frame={{0, 0}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+845-   path: SBFloatingDockIconListView > SBIconView
+--
+948:[TRACE] KEYWORD SBClockApplicationIconImageView 0x11827ff60 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=5
+949-   path: SBIconView > SBClockApplicationIconImageView
+950-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+951-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+952-   bt 4   SpringBoard                         0x00000001010bf11c SpringBoard + 733468
+953-   bt 5   SpringBoard                         0x00000001010bef64 SpringBoard + 733028
+954-   bt 6   SpringBoard                         0x00000001010f6d60 SpringBoard + 961888
+955-   bt 7   SpringBoard                         0x0000000101055cd8 SpringBoard + 302296
+956-   bt 8   SpringBoard                         0x0000000101296d78 SpringBoard + 2665848
+957-   bt 9   CoreFoundation                      0x00000001b39c5438 <redacted> + 160
+958-   bt 10  SpringBoard                         0x00000001010559c0 SpringBoard + 301504
+959-   bt 11  SpringBoard                         0x0000000101055688 SpringBoard + 300680
+960-
+961-[TRACE] DOCK UIImageView 0x11829ec90 frame={{31.75, 633}, {0, 0}} hidden=0 alpha=1.00 image=[143x143@2x asset=8919543C-025A-4F86-94DA-3FA79FF168B4 tmpl=0] hasContents
+962-   path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > UIImageView
+--
+974:[TRACE] KEYWORD MediaControlsTimeControl 0x1182b7c60 frame={{0, 0}, {0, 0}} hidden=0 alpha=1.00 sublayers=7
+975-   path: MediaControlsContainerView > UIVisualEffectView > _UIVisualEffectContentView > MediaControlsTimeControl
+976-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+977-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+978-   bt 4   MediaControls                       0x00000001d8acef98 <redacted> + 436
+979-   bt 5   MediaControls                       0x00000001d8a983ac <redacted> + 132
+980-   bt 6   MediaControls                       0x00000001d8a9e804 <redacted> + 304
+981-   bt 7   MediaControls                       0x00000001d8a9f378 <redacted> + 28
+982-   bt 8   MediaControls                       0x00000001d8aab888 <redacted> + 224
+983-   bt 9   MediaControls                       0x00000001d8abe128 <redacted> + 92
+984-   bt 10  MediaControls                       0x00000001d8abacf4 <redacted> + 160
+985-   bt 11  Foundation                          0x00000001b4513a6c <redacted> + 756
+986-
+987:[TRACE] KEYWORD SBIconParallaxBadgeView 0x11826aea0 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+988-   path: SBIconView > SBIconParallaxBadgeView
+989-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+990-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+991-   bt 4   SpringBoard                         0x00000001010e32b4 SpringBoard + 881332
+992-   bt 5   SpringBoard                         0x00000001010e2d20 SpringBoard + 879904
+993-   bt 6   SpringBoard                         0x00000001010bf398 SpringBoard + 734104
+994-   bt 7   SpringBoard                         0x00000001010e2808 SpringBoard + 878600
+995-   bt 8   SpringBoard                         0x00000001010e27a8 SpringBoard + 878504
+996-   bt 9   SpringBoard                         0x0000000101417664 SpringBoard + 4240996
+997-   bt 10  SpringBoard                         0x0000000101416870 SpringBoard + 4237424
+998-   bt 11  SpringBoard                         0x000000010119c54c SpringBoard + 1639756
+999-
+1000:[TRACE] KEYWORD SBIconParallaxBadgeView 0x117f5cbb0 frame={{0, 0}, {26, 26}} hidden=0 alpha=1.00 sublayers=1
+1001-   path: SBIconView > SBIconParallaxBadgeView
+1002-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+1003-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+1004-   bt 4   SpringBoard                         0x00000001010e32b4 SpringBoard + 881332
+1005-   bt 5   SpringBoard                         0x00000001010e2d20 SpringBoard + 879904
+1006-   bt 6   SpringBoard                         0x00000001010bf398 SpringBoard + 734104
+1007-   bt 7   SpringBoard                         0x00000001010e2808 SpringBoard + 878600
+1008-   bt 8   SpringBoard                         0x00000001010e27a8 SpringBoard + 878504
+1009-   bt 9   SpringBoard                         0x0000000101417664 SpringBoard + 4240996
+1010-   bt 10  SpringBoard                         0x0000000101416870 SpringBoard + 4237424
+1011-   bt 11  SpringBoard                         0x000000010119c54c SpringBoard + 1639756
+1012-
+1013:[TRACE] KEYWORD UIStatusBarTimeItemView 0x117f91af0 frame={{53, 0}, {54, 20}} hidden=0 alpha=0.00 sublayers=1
+1014-   path: UIStatusBarWindow > UIStatusBar > UIStatusBarForegroundView > UIStatusBarTimeItemView
+1015-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+1016-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+1017-   bt 4   UIKitCore                           0x00000001e00aebac <redacted> + 412
+1018-   bt 5   UIKitCore                           0x00000001e00ae54c <redacted> + 184
+1019-   bt 6   UIKitCore                           0x00000001e00aaa08 <redacted> + 80
+1020-   bt 7   UIKitCore                           0x00000001e03b98f0 <redacted> + 104
+1021-   bt 8   UIKitCore                           0x00000001e00aa860 <redacted> + 236
+1022-   bt 9   UIKitCore                           0x00000001e00a3d30 <redacted> + 636
+1023-   bt 10  SpringBoard                         0x0000000101120c38 SpringBoard + 1133624
+1024-   bt 11  SpringBoard                         0x000000010113744c SpringBoard + 1225804
+1025-
+1026:[TRACE] KEYWORD UIStatusBarTimeItemView 0x1182dbde0 frame={{6, 0}, {60, 24}} hidden=0 alpha=0.00 sublayers=1
+1027-   path: UIWindow > UIStatusBar > UIStatusBarForegroundView > UIStatusBarTimeItemView
+1028-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+1029-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+1030-   bt 4   UIKitCore                           0x00000001e00aebac <redacted> + 412
+1031-   bt 5   UIKitCore                           0x00000001e00ae54c <redacted> + 184
+1032-   bt 6   UIKitCore                           0x00000001e00a9ddc <redacted> + 720
+1033-   bt 7   UIKitCore                           0x00000001e00aa4f0 <redacted> + 1060
+1034-   bt 8   UIKitCore                           0x00000001e009ef1c <redacted> + 152
+1035-   bt 9   UIKitCore                           0x00000001e00b3960 <redacted> + 220
+1036-   bt 10  UIKitCore                           0x00000001e03b20a0 <redacted> + 888
+1037-   bt 11  UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+1038-
+1039-[TRACE] DOCK UIImageView 0x1182d3dc0 frame={{803.88999999999999, 653.63999999999999}, {0, 0}} hidden=0 alpha=1.00 image=[nil]
+1040-   path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView > UIView > SBIconImageView > UIImageView
+--
+1052:[TRACE] KEYWORD UIStatusBarTimeItemView 0x1182e3170 frame={{0, 0}, {54, 20}} hidden=0 alpha=0.00 hasContents
+1053-   path: UIStatusBarForegroundView > UIStatusBarTimeItemView
+1054-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+1055-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+1056-   bt 4   UIKitCore                           0x00000001e00aebac <redacted> + 412
+1057-   bt 5   UIKitCore                           0x00000001e00ae54c <redacted> + 184
+1058-   bt 6   UIKitCore                           0x00000001e00a9ddc <redacted> + 720
+1059-   bt 7   UIKitCore                           0x00000001e00aa4f0 <redacted> + 1060
+1060-   bt 8   UIKitCore                           0x00000001e00a177c <redacted> + 352
+1061-   bt 9   UIKitCore                           0x00000001e03b98f0 <redacted> + 104
+1062-   bt 10  UIKitCore                           0x00000001e00a125c <redacted> + 796
+1063-   bt 11  UIKitCore                           0x00000001e009fb7c <redacted> + 556
+1064-
+1065:[TRACE] KEYWORD UIStatusBarTimeItemView 0x11280d6d0 frame={{0, 0}, {60, 24}} hidden=0 alpha=0.00 sublayers=1
+1066-   path: UIStatusBarForegroundView > UIStatusBarTimeItemView
+1067-   bt 2   UIKitCore                           0x00000001e03b1c8c <redacted> + 760
+1068-   bt 3   UIKitCore                           0x00000001e03c10f8 <redacted> + 1740
+1069-   bt 4   UIKitCore                           0x00000001e00aebac <redacted> + 412

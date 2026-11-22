@@ -1,0 +1,483 @@
+=== TCLASS SBRootFolderView : SBFolderView : UIView : UIResponder : NSObject
+    ivar _dockView  @"SBDockView"
+    ivar _dockListView  @"SBDockIconListView"
+    ivar _dockViewBorrowed  B
+    ivar _idleTextView  @"UILabel"
+    ivar _parallaxSettings  @"SBFParallaxSettings"
+    ivar _parallaxDisabledReasons  @"NSMutableSet"
+    ivar _searchPulldownWrapperView  @"_SBRootFolderLayoutWrapperView"
+    ivar _searchableTodayWrapperView  @"_SBRootFolderLayoutWrapperView"
+    ivar _searchBackdropView  @"SBSearchBackdropView"
+    ivar _minusPageAnimationStepper  @"_SBMinusPageStepper"
+    ivar _baseOffsetForDeterminingScrollToSearchThreshold  d
+    ivar _contentOffsetWhenScrollToSearchBeganDragging  {CGPoint="x"d"y"d}
+    ivar _currentPageIndexWhenScrollToSearchBeganDragging  q
+    ivar _dockListHeightWhenScrollToSearchBeganDragging  d
+    ivar _pageWidthWhenScrollToSearchBeganDragging  d
+    ivar _retryingAutoScrollToSearchDueToUnexpectedContentOffset  B
+    ivar _scrollToSearchIsDraggingOrAnimating  B
+    ivar _scrollToSearchIsBeingPresentedOrDismissedAutomatically  B
+    ivar _searchWasVisibleWhenScrollToSearchBeganDragging  B
+    ivar _targetPageIndexForAutoScrollToSearch  q
+    ivar _isTodayViewBouncing  B
+    ivar _todayViewTransitionDockModifier  @"<SBDockOffscreenFractionModifying>"
+    ivar _dockOffscreenProgressSettingClients  @"NSHashTable"
+    ivar _spotlightViewController  @"SBHomeScreenSpotlightViewController"
+    ivar _todayViewController  @"SBHomeScreenTodayViewController"
+    ivar _spotlightLegibilityProvider  @"SBSpotlightLegibilityProvider"
+    ivar _currentTransitionContext  @"SBViewControllerTransitionContext"
+    ivar _currentTransitionAnimator  @"SBFramewiseInteractiveTransitionAnimator"
+    ivar _currentTransitionInteractor  @"SBPercentPassthroughInteractiveTransition"
+    ivar _currentTransitionSourceState  q
+    ivar _currentTransitionDestinationState  q
+    ivar _dockStateDumpHandle  @"<BSInvalidatable>"
+    ivar _spotlightTransitioningFromBreadcrumb  B
+    ivar _allowsAutoscrollToTodayView  B
+    ivar _showsDoneButton  B
+    ivar _listeningForCoverSheetLayoutChanges  B
+    ivar _dockEdge  Q
+    ivar _todayViewPresentationProgressDelegate  @"<SBTodayViewPresentationProgressObserver>"
+    ivar _searchGesture  @"SBSearchGesture"
+    ivar _pageState  q
+    ivar _destinationPageState  q
+    ivar _doneButton  @"SBEditingDoneButton"
+    ivar _searchGestureCompletionHandler  @?
+    ivar _pageTransitionProgress  d
+    -dismissTodayViewSearchAnimated:completionHandler:   v28@0:8B16@?20
+    -searchGesture   @16@0:8
+    -searchGesture:changedPercentComplete:   v32@0:8@16d24
+    -searchGesture:startedShowing:   v28@0:8@16B24
+    -searchGesture:completedShowing:   v28@0:8@16B24
+    -searchGesture:resetAnimated:   v28@0:8@16B24
+    -todayViewController   @16@0:8
+    -spotlightViewController   @16@0:8
+    -setCurrentPageIndex:animated:completion:   B36@0:8q16B24@?28
+    -isOnTodayPage   B16@0:8
+    -setSearchGesture:   v24@0:8@16
+    -setTodayViewPresentationProgressDelegate:   v24@0:8@16
+    -setAllowsAutoscrollToTodayView:   v20@0:8B16
+    -setSpotlightTransitioningFromBreadcrumb:   v20@0:8B16
+    -layoutSearchableViews   v16@0:8
+    -setSearchGestureCompletionHandler:   v24@0:8@?16
+    -presentTodayViewSearchAnimated:completionHandler:   v28@0:8B16@?20
+    -isPullDownSearchVisible   B16@0:8
+    -isPullDownSearchVisibleOrTransitioning   B16@0:8
+    -isTodayViewSearchVisible   B16@0:8
+    -isTodayViewSearchVisibleOrTransitioning   B16@0:8
+    -isTodayViewVisibleOrTransitionDestination   B16@0:8
+    -isTransitioningPageState   B16@0:8
+    -searchGestureCompletionHandler   @?16@0:8
+    -transitionContextToShowSpotlight:animated:interactive:   @28@0:8B16B20B24
+    -_updateSpotlightLegibility   v16@0:8
+    -defaultSearchViewPresentationSourceForViewController:   Q24@0:8@16
+    -handleSpotlightDismissalFromViewController:   v24@0:8@16
+    -isTodayViewVisible   B16@0:8
+    -_currentPageIndexDidChange   v16@0:8
+    -_iconListFrameForPageRect:atIndex:   {CGRect={CGPoint=dd}{CGSize=dd}}56@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16Q48
+    -_resetSearchScrollTrackingState   v16@0:8
+    -_minusPageCount   Q16@0:8
+    -_updateTodaySearchLegibility   v16@0:8
+    -isAnySearchVisibleOrTransitioning   B16@0:8
+    -_offsetForTodayViewPage   d16@0:8
+    -_animateViewsForPullingToSearch   v16@0:8
+    -_animateViewsForScrollingToTodayView   v16@0:8
+    -_layoutSubviewsForPulldownSearch   v16@0:8
+    -_layoutSubviewsForTodayView   v16@0:8
+    -_todayViewInsetsForPageControl   {UIEdgeInsets=dddd}16@0:8
+    -_todayViewVisiblilityProgress   d16@0:8
+    -_anySearchVisiblilityProgress   d16@0:8
+    -_spotlightFirstIconRowOffset   d16@0:8
+    -_adjustTodayContentForEdgeBounce   v16@0:8
+    -effectivePageControlFrame   {CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+    -_updateIconListIndexSearchableAndTodayViewsWithLayout:   v20@0:8B16
+    -_todayViewDockOffscreenProgress   d16@0:8
+    -_statusBarInsetsForDockEdge:dockOffscreenPercentage:   {UIEdgeInsets=dddd}32@0:8Q16d24
+    -beginPageStateTransitionToState:animated:interactive:   v32@0:8q16B24B28
+    -updateCurrentPageStateTransitionToProgress:   v24@0:8d16
+    -endPageStateTransitionSuccessfully:   v20@0:8B16
+    -dismissSpotlightIfVisible   v16@0:8
+    -destinationPageState   q16@0:8
+    -_pullDownSearchIsTransitioning   B16@0:8
+    -_isTodayViewSpotlightVisible   B16@0:8
+    -_todayViewIsTransitioning   B16@0:8
+    -_captureInitialSearchScrollTrackingState   v16@0:8
+    -isTodayViewOrTodayViewSearchVisible   B16@0:8
+    -isTransitioningBetweenIconPageAndTodayPage   B16@0:8
+    -pageState   q16@0:8
+    -_checkForImproperTodayViewTransitionDockModifier   v16@0:8
+    -_cleanUpAfterScrolling   v16@0:8
+    -iconScrollViewDidCancelTouchTracking:   v24@0:8@16
+    -allowsAutoscrollToTodayView   B16@0:8
+    -iconScrollView:shouldSetContentOffset:animated:   B44@0:8@16{CGPoint=dd}24B40
+    -_activeVCForTodayView   @16@0:8
+    -_willAnimateScrollToPageIndex:   v24@0:8q16
+    -isTransitioningBetweenIconAndTodayView   B16@0:8
+    -_pageIndexForTodayViewPage   q16@0:8
+    -_scrollOffsetForPageAtIndex:   d24@0:8q16
+    -_scrollViewFrameForDockEdge:   {CGRect={CGPoint=dd}{CGSize=dd}}24@0:8Q16
+    -isAnySearchVisible   B16@0:8
+    -pageTransitionProgress   d16@0:8
+    -canTransitionPageStateToState:   B24@0:8q16
+    -_updateIconSearchLegibility   v16@0:8
+    -_pullDownSearchVisiblilityProgress   d16@0:8
+    -_activeVCForPullDownSearch   @16@0:8
+    -_anySearchIsTransitioning   B16@0:8
+    -_todayViewSearchIsTransitioning   B16@0:8
+    -viewControllerForPageState:   @24@0:8q16
+    -_setupSearchBackdropViewIfNecessary   v16@0:8
+    -viewControllerForTransitioningFromPageState:toPageState:   @32@0:8q16q24
+    -_checkForImproperScrollOffsetForPageState   v16@0:8
+    -setPageTransitionProgress:   v24@0:8d16
+    -setDestinationPageState:   v24@0:8q16
+    -pageStateObserver   @16@0:8
+    -setPageState:   v24@0:8q16
+    -todayViewControllerCanBeginInteractivePullToSearch:   B24@0:8@16
+    -todayViewControllerDidBeginInteractivePullToSearch:   v24@0:8@16
+    -todayViewController:didUpdateInteractivePullToSearchWithProgress:   v32@0:8@16d24
+    -todayViewController:didEndInteractivePullToSearchSuccessfully:   v28@0:8@16B24
+    -todayViewControllerDidFocusSearchField:   v24@0:8@16
+    -todayViewController:dismissSearchViewWithReason:   v32@0:8@16Q24
+    -_viewControllerRevealedAfterPullDownSearchDismissal   @16@0:8
+    -targetScrollOffsetForPageState:   d24@0:8q16
+    -isSpotlightTransitioningFromBreadcrumb   B16@0:8
+    -todayViewPresentationProgressDelegate   @16@0:8
+    -_pageWidth   d16@0:8
+    -setScrolling:   v20@0:8B16
+    -scrollViewDidScroll:   v24@0:8@16
+    -scrollViewWillBeginDragging:   v24@0:8@16
+    -scrollViewDidEndDragging:willDecelerate:   v28@0:8@16B24
+    -scrollViewDidEndDecelerating:   v24@0:8@16
+    -scrollViewDidEndScrollingAnimation:   v24@0:8@16
+    +_countOfAdditionalPagesToKeepVisibleInOneDirection   Q16@0:8
+=== TCLASS SBRootFolderController : SBFolderController : SBNestingViewController : UIViewController : UIResponder : NSObject
+    ivar _managesStatusBarWidth  B
+    ivar _dockAnimationWindow  @"_SBRootFolderDockAnimationViewControllerWindow"
+    ivar _editingStatusBarAssertion  @"SBAppStatusBarSettingsAssertion"
+    -setCurrentPageIndex:animated:completion:   B36@0:8q16B24@?28
+    -setManagesStatusBarWidth:   v20@0:8B16
+    -managesStatusBarWidth   B16@0:8
+    -disablesScrollingWhileIconDragIsDropping   B16@0:8
+    -setCurrentPageIndex:animated:   B28@0:8q16B24
+=== TCLASS SBFolderView : UIView : UIResponder : NSObject
+    ivar _iconListViews  @"NSMutableArray"
+    ivar _scrollingDisabledReasons  @"NSMutableSet"
+    ivar _pageControlDisabledReasons  @"NSMutableSet"
+    ivar _rotatingIconList  @"SBIconListView"
+    ivar _minVisibleListViewIndex  q
+    ivar _maxVisibleListViewIndex  q
+    ivar _minAnimatingListViewIndex  q
+    ivar _maxAnimatingListViewIndex  q
+    ivar _disableUpdatingCurrentIconListCount  q
+    ivar _firstDisplayedColumnOnCurrentList  q
+    ivar _animatedScrolling  B
+    ivar _isScalingViewBorrowed  B
+    ivar _isSettingScrolling  B
+    ivar _viewMap  @"SBIconViewMap"
+    ivar _scrollFrames  @"NSMutableArray"
+    ivar _scrollFrameCount  Q
+    ivar _hideStatusBarAssertion  @"SBAppStatusBarSettingsAssertion"
+    ivar _ignoreScrollingDidEndNotificationsCount  Q
+    ivar _scrollCompletionBlocks  @"NSMutableArray"
+    ivar _rotationCompletionBlocks  @"NSMutableArray"
+    ivar _iconLayoutOverrideStrategy  @"SBIconLayoutOverrideStrategy"
+    ivar _pageControl  @"SBIconListPageControl"
+    ivar _scrollView  @"SBIconScrollView"
+    ivar _titleTextField  @"SBFolderTitleTextField"
+    ivar _scalingView  @"UIView"
+    ivar _isEditing  B
+    ivar _isScrolling  B
+    ivar _rotating  B
+    ivar _currentPageIndex  q
+    ivar _statusBarHeight  d
+    ivar _delegate  @"<SBFolderViewDelegate>"
+    ivar _folder  @"SBFolder"
+    ivar _orientation  q
+    ivar _effectiveStatusBarHeight  d
+    ivar _legibilitySettings  @"_UILegibilitySettings"
+    ivar _animatingToOrientation  q
+    -_updatePageControlToIndex:   v24@0:8q16
+    -_setScrollingDisabled:forReason:   v28@0:8B16@20
+    -_newPageControl   @16@0:8
+    -_offsetToCenterPageControlInSpaceForPageControl   d16@0:8
+    -setCurrentPageIndex:animated:completion:   B36@0:8q16B24@?28
+    -setPageControlHidden:   v20@0:8B16
+    -cancelScrolling   v16@0:8
+    -animateScrollToPageZeroWithCompletionHandler:   v24@0:8@?16
+    -pageControl:didRecieveTouchInDirection:   v28@0:8@16i24
+    -setIconPageIndicatorImageSetCache:   v24@0:8@16
+    -_countOfAdditionalPagesToKeepAnimatingInOneDirection   Q16@0:8
+    -_currentPageIndexDidChange   v16@0:8
+    -resetContentOffsetToCurrentPageAnimated:   v20@0:8B16
+    -_iconListFrameForPageRect:atIndex:   {CGRect={CGPoint=dd}{CGSize=dd}}56@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16Q48
+    -_minusPageCount   Q16@0:8
+    -_scrollOffsetForFirstListView   d16@0:8
+    -_shouldIgnoreScrollingDidEndNotifications   B16@0:8
+    -iconScrollViewDidCancelTouchTracking:   v24@0:8@16
+    -_pageIndexForOffset:   q24@0:8d16
+    -iconScrollView:shouldSetContentOffset:animated:   B44@0:8@16{CGPoint=dd}24B40
+    -_willAnimateScrollToPageIndex:   v24@0:8q16
+    -_scrollOffsetForPageAtIndex:   d24@0:8q16
+    -_setAnimatedScrolling:   v20@0:8B16
+    -_setPageControlDisabled:forReason:   v28@0:8B16@20
+    -_endScrollingTest   v16@0:8
+    -_setCurrentPageIndex:deferringPageControlUpdate:   v28@0:8q16B24
+    -_isValidPageIndex:   B24@0:8q16
+    -_setCurrentPageIndex:   v24@0:8q16
+    -_addScrollingCompletionBlock:   v24@0:8@?16
+    -_setScrollViewContentOffset:animated:   v36@0:8{CGPoint=dd}16B32
+    -_ignoreScrollingDidEndNotifications   v16@0:8
+    -_unignoreScrollingDidEndNotifications   v16@0:8
+    -_scrollViewContentSize   {CGSize=dd}16@0:8
+    -_scrollViewThinksItsScrolling   B16@0:8
+    -iconScrollViewWillCancelTouchTracking:   v24@0:8@16
+    -setPageControlAlpha:   v24@0:8d16
+    -doesPageContainIconListView:   B24@0:8q16
+    -_hasMinusPages   B16@0:8
+    -_pageWidth   d16@0:8
+    -setCurrentPageIndex:animated:   B28@0:8q16B24
+    -setPageControl:   v24@0:8@16
+    -setScrolling:   v20@0:8B16
+    -scrollViewDidScroll:   v24@0:8@16
+    -scrollViewWillBeginDragging:   v24@0:8@16
+    -scrollViewWillEndDragging:withVelocity:targetContentOffset:   v48@0:8@16{CGPoint=dd}24N^{CGPoint=dd}40
+    -scrollViewDidEndDragging:willDecelerate:   v28@0:8@16B24
+    -scrollViewDidEndDecelerating:   v24@0:8@16
+    -scrollViewDidEndScrollingAnimation:   v24@0:8@16
+    -scrollView   @16@0:8
+    -pageControl   @16@0:8
+    -isScrolling   B16@0:8
+    -scrollView:contentSizeForZoomScale:withProposedSize:   {CGSize=dd}48@0:8@16d24{CGSize=dd}32
+    -currentPageIndex   q16@0:8
+    +_countOfAdditionalPagesToKeepVisibleInOneDirection   Q16@0:8
+    +_scrollViewClass   #16@0:8
+=== TCLASS SBFolderController : SBNestingViewController : UIViewController : UIResponder : NSObject
+    ivar _viewMap  @"SBIconViewMap"
+    ivar _containerView  @"SBFolderContainerView"
+    ivar _contentView  @"SBFolderView"
+    ivar _backgroundView  @"SBFolderControllerBackgroundView"
+    ivar _closeFolderTimer  @"NSTimer"
+    ivar _grabbedIconHasEverEnteredFolderView  B
+    ivar _editingContextsByFolder  @"NSMapTable"
+    ivar _iconAnimator  @"SBIconAnimator"
+    ivar _draggingEnteredIconListViews  @"NSMutableSet"
+    ivar _fakeStatusBarHidingReasons  @"NSMutableSet"
+    ivar _isOpen  B
+    ivar _isEditing  B
+    ivar _isAnimating  B
+    ivar _active  B
+    ivar _rotating  B
+    ivar _folderDelegate  @"<SBFolderControllerDelegate>"
+    ivar _folder  @"SBFolder"
+    ivar _orientation  q
+    ivar _legibilitySettings  @"_UILegibilitySettings"
+    ivar _lastContext  @"SBFolderContext"
+    ivar _statusBarAssertion  @"SBAppStatusBarSettingsAssertion"
+    ivar _fakeStatusBar  @"UIStatusBar"
+    ivar _animationContext  @"SBFolderControllerAnimationContext"
+    -setCurrentPageIndexToListDirectlyContainingIcon:animated:   v28@0:8@16B24
+    -setCurrentPageIndex:animated:completion:   B36@0:8q16B24@?28
+    -disablesScrollingWhileIconDragIsDropping   B16@0:8
+    -cancelScrolling   v16@0:8
+    -animateScrollToPageZeroWithCompletionHandler:   v24@0:8@?16
+    -folderControllerShouldClose:withPinchGesture:   v32@0:8@16@24
+    -folderControllerWillBeginScrolling:   v24@0:8@16
+    -folderControllerDidEndScrolling:   v24@0:8@16
+    -_iconPageIndicatorImageSetCache   @16@0:8
+    -folderView:currentPageIndexDidChange:   v32@0:8@16q24
+    -folderViewWillBeginScrolling:   v24@0:8@16
+    -folderViewDidEndScrolling:   v24@0:8@16
+    -folderViewShouldClose:withPinchGesture:   v32@0:8@16@24
+    -doesPageContainIconListView:   B24@0:8q16
+    -setCurrentPageIndexToListDirectlyContainingIcon:animated:completion:   v36@0:8@16B24@?28
+    -_iconAppearsOnCurrentPage:   B24@0:8@16
+    -setCurrentPageIndex:animated:   B28@0:8q16B24
+    -isScrolling   B16@0:8
+    -currentPageIndex   q16@0:8
+=== TCLASS SBIconController : UIViewController : UIResponder : NSObject
+    ivar _visibleTags  @"NSSet"
+    ivar _hiddenTags  @"NSSet"
+    ivar _iconModel  @"SBIconModel"
+    ivar _needsRelayout  B
+    ivar _sendITunesNotification  B
+    ivar _bbObserver  @"BBObserver"
+    ivar _displayIDsWithBadgingEnabled  @"NSMutableSet"
+    ivar _rootFolderController  @"SBRootFolderController"
+    ivar _closingFolder  @"SBFolder"
+    ivar _rotating  B
+    ivar _iconToReveal  @"SBLeafIcon"
+    ivar _isEditing  B
+    ivar _animatingFolder  B
+    ivar _allowsUninstall  B
+    ivar _iconAlpha  d
+    ivar _oldScrollOffset  d
+    ivar _keyboardIsRotating  B
+    ivar _isAnimatingFolderCreation  B
+    ivar _isAnimatingForUnscatter  B
+    ivar _isAnimatingSignficantly  B
+    ivar _maxIconViewsInHierarchy  Q
+    ivar _iconColorSettings  @"SBIconColorSettings"
+    ivar _override_applicationController  @"SBApplicationController"
+    ivar _override_applicationPlaceholderController  @"SBApplicationPlaceholderController"
+    ivar _override_userInterfaceController  @"SBUIController"
+    ivar _override_policyAggregator  @"SBMainDisplayPolicyAggregator"
+    ivar _override_alertManager  @"SBAlertManager"
+    ivar _override_alertItemsController  @"SBAlertItemsController"
+    ivar _override_assistantController  @"SBAssistantController"
+    ivar _searchGesture  @"SBSearchGesture"
+    ivar _showingSearch  B
+    ivar _legibilitySettings  @"_UILegibilitySettings"
+    ivar _indexPathToResetTo  @"NSIndexPath"
+    ivar _performedInitialLayout  B
+    ivar _appIconForceTouchController  @"SBUIAppIconForceTouchController"
+    ivar _appIconForceTouchIconView  @"SBIconView"
+    ivar _appIconForceTouchEditingScoreTimer  @"BSTimer"
+    ivar _appIconForceTouchEditingTimer  @"NSTimer"
+    ivar _appIconForceTouchEditingScore  q
+    ivar _appIconForceTouchSkipCancelAllTouches  B
+    ivar _currentTransitionRequest  @"SBWorkspaceTransitionRequest"
+    ivar _currentAnimator  @"SBHomeScreenIconTransitionAnimator"
+    ivar _currentExpandCompletions  @"NSMutableArray"
+    ivar _currentCollapseCompletions  @"NSMutableArray"
+    ivar _transitionEventQueue  @"BSEventQueue"
+    ivar _popoverProvider  @"<SBUIPopoverProviding>"
+    ivar _queryableFolderMetric  @"SBFolderStatsQueryableMetric"
+    ivar _touchedIconViews  @"NSMutableSet"
+    ivar _iconTouchesFinishedBlocks  @"NSMutableArray"
+    ivar _todayViewPresentationObservers  @"NSHashTable"
+    ivar _folderPresentationObservers  @"NSHashTable"
+    ivar _isPresentingPopOver  B
+    ivar _iconEditingFeedbackBehavior  @"UIImpactFeedbackGenerator"
+    ivar _popOverFloatingDockBehaviorAssertion  @"SBFloatingDockBehaviorAssertion"
+    ivar _displayLayoutMonitor  @"FBSDisplayLayoutMonitor"
+    ivar _orientationChangeDeferralAssertion  @"SBDisableActiveInterfaceOrientationChangeAssertion"
+    ivar _homescreenIconViewMap  @"SBIconViewMap"
+    ivar _homescreenIconAccessoryViewMap  @"SBIconAccessoryViewMap"
+    ivar _homescreenIconLabelAccessoryViewMap  @"SBIconLabelAccessoryViewMap"
+    ivar _iconVisibilityService  @"SBIconVisibilityService"
+    ivar _previousIconLocationTracker  @"SBIconPreviousLocationTracker"
+    ivar _hasRestrictedEnforcedLayout  B
+    ivar _uninstallingSystemAppsRestricted  B
+    ivar _iconDragManager  @"SBIconDragManager"
+    ivar _highlightedIconView  @"SBIconView"
+    ivar _delayedLaunchRequestTimer  @"NSTimer"
+    ivar _editingEndTimer  @"NSTimer"
+    ivar _searchGestureCompletionHandler  @?
+    ivar _popoverDelayTimer  @"NSTimer"
+    ivar _iconEditingFeedbackWarmTimer  @"NSTimer"
+    -isShowingSpotlightOrTodayView   B16@0:8
+    -dismissTodayViewSearchAnimated:completionHandler:   v28@0:8B16@?20
+    -presentSpotlightFromBreadcrumb:animated:completionHandler:   B32@0:8B16B20@?24
+    -cancelAllFolderScrolling   v16@0:8
+    -scrollToIconListContainingIcon:animate:   v28@0:8@16B24
+    -searchGesture   @16@0:8
+    -searchGesture:changedPercentComplete:   v32@0:8@16d24
+    -searchGesture:completedShowing:   v28@0:8@16B24
+    -_runScrollFolderTest:   v24@0:8q16
+    -scrollToIconListAtIndex:animate:   B28@0:8q16B24
+    -dismissSpotlightOrTodayViewAnimated:enqueueDismissal:   B24@0:8B16B20
+    -presentSpotlightFromSource:fromBreadcrumb:animated:completionHandler:   B40@0:8Q16B24B28@?32
+    -scrollToIconListAtIndex:animate:completion:   B36@0:8q16B24@?28
+    -addNewIconToDesignatedLocation:animate:scrollToList:saveIconState:   v36@0:8@16B24B28B32
+    -tryScrollToIconToRevealAnimated:   v20@0:8B16
+    -initWithApplicationController:applicationPlaceholderController:userInterfaceController:policyAggregator:alertManager:alertItemsController:assistantController:   @72@0:8@16@24@32@40@48@56@64
+    -isRootFolderScrolling   B16@0:8
+    -isFolderScrolling   B16@0:8
+    -animateScrollToPageZeroWithCompletionHandler:   v24@0:8@?16
+    -_isShowingPullDownSearch   B16@0:8
+    -_dismissTopEdgeSpotlight:   B20@0:8B16
+    -resetCurrentVisibleIconListImageVisibilityAndJitterState   v16@0:8
+    -_scrollToIconToRevealAnimated:   v20@0:8B16
+    -_isShowingSearchableTodayView   B16@0:8
+    -iconDragManager   @16@0:8
+    -todayViewChangedPercentPresented:   v24@0:8d16
+    -willBeginTodayViewTransitionToPresent:   v20@0:8B16
+    -didEndTodayViewTransition   v16@0:8
+    -isShowingTodayView   B16@0:8
+    -_presentTodayViewSpotlight:completionHandler:   B28@0:8B16@?20
+    -_presentTopEdgeSpotlight:completionHandler:   B28@0:8B16@?20
+    -_isShowingTodayViewSearch   B16@0:8
+    -_dismissRightEdgeTodayView:   B20@0:8B16
+    -_dismissSpotlight:orTodayView:animated:enqueueDismissal:   B32@0:8B16B20B24B28
+    -_isShowingPullDownSearchOrTransitioning   B16@0:8
+    -setSearchGestureCompletionHandler:   v24@0:8@?16
+    -_isShowingTodayViewSearchOrTransitioning   B16@0:8
+    -_isShowingOrTransitioningToSearchableTodayView   B16@0:8
+    -_handleAppIconForceTouchGestureRecognizer:   v24@0:8@16
+    -_badgesAreEnabledForSectionInfo:   B24@0:8@16
+    -_updateEnabledBadgesSetWithSections:   v24@0:8@16
+    -_appIconForceTouchGestureRecognizerShouldBegin   B16@0:8
+    -_cancelAppIconForceTouchGestureAndBeginEditing   v16@0:8
+    -searchGestureCompletionHandler   @?16@0:8
+    -applicationRestrictionController:didUpdateVisibleTags:hiddenTags:   v40@0:8@16@24@32
+    -folderControllerShouldClose:withPinchGesture:   v32@0:8@16@24
+    -folderControllerWillBeginScrolling:   v24@0:8@16
+    -folderControllerDidEndScrolling:   v24@0:8@16
+    -firstPageLeafIdentifiers   @16@0:8
+    -isTrackingScroll   B16@0:8
+    -restoreScrollingAndRotationAfterUngrab   v16@0:8
+    -iconDragManagerIconDraggingDidChange:   v24@0:8@16
+    -iconDragManagerMultiItemIconDraggingDidChange:   v24@0:8@16
+    -iconDragManager:didEndDragOriginatingFromIconView:userDidBeginDrag:lastUserInteractionDate:   v44@0:8@16@24B32@36
+    -addTodayViewPresentationProgressObserver:   v24@0:8@16
+    -removeTodayViewPresentationProgressObserver:   v24@0:8@16
+    -activateTodayViewWithCompletion:   v24@0:8@?16
+    -dismissSpotlightOrTodayViewAnimated:   B20@0:8B16
+    -dismissSpotlightAnimated:enqueueDismissal:   B24@0:8B16B20
+    -_dismissTodayViewSpotlight:   B20@0:8B16
+    -_presentRightEdgeTodayView:   B20@0:8B16
+    -isShowingPullDownOrTodayViewSearch   B16@0:8
+    -isShowingOrTransitioningToTodayView   B16@0:8
+    -_failCurrentTestWithMessage:   v24@0:8@16
+    -appIconForceTouchController:newIconViewCopyForGestureRecognizer:   @32@0:8@16@24
+    -appIconForceTouchController:iconViewFrameForGestureRecognizer:   {CGRect={CGPoint=dd}{CGSize=dd}}32@0:8@16@24
+    -appIconForceTouchController:applicationBundleIdentifierForGestureRecognizer:   @32@0:8@16@24
+    -appIconForceTouchController:applicationBundleURLForGestureRecognizer:   @32@0:8@16@24
+    -appIconForceTouchController:applicationShortcutWidgetBundleIdentifierForGestureRecognizer:   @32@0:8@16@24
+    -appIconForceTouchController:applicationShortcutItemsForGestureRecognizer:   @32@0:8@16@24
+    -appIconForceTouchController:iconImageInsetsForGestureRecognizer:   {UIEdgeInsets=dddd}32@0:8@16@24
+    -appIconForceTouchController:iconImageCornerRadiusForGestureRecognizer:   d32@0:8@16@24
+    -appIconForceTouchController:parallaxSettingsForGestureRecognizer:   @32@0:8@16@24
+    -appIconForceTouchController:zoomDownViewForGestureRecognizer:   @32@0:8@16@24
+    -appIconForceTouchController:zoomDownCenterForGestureRecognizer:   {CGPoint=dd}32@0:8@16@24
+    -appIconForceTouchController:shouldHandleGestureRecognizer:   B32@0:8@16@24
+    -appIconForceTouchController:willPresentForGestureRecognizer:   v32@0:8@16@24
+    -appIconForceTouchController:didPresentForGestureRecognizer:   v32@0:8@16@24
+    -appIconForceTouchController:willDismissForGestureRecognizer:   v32@0:8@16@24
+    -appIconForceTouchController:didDismissForGestureRecognizer:   v32@0:8@16@24
+    -appIconForceTouchController:shouldActivateApplicationShortcutItem:atIndex:forGestureRecognizer:   B48@0:8@16@24Q32@40
+    -alertManager   @16@0:8
+    -gestureRecognizerShouldBegin:   B24@0:8@16
+    -isScrolling   B16@0:8
+=== TCLASS SBIconScrollView : UIScrollView : UIView : UIResponder : NSObject
+    -_scrollsToMakeFirstResponderVisible   B16@0:8
+=== TCLASS SBHomeScreenViewController : UIViewController : UIResponder : NSObject
+    ivar _iconRotationPreventionReasons  @"NSMutableSet"
+    ivar _disableAnimationForNextIconRotation  B
+    ivar _useExtraLargeHammerForNextPossibleIconRotation  B
+    ivar _homeScreenFloatingDockAssertion  @"SBFloatingDockBehaviorAssertion"
+    ivar _childOrPresentedStatusBarAssertion  @"SBAppStatusBarSettingsAssertion"
+    ivar _homeScreenAutorotatesEvenWhenIconIsDragging  B
+    ivar _iconController  @"SBIconController"
+=== TCLASS SBSearchGesture : NSObject
+    ivar _observers  @"NSHashTable"
+    ivar _scrollView  @"SBSearchScrollView"
+    ivar _suppressObserverCallbacks  B
+    ivar _panGestureRecognizer  @"UIPanGestureRecognizer"
+    ivar _lastOffset  d
+    ivar _disabledReasons  @"NSMutableSet"
+    ivar _isDismissing  B
+    ivar _ignoreScrollingEnded  B
+    ivar _animatingResetOrReveal  B
+    ivar _targetView  @"UIView"
+    -_updateForScrollingEnded   v16@0:8
+    -_updateScrollingEnabled   v16@0:8
+    -_isShowingSearch   B16@0:8
+    -isShowingSearch   B16@0:8
+    -scrollViewDidScroll:   v24@0:8@16
+    -scrollViewWillBeginDragging:   v24@0:8@16
+    -scrollViewWillEndDragging:withVelocity:targetContentOffset:   v48@0:8@16{CGPoint=dd}24N^{CGPoint=dd}40
+    -scrollViewDidEndDragging:willDecelerate:   v28@0:8@16B24
+    -scrollViewDidEndDecelerating:   v24@0:8@16
+    -scrollViewDidEndScrollingAnimation:   v24@0:8@16
+    -scrollViewDidScrollToTop:   v24@0:8@16
+    -requireGestureRecognizerToFail:   v24@0:8@16

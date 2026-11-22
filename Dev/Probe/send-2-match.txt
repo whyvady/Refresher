@@ -1,0 +1,18 @@
+2650:MATCH SBClockApplicationIconImageView 0x118113d10 frame={{866, 60}, {76, 76}} hidden=0 alpha=1.00 hasContents sublayers=5
+2651-      path: SBHomeScreenWindow > SBHomeScreenView > SBIconContentView > SBFolderContainerView > SBRootFolderView > UIView > SBIconScrollView > SBRootIconListView > SBIconView > SBClockApplicationIconImageView
+--
+2654:MATCH UIStatusBarTimeItemView 0x1180c9fe0 frame={{6, 0}, {60, 24}} hidden=0 alpha=1.00 sublayers=1
+2655-      path: UIWindow > UIStatusBar > UIStatusBarForegroundView > UIStatusBarTimeItemView
+--
+2661:MATCH SBDockSuggestionsIconListView 0x10186b5b0 frame={{913.5, 664.5}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1 axId=Recent icon list view
+2662-      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBDockSuggestionsIconListView
+2663:MATCH SBIconContinuityBadgeView 0x101a3ffa0 frame={{966.625, 654.625}, {22.75, 22.75}} hidden=0 alpha=1.00 sublayers=1
+2664-      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBDockSuggestionsIconListView > SBIconView > UIView > SBIconContinuityBadgeView
+2665:MATCH SBIconParallaxBadgeView 0x118049140 frame={{352.625, 655.125}, {22.75, 22.75}} hidden=0 alpha=1.00 sublayers=1
+2666-      path: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView > SBFloatingDockPlatterView > SBFloatingDockIconListView > SBIconView > UIView > SBIconParallaxBadgeView
+--
+2668:MATCH UIStatusBarTimeItemView 0x1180c9d90 frame={{6, 0}, {54, 20}} hidden=0 alpha=1.00 sublayers=1
+2669-      path: UIStatusBarWindow > UIStatusBar > UIStatusBarForegroundView > UIStatusBarTimeItemView
+--
+2672:MATCH MediaControlsTimeControl 0x1180b7a80 frame={{848, 92}, {142, 0}} hidden=0 alpha=0.00 sublayers=7
+2673-      path: SBControlCenterWindow > SBBarSwipeAffordanceView > UIView > CCUIScrollView > UIView > CCUIModuleCollectionView > CCUIContentModuleContainerView > UIView > UIView > UIView > UIView > CCUIContentModuleContentContainerView > UIView > UIScrollView > UIView > UIView > MediaControlsParentContainerView > MediaControlsContainerView > UIVisualEffectView > _UIVisualEffectContentView > MediaControlsTimeControl

@@ -1,0 +1,157 @@
+########## TREE 2026-11-21 01:55:15 +0000 ##########
+found 1 dock root(s)
+--- ROOT chain: SBMainScreenActiveInterfaceOrientationWindow > UIView > SBFTouchPassThroughView > SBFTouchPassThroughView > SBFloatingDockView
+SBFloatingDockView 0x101a56c70 frame={{0, 633}, {1024, 135}} hidden=0 alpha=1.00 sublayers=2 axId=Multitasking Dock
+  UIView 0x101a35030 frame={{25.5, 646}, {973, 103.5}} hidden=0 alpha=1.00 bg=UIExtendedGrayColorSpace 0 0
+  SBFloatingDockPlatterView 0x1018583c0 frame={{25.5, 646}, {973, 103.5}} hidden=0 alpha=1.00 sublayers=5 axId=dock-platter-view
+    _UIBackdropView 0x101a56eb0 frame={{25.5, 646}, {973, 103.5}} hidden=0 alpha=1.00 layer=_UIBackdropViewLayer sublayers=3
+      _UIBackdropEffectView 0x101a576a0 frame={{25.5, 646}, {973, 103.5}} hidden=1 alpha=1.00 layer=CABackdropLayer
+      UIView 0x101a57890 frame={{25.5, 646}, {973, 103.5}} hidden=1 alpha=1.00 bg=UIExtendedGrayColorSpace 1 0.3
+      UIVisualEffectView 0x101a62650 frame={{25.5, 646}, {973, 103.5}} hidden=0 alpha=1.00 sublayers=2
+        _UIVisualEffectBackdropView 0x101a62c10 frame={{25.5, 646}, {973, 103.5}} hidden=0 alpha=1.00 layer=UICABackdropLayer
+        _UIVisualEffectSubview 0x101a63220 frame={{25.5, 646}, {973, 103.5}} hidden=0 alpha=1.00 bg=UIExtendedGrayColorSpace 0.11 0.73
+    UIView 0x10185cc50 frame={{894, 663.5}, {1, 68.5}} hidden=0 alpha=1.00 bg=UIExtendedGrayColorSpace 0 0.1
+    SBDockSuggestionsIconListView 0x10186b5b0 frame={{913.5, 664.5}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1 axId=Recent icon list view
+      SBIconView 0x101af62c0 frame={{908.5, 659.5}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x101a859c0 frame={{913.25, 664.25}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=3
+          SBIconLegibilityLabelView 0x101a3e6e0 frame={{918.9375, 733.375}, {56.875, 21}} hidden=1 alpha=0.00 sublayers=2
+            _UILegibilityImageView 0x101a3fc50 frame={{908.4375, 722.875}, {77.875, 42}} hidden=0 alpha=1.00 image=[89x48@2x asset=AB727850-A7F8-46C2-A8A6-C3263D48BD60 tmpl=0] hasContents
+            _UILegibilityImageView 0x101a3e910 frame={{918.9375, 733.375}, {56.875, 21}} hidden=0 alpha=1.00 image=[65x24@2x asset=0CA5CA70-973F-4ECA-A411-5966F5F32502 tmpl=0] hasContents
+          SBIconImageView 0x101a3e050 frame={{913.25, 664.25}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+          SBIconContinuityBadgeView 0x101a3ffa0 frame={{966.625, 654.625}, {22.75, 22.75}} hidden=0 alpha=1.00 sublayers=1
+            SBDarkeningImageView 0x101a404d0 frame={{966.625, 654.625}, {22.75, 22.75}} hidden=0 alpha=1.00 image=[26x26@2x asset=4A6F050A-3B37-4717-9643-D784979B74D5 tmpl=0] hasContents sublayers=1
+              SBDarkeningImageView 0x101a40710 frame={{969.25, 657.25}, {17.5, 17.5}} hidden=0 alpha=1.00 image=[20x20@2x asset=39D92D53-7C2A-44EC-BDA4-5AA2DCF2B20A tmpl=0] hasContents
+    SBFloatingDockIconListView 0x118051fa0 frame={{25.5, 646}, {868.5, 103.5}} hidden=0 alpha=1.00 sublayers=10 axId=user icon list view
+      SBIconView 0x118052280 frame={{39.5, 660}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x118053030 frame={{44.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1
+          SBIconImageView 0x118106e90 frame={{44.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+      SBIconView 0x11811bd20 frame={{124.5, 660}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x118103cd0 frame={{129.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1
+          SBIconImageView 0x118102fb0 frame={{129.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+      SBIconView 0x118052bd0 frame={{209.5, 660}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x118049360 frame={{214.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1
+          SBIconImageView 0x11804f980 frame={{214.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+      SBIconView 0x11804c410 frame={{294.5, 660}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x118103eb0 frame={{299.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=2
+          SBIconImageView 0x118049770 frame={{299.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+          SBIconParallaxBadgeView 0x118049140 frame={{352.625, 655.125}, {22.75, 22.75}} hidden=0 alpha=1.00 sublayers=1
+            SBDarkeningImageView 0x118049e00 frame={{352.625, 655.125}, {22.75, 22.75}} hidden=0 alpha=1.00 image=[26x26@2x asset=FC2CE5ED-9739-48BD-BC78-728B70AB23E6 tmpl=0] hasContents sublayers=1
+              SBDarkeningImageView 0x11804a510 frame={{359.625, 657.75}, {8.75, 16.625}} hidden=0 alpha=1.00 image=[10x19@2x asset=CBB44C45-EBFF-40FA-AA4A-1340B2FB4C73 tmpl=0] hasContents
+      SBIconView 0x1181034c0 frame={{379.5, 660}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x118100390 frame={{384.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1
+          SBIconImageView 0x1180499a0 frame={{384.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+      SBIconView 0x118100570 frame={{464.5, 660}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x11804abb0 frame={{469.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1
+          SBIconImageView 0x118104f00 frame={{469.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+      SBIconView 0x118055a90 frame={{549.5, 660}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x1018f6250 frame={{554.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1
+          SBIconImageView 0x1180480d0 frame={{554.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+      SBIconView 0x1018f5760 frame={{634.5, 660}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x1018f7770 frame={{639.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1
+          SBIconImageView 0x1018f6430 frame={{639.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+      SBIconView 0x1018f6c80 frame={{719.5, 660}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x1018f81a0 frame={{724.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1
+          SBIconImageView 0x1018f7450 frame={{724.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+      SBIconView 0x118048300 frame={{804.5, 660}, {76, 76}} hidden=0 alpha=1.00 sublayers=1
+        UIView 0x1018f8c40 frame={{809.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 sublayers=1
+          SBIconImageView 0x1180391d0 frame={{809.25, 664.75}, {66.5, 66.5}} hidden=0 alpha=1.00 hasContents
+    UIImageView 0x101a40ed0 frame={{-1.5, 627}, {1027, 157.5}} hidden=0 alpha=0.00 image=[127x127@2x asset=D8F82E31-89F5-4AC8-9F99-77C2357490A0 tmpl=0] hasContents
+=== CLASS SBDarkeningImageView : UIImageView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+    ivar _baseImage  @"UIImage"
+    ivar _brightness  d
+=== CLASS SBDockSuggestionsIconListView : SBFloatingDockIconListView : SBDockIconListView : SBRootIconListView : SBIconListView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+=== CLASS SBFloatingDockIconListView : SBDockIconListView : SBRootIconListView : SBIconListView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+=== CLASS SBFloatingDockPlatterView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+    ivar _hasShadow  B
+    ivar _referenceHeight  d
+    ivar _maximumContinuousCornerRadius  d
+    ivar _backgroundView  @"_UIBackdropView"
+    ivar _shadowView  @"UIImageView"
+    ivar _metrics  @"_SBFloatingDockPlatterMetrics"
+=== CLASS SBFloatingDockView : SBFTouchPassThroughView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+    ivar _userIconListView  @"SBDockIconListView"
+    ivar _recentIconListView  @"SBDockIconListView"
+    ivar _additionalWallpaperRelativeFrameOffset  d
+    ivar _minimumUserIconSpaces  Q
+    ivar _mainPlatterView  @"SBFloatingDockPlatterView"
+    ivar _dividerView  @"UIView"
+    ivar _touchReceivingView  @"UIView"
+    ivar _iconContentScale  d
+    ivar _paddingEdgeInsets  {UIEdgeInsets="top"d"left"d"bottom"d"right"d}
+=== CLASS SBIconContinuityBadgeView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+    ivar _badgeType  q
+    ivar _backgroundImage  @"SBIconAccessoryImage"
+    ivar _foregroundImage  @"SBIconAccessoryImage"
+    ivar _backgroundView  @"SBDarkeningImageView"
+    ivar _foregroundView  @"SBDarkeningImageView"
+=== CLASS SBIconImageView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+    ivar _icon  @"SBIcon"
+    ivar _brightness  d
+    ivar _location  q
+    ivar _overlayView  @"UIImageView"
+    ivar _progressView  @"SBIconProgressView"
+    ivar _cachedSquareContentsImage  @"UIImage"
+    ivar _paused  B
+    ivar _showsSquareCorners  B
+    ivar _jittering  B
+    ivar _iconView  @"SBIconView"
+    ivar _overlayAlpha  d
+=== CLASS SBIconLegibilityLabelView : _UILegibilityView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+    ivar _imageParameters  @"SBIconLabelImageParameters"
+=== CLASS SBIconParallaxBadgeView : SBIconBadgeView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+    ivar _parallaxSettings  @"SBFParallaxSettings"
+=== CLASS SBIconView : UIView : UIResponder : NSObject  (image: /System/Library/CoreServices/SpringBoard.app/SpringBoard)
+    ivar _icon  @"SBIcon"
+    ivar _iconLocation  q
+    ivar _iconImageView  @"SBIconImageView"
+    ivar _crossfadeView  @"SBIconImageCrossfadeView"
+    ivar _accessoryView  @"UIView<SBIconAccessoryView>"
+    ivar _closeBox  @"SBCloseBoxView"
+    ivar _closeBoxParallaxSettings  @"SBFParallaxSettings"
+    ivar _labelView  @"UIView<SBIconLabelView>"
+    ivar _labelAccessoryView  @"UIView<SBIconLabelAccessoryView>"
+    ivar _currentLabelAccessoryType  q
+    ivar _dropGlow  @"SBFolderIconBackgroundView"
+    ivar _drawsLabel  b1
+    ivar _isEditing  b1
+    ivar _pauseReasons  b3
+    ivar _isGrabbed  b1
+    ivar _isOverlapping  b1
+    ivar _refusesRecipientStatus  b1
+    ivar _highlighted  b1
+    ivar _launchDisabled  b1
+    ivar _suppressesDisabledPresentation  b1
+    ivar _iconWasTappedWhenDisabled  b1
+    ivar _isJittering  b1
+    ivar _allowJitter  b1
+    ivar _allowCloseBox  b1
+    ivar _touchDownInIcon  b1
+    ivar _hideLabel  b1
+    ivar _hideLabelAccessoryView  b1
+    ivar _iconContentScalingEnabled  b1
+    ivar _startsDragMoreQuickly  b1
+    ivar _isDragging  b1
+    ivar _suppressesBlurryBackgroundChanges  b1
+    ivar _showingCloseBox  b1
+    ivar _showingAccessoryView  b1
+    ivar _isTimedOut  b1
+    ivar _iconContentScale  d
+    ivar _scalingContainer  @"UIView"
+    ivar _visibleImageRect  {CGRect="origin"{CGPoint="x"d"y"d}"size"{CGSize="width"d"height"d}}
+    ivar _observers  @"NSHashTable"
+    ivar _enabled  B
+    ivar _delegate  @"<SBIconViewDelegate>"
+    ivar _contentType  Q
+    ivar _legibilitySettings  @"_UILegibilitySettings"
+    ivar _iconImageAlpha  d
+    ivar _iconAccessoryAlpha  d
+    ivar _iconLabelAlpha  d
+    ivar _appIconForceTouchGestureRecognizer  @"UIGestureRecognizer"
+    ivar _lastTouchDownDate  @"NSDate"
+    ivar _continuityAppSuggestion  @"SBBestAppSuggestion"
+    ivar _accessibilityTintColor  @"UIColor"
+    ivar _dragInteraction  @"UIDragInteraction"
+    ivar _tapGestureRecognizer  @"UITapGestureRecognizer"
+    ivar _accessoryViewAnimator  @"UIViewPropertyAnimator"
+    ivar _wallpaperRelativeImageCenter  {CGPoint="x"d"y"d}
+########## TREE END ##########
