@@ -1,10 +1,37 @@
 #import "panel-controller.h"
 #import "shared.h"
 
+static BOOL RFIsSwitch(PSSpecifier *specifier) {
+    id value = [specifier propertyForKey:@"default"];
+    return value && CFGetTypeID((__bridge CFTypeRef)value) == CFBooleanGetTypeID();
+}
+
+static BOOL RFMasterIsOn(NSArray *specifiers, NSString *master) {
+    BOOL fallback = NO;
+    for (PSSpecifier *specifier in specifiers) {
+        if ([[specifier propertyForKey:@"key"] isEqualToString:master]) {
+            fallback = [[specifier propertyForKey:@"default"] boolValue];
+            break;
+        }
+    }
+    return RFBoolPreference(master, fallback);
+}
+
 @implementation RFPanelListController
 
 - (NSString *)plistName {
     return [self.specifier propertyForKey:@"panel"];
+}
+
+- (NSArray *)buildSpecifiers {
+    NSArray *specifiers = [super buildSpecifiers];
+    for (PSSpecifier *specifier in specifiers) {
+        NSString *master = [specifier propertyForKey:@"disabledWhenOn"];
+        if (master) {
+            [specifier setProperty:@(!RFMasterIsOn(specifiers, master)) forKey:@"enabled"];
+        }
+    }
+    return specifiers;
 }
 
 - (void)viewDidLoad {
@@ -15,14 +42,13 @@
                                                                              action:@selector(confirmReset)];
 }
 
-// Spec key "disabledWhenOn": this switch is forced OFF and greyed out while that switch is ON
 - (void)updateDependents {
     for (PSSpecifier *specifier in self.specifiers) {
         NSString *master = [specifier propertyForKey:@"disabledWhenOn"];
+        if (!master) continue;
         NSString *key = [specifier propertyForKey:@"key"];
-        if (!master || !key) continue;
-        BOOL locked = RFBoolPreference(master, YES);
-        if (locked && RFBoolPreference(key, NO)) {
+        BOOL locked = RFMasterIsOn(self.specifiers, master);
+        if (key && RFIsSwitch(specifier) && locked && RFBoolPreference(key, NO)) {
             CFPreferencesSetAppValue((__bridge CFStringRef)key, kCFBooleanFalse, RF_PREFS_DOMAIN);
             CFPreferencesAppSynchronize(RF_PREFS_DOMAIN);
             RFPostReload();
@@ -34,22 +60,23 @@
         }
     }
 }
+
 - (void)viewWillAppear:(BOOL)animated {
     [super viewWillAppear:animated];
     [self updateDependents];
 }
+
 - (void)setPreferenceValue:(id)value specifier:(PSSpecifier *)specifier {
     [super setPreferenceValue:value specifier:specifier];
     [self updateDependents];
 }
+
 - (NSArray *)resetKeys {
     NSMutableSet *keys = [NSMutableSet set];
-
     for (PSSpecifier *specifier in self.specifiers) {
         NSString *key = [specifier propertyForKey:@"key"];
         if (key) [keys addObject:key];
     }
-
     NSArray *prefixes = [self.specifier propertyForKey:@"prefixes"];
     if (prefixes.count) {
         NSArray *stored = CFBridgingRelease(CFPreferencesCopyKeyList(RF_PREFS_DOMAIN, kCFPreferencesCurrentUser,
@@ -60,7 +87,6 @@
             }
         }
     }
-
     return keys.allObjects;
 }
 

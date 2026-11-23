@@ -16,9 +16,19 @@ static void RFProbeLine(NSString *format, ...) {
 }
 
 static NSArray *RFProbeWords(void) {
-    return @[@"column", @"row", @"inset", @"padding", @"spacing", @"orientation", @"maxicon",
-             @"maxnumber", @"metric", @"grid", @"dimension", @"iconsize", @"capacity",
-             @"iconcount", @"offset", @"layout", @"provider", @"config", @"listcount", @"pagecount"];
+    return @[@"scale", @"origin", @"center", @"capacity", @"maxicon", @"maxnumber", @"full", @"room",
+             @"count", @"number", @"iconsize", @"imagesize", @"overflow", @"column", @"row", @"inset",
+             @"padding", @"spacing", @"orientation"];
+}
+
+static NSSet *RFProbeFullClasses(void) {
+    static NSSet *classes;
+    static dispatch_once_t token;
+    dispatch_once(&token, ^{
+        classes = [NSSet setWithArray:@[@"SBIconListView", @"SBRootIconListView", @"SBIconListModel",
+                                        @"SBFolder", @"SBRootFolder", @"SBRootFolderWithDock", @"SBIconModel"]];
+    });
+    return classes;
 }
 
 static NSArray *RFProbeBlocked(void) {
@@ -46,6 +56,15 @@ static BOOL RFProbePrefixed(NSString *name, NSArray *prefixes) {
 
 static BOOL RFProbeIsSB(Class cls) {
     return [NSStringFromClass(cls) hasPrefix:@"SB"];
+}
+
+static id RFProbeValue(id object, NSString *key) {
+    if (!object) return nil;
+    @try {
+        return [object valueForKey:key];
+    } @catch (NSException *exception) {
+        return nil;
+    }
 }
 
 static BOOL RFProbeSupported(const char *type) {
@@ -139,15 +158,17 @@ static void RFProbeInvoke(id object, Class cls, Method method, BOOL meta) {
 }
 
 static void RFProbeMethods(Class cls, id object) {
+    BOOL full = [RFProbeFullClasses() containsObject:NSStringFromClass(cls)];
     for (int meta = 0; meta < 2; meta++) {
         Class target = meta ? object_getClass(cls) : cls;
         unsigned int count = 0;
         Method *methods = class_copyMethodList(target, &count);
         for (unsigned int i = 0; i < count; i++) {
             NSString *name = NSStringFromSelector(method_getName(methods[i]));
-            if (!RFProbeContains(name, RFProbeWords())) continue;
+            BOOL match = RFProbeContains(name, RFProbeWords());
+            if (!full && !match) continue;
             RFProbeLine(@"  %@[%@ %@] %s", meta ? @"+" : @"-", NSStringFromClass(cls), name, method_getTypeEncoding(methods[i]));
-            RFProbeInvoke(object, cls, methods[i], meta);
+            if (match) RFProbeInvoke(object, cls, methods[i], meta);
         }
         free(methods);
     }
@@ -187,9 +208,31 @@ static void RFProbeObject(id object, int depth, NSString *indent, NSHashTable *s
     }
 }
 
+static void RFProbeGeometry(UIView *view) {
+    RFProbeLine(@"iconview %@ frame=%@ bounds=%@ center=%@ transform=%@ superview=%@ scale=%@ icon=%@",
+                NSStringFromClass([view class]), NSStringFromCGRect(view.frame), NSStringFromCGRect(view.bounds),
+                NSStringFromCGPoint(view.center), NSStringFromCGAffineTransform(view.transform),
+                NSStringFromClass([view.superview class]), RFProbeValue(view, @"iconContentScale"),
+                RFProbeValue(RFProbeValue(view, @"icon"), @"leafIdentifier"));
+}
+
+static void RFProbeLists(id folder) {
+    NSArray *lists = RFProbeValue(folder, @"lists");
+    if (![lists isKindOfClass:[NSArray class]]) {
+        RFProbeLine(@"lists unavailable");
+        return;
+    }
+    RFProbeLine(@"lists count=%lu", (unsigned long)lists.count);
+    for (id list in lists) {
+        RFProbeLine(@"  list %@ maxIconCount=%@ numberOfIcons=%@ icons=%@", NSStringFromClass([list class]),
+                    RFProbeValue(list, @"maxIconCount"), RFProbeValue(list, @"numberOfIcons"),
+                    RFProbeValue(RFProbeValue(list, @"icons"), @"count"));
+    }
+}
+
 static void RFProbeWalk(UIView *view, NSMutableArray *found) {
     NSString *name = NSStringFromClass([view class]);
-    if ([name containsString:@"IconListView"] || [name containsString:@"FolderView"]) [found addObject:view];
+    if ([name containsString:@"IconListView"] || [name containsString:@"FolderView"] || [name containsString:@"IconView"]) [found addObject:view];
     for (UIView *subview in view.subviews) RFProbeWalk(subview, found);
 }
 
@@ -202,26 +245,45 @@ static void RFProbeRun(void) {
     NSInteger orientation = application.statusBarOrientation;
     RFProbeLine(@"orientation=%ld screen=%@", (long)orientation, NSStringFromCGRect([UIScreen mainScreen].bounds));
     NSMutableArray *objects = [NSMutableArray array];
+    id controller = nil;
     Class controllerClass = NSClassFromString(@"SBIconController");
     SEL shared = NSSelectorFromString(@"sharedInstance");
     if ([controllerClass respondsToSelector:shared]) {
-        id controller = ((id (*)(id, SEL))objc_msgSend)(controllerClass, shared);
-        if (controller) [objects addObject:controller];
+        controller = ((id (*)(id, SEL))objc_msgSend)(controllerClass, shared);
     }
+    if (controller) [objects addObject:controller];
     for (UIWindow *window in application.windows) RFProbeWalk(window, objects);
+    id iconModel = RFProbeValue(controller, @"model");
+    if (iconModel) [objects addObject:iconModel];
+    BOOL listsDone = NO;
+    for (id object in [objects copy]) {
+        if (![NSStringFromClass([object class]) isEqualToString:@"SBRootIconListView"]) continue;
+        id model = RFProbeValue(object, @"model");
+        if (model) [objects addObject:model];
+        id folder = RFProbeValue(model, @"folder");
+        if (!folder) continue;
+        [objects addObject:folder];
+        if (!listsDone) {
+            RFProbeLists(folder);
+            listsDone = YES;
+        }
+    }
     NSCountedSet *counts = [NSCountedSet set];
     NSMutableSet *listed = [NSMutableSet set];
     NSHashTable *seen = [NSHashTable hashTableWithOptions:NSPointerFunctionsObjectPointerPersonality];
     for (id object in objects) {
         NSString *name = NSStringFromClass([object class]);
         [counts addObject:name];
-        if ([counts countForObject:name] <= 2) {
+        NSUInteger index = [counts countForObject:name];
+        BOOL isView = [object isKindOfClass:[UIView class]];
+        if (index <= 2) {
             RFProbeObject(object, 2, @"", seen);
-            if ([object isKindOfClass:[UIView class]]) {
+            if (isView) {
                 UIView *view = object;
                 RFProbeLine(@"  frame=%@ superview=%@", NSStringFromCGRect(view.frame), NSStringFromClass([view.superview class]));
             }
         }
+        if (isView && [name containsString:@"IconView"] && index <= 8) RFProbeGeometry(object);
         for (Class cls = [object class]; cls && RFProbeIsSB(cls); cls = class_getSuperclass(cls)) {
             NSString *className = NSStringFromClass(cls);
             if ([listed containsObject:className]) continue;
@@ -230,7 +292,7 @@ static void RFProbeRun(void) {
             RFProbeMethods(cls, object);
         }
     }
-    NSString *path = [NSString stringWithFormat:@"/var/mobile/layout-probe-%ld.txt", (long)orientation];
+    NSString *path = [NSString stringWithFormat:@"/var/mobile/layout-probe2-%ld.txt", (long)orientation];
     [RFProbeOut writeToFile:path atomically:NO encoding:NSUTF8StringEncoding error:nil];
 }
 
