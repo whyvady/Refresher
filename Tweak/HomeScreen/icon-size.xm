@@ -70,7 +70,7 @@ static CGFloat RFIconNumber(NSString *key) {
 }
 
 BOOL RFIconSizeLoad(void) {
-    BOOL matchDock = RFBoolPreference(RF_ICON_SIZE_DOCK_KEY, NO);
+    BOOL matchDock = RFBoolPreference(RF_ICON_SIZE_DOCK_KEY, NO) && RFBoolPreference(RF_DOCK_ENABLED_KEY, YES);
     CGFloat portrait = RFIconNumber(RF_ICON_SIZE_PORTRAIT_KEY);
     CGFloat landscape = RFIconNumber(RF_ICON_SIZE_LANDSCAPE_KEY);
     BOOL changed = matchDock != RFIconState.matchDock

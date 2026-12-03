@@ -86,6 +86,16 @@
             <key>panel</key>
             <string>status-bar</string>
         </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkCell</string>
+            <key>detail</key>
+            <string>RFPanelListController</string>
+            <key>label</key>
+            <string>Lock Screen</string>
+            <key>panel</key>
+            <string>lock-screen</string>
+        </dict>
     </array>
 </dict>
 </plist>

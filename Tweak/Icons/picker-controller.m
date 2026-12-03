@@ -52,10 +52,11 @@ static NSString *RFPickerNormalized(NSString *name) {
     return RFIconVariantName(name, RFIconTheme());
 }
 static NSString *RFPickerFolderTitle(NSString *theme) {
-    return [NSString stringWithFormat:@"Apple (%@)", theme];
+    return [NSString stringWithFormat:@"%@ Icons", theme];
 }
 static NSString *RFPickerStockCaption(NSString *value) {
-    return [[RFIconBaseName(value) stringByReplacingOccurrencesOfString:@"-" withString:@" "] capitalizedString];
+    NSString *base = RFIconBaseName(value);
+    return RFAppsTitle(base) ?: RFIconTitle(base);
 }
 static UIImage *RFPickerColorImage(UIColor *color) {
     UIGraphicsImageRenderer *renderer = [[UIGraphicsImageRenderer alloc] initWithSize:CGSizeMake(1, 1)];
@@ -278,7 +279,6 @@ static UIImage *RFPickerPlaceholder(void) {
     NSDictionary *_folders;
     NSString *_folder;
     NSArray *_customs;
-    NSArray *_stock;
     NSArray *_own;
     NSString *_selected;
     NSString *_heading;
@@ -336,7 +336,6 @@ static UIImage *RFPickerPlaceholder(void) {
     if (!self) return nil;
     _heading = [title copy];
     _customs = RFCustomIconNames();
-    _stock = RFIconNames();
     _own = ownNames ?: @[];
     _selected = [RFPickerNormalized(selected) copy];
     _defaultIcon = defaultIcon;
@@ -352,41 +351,40 @@ static UIImage *RFPickerPlaceholder(void) {
     return self;
 }
 - (NSArray *)stockItemsForTheme:(NSString *)theme {
-    NSMutableArray *items = [NSMutableArray array];
-    for (NSString *name in _own) {
+    NSMutableArray *own = [NSMutableArray array];
+    NSMutableArray *others = [NSMutableArray array];
+    for (NSString *name in RFIconNames(theme)) {
         NSString *value = RFIconVariantName(name, theme);
-        if (!RFIconImage(nil, value)) continue;
-        [items addObject:[RFPickerItem itemWithKind:RFPickerItemIcon
-                                              value:value
-                                            caption:RFPickerStockCaption(value)
-                                              cover:value]];
+        RFPickerItem *item = [RFPickerItem itemWithKind:RFPickerItemIcon
+                                                  value:value
+                                                caption:RFPickerStockCaption(value)
+                                                  cover:value];
+        if ([_own containsObject:name]) {
+            [own addObject:item];
+        } else {
+            [others addObject:item];
+        }
     }
-    for (NSString *name in _stock) {
-        if ([_own containsObject:name]) continue;
-        NSString *value = RFIconVariantName(name, theme);
-        [items addObject:[RFPickerItem itemWithKind:RFPickerItemIcon
-                                              value:value
-                                            caption:RFPickerStockCaption(value)
-                                              cover:value]];
-    }
-    return items;
+    [others sortUsingComparator:^NSComparisonResult(RFPickerItem *first, RFPickerItem *second) {
+        return [first.caption localizedCaseInsensitiveCompare:second.caption];
+    }];
+    return [own arrayByAddingObjectsFromArray:others];
 }
 - (void)rebuildItems {
     NSString *current = RFIconTheme();
     NSMutableArray *root = [NSMutableArray array];
     NSMutableDictionary *folders = [NSMutableDictionary dictionary];
-    NSString *coverName = nil;
-    for (NSString *name in _stock) {
-        if (![_own containsObject:name]) {
-            coverName = name;
-            break;
-        }
-    }
     [root addObject:[RFPickerItem itemWithKind:RFPickerItemDefault value:nil caption:@"Default" cover:nil]];
     for (NSString *theme in @[current, RFPickerOtherTheme(current)]) {
         NSArray *icons = [self stockItemsForTheme:theme];
         if (!icons.count) continue;
-        NSString *cover = coverName ? RFIconVariantName(coverName, theme) : ((RFPickerItem *)icons.firstObject).value;
+        NSString *cover = ((RFPickerItem *)icons.firstObject).value;
+        for (RFPickerItem *item in icons) {
+            if (![_own containsObject:RFIconBaseName(item.value)]) {
+                cover = item.value;
+                break;
+            }
+        }
         folders[theme] = icons;
         [root addObject:[RFPickerItem itemWithKind:RFPickerItemFolder
                                              value:theme
@@ -807,7 +805,7 @@ didFinishPickingMediaWithInfo:(NSDictionary<UIImagePickerControllerInfoKey, id> 
         return;
     }
     [cell setThumbnail:nil];
-    UIImage *source = RFIconImage(nil, key);
+    UIImage *source = RFAppIconImage(key);
     if (!source) return;
     NSCache *cache = _thumbnails;
     CGFloat scale = RFPickerScale();

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>com.apple.airdrop</key>
+    <string>AirDrop</string>
+    <key>com.apple.appstore</key>
+    <string>App Store</string>
+    <key>com.apple.bridge</key>
+    <string>Watch</string>
+    <key>com.apple.calculator</key>
+    <string>Calculator</string>
+    <key>com.apple.camera</key>
+    <string>Camera</string>
+    <key>com.apple.documentsapp</key>
+    <string>Files</string>
+    <key>com.apple.facetime</key>
+    <string>FaceTime</string>
+    <key>com.apple.fitness</key>
+    <string>Fitness</string>
+    <key>com.apple.freeform</key>
+    <string>Freeform</string>
+    <key>com.apple.gamecenter</key>
+    <string>Game Center</string>
+    <key>com.apple.health</key>
+    <string>Health</string>
+    <key>com.apple.home</key>
+    <string>Home</string>
+    <key>com.apple.ibooks</key>
+    <string>Books</string>
+    <key>com.apple.keynote</key>
+    <string>Keynote</string>
+    <key>com.apple.maps</key>
+    <string>Maps</string>
+    <key>com.apple.measure</key>
+    <string>Measure</string>
+    <key>com.apple.mobileaddressbook</key>
+    <string>Contacts</string>
+    <key>com.apple.mobilemail</key>
+    <string>Mail</string>
+    <key>com.apple.mobilenotes</key>
+    <string>Notes</string>
+    <key>com.apple.mobilephone</key>
+    <string>Phone</string>
+    <key>com.apple.mobilesafari</key>
+    <string>Safari</string>
+    <key>com.apple.mobilesms</key>
+    <string>Messages</string>
+    <key>com.apple.mobileslideshow</key>
+    <string>Photos</string>
+    <key>com.apple.mobilestore</key>
+    <string>iTunes Store</string>
+    <key>com.apple.mobileme.fmip1</key>
+    <string>Find My</string>
+    <key>com.apple.music</key>
+    <string>Music</string>
+    <key>com.apple.news</key>
+    <string>News</string>
+    <key>com.apple.numbers</key>
+    <string>Numbers</string>
+    <key>com.apple.pages</key>
+    <string>Pages</string>
+    <key>com.apple.passbook</key>
+    <string>Wallet</string>
+    <key>com.apple.passwords</key>
+    <string>Passwords</string>
+    <key>com.apple.podcasts</key>
+    <string>Podcasts</string>
+    <key>com.apple.preferences</key>
+    <string>Settings</string>
+    <key>com.apple.preview</key>
+    <string>Preview</string>
+    <key>com.apple.reminders</key>
+    <string>Reminders</string>
+    <key>com.apple.shortcuts</key>
+    <string>Shortcuts</string>
+    <key>com.apple.stocks</key>
+    <string>Stocks</string>
+    <key>com.apple.tips</key>
+    <string>Tips</string>
+    <key>com.apple.translate</key>
+    <string>Translate</string>
+    <key>com.apple.tv</key>
+    <string>TV</string>
+    <key>com.apple.voicememos</key>
+    <string>Voice Memos</string>
+    <key>com.apple.weather</key>
+    <string>Weather</string>
+</dict>
+</plist>

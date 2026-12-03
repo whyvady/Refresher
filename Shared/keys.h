@@ -19,3 +19,4 @@
 #define RF_ICON_SIZE_DOCK_KEY @"iconSizeMatchDock"
 #define RF_ICON_SIZE_PORTRAIT_KEY @"iconSizePortrait"
 #define RF_ICON_SIZE_LANDSCAPE_KEY @"iconSizeLandscape"
+#define RF_DOCK_ENABLED_KEY @"showDock"

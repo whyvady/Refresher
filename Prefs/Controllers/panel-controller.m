@@ -6,15 +6,29 @@ static BOOL RFIsSwitch(PSSpecifier *specifier) {
     return value && CFGetTypeID((__bridge CFTypeRef)value) == CFBooleanGetTypeID();
 }
 
-static BOOL RFMasterIsOn(NSArray *specifiers, NSString *master) {
-    BOOL fallback = NO;
+static BOOL RFIsDependent(PSSpecifier *specifier) {
+    return [specifier propertyForKey:@"disabledWhenOn"] != nil || [specifier propertyForKey:@"enabledWhenOn"] != nil;
+}
+
+static BOOL RFRequirementMet(PSSpecifier *specifier) {
+    NSString *key = [specifier propertyForKey:@"enabledWhenOn"];
+    if (!key) return YES;
+    return RFBoolPreference(key, [[specifier propertyForKey:@"enabledWhenOnDefault"] boolValue]);
+}
+
+static BOOL RFSwitchIsOn(NSArray *specifiers, NSString *key) {
     for (PSSpecifier *specifier in specifiers) {
-        if ([[specifier propertyForKey:@"key"] isEqualToString:master]) {
-            fallback = [[specifier propertyForKey:@"default"] boolValue];
-            break;
-        }
+        if (![[specifier propertyForKey:@"key"] isEqualToString:key]) continue;
+        if (!RFRequirementMet(specifier)) return NO;
+        return RFBoolPreference(key, [[specifier propertyForKey:@"default"] boolValue]);
     }
-    return RFBoolPreference(master, fallback);
+    return RFBoolPreference(key, NO);
+}
+
+static BOOL RFSpecifierEnabled(NSArray *specifiers, PSSpecifier *specifier) {
+    if (!RFRequirementMet(specifier)) return NO;
+    NSString *master = [specifier propertyForKey:@"disabledWhenOn"];
+    return !master || !RFSwitchIsOn(specifiers, master);
 }
 
 @implementation RFPanelListController
@@ -26,9 +40,8 @@ static BOOL RFMasterIsOn(NSArray *specifiers, NSString *master) {
 - (NSArray *)buildSpecifiers {
     NSArray *specifiers = [super buildSpecifiers];
     for (PSSpecifier *specifier in specifiers) {
-        NSString *master = [specifier propertyForKey:@"disabledWhenOn"];
-        if (master) {
-            [specifier setProperty:@(!RFMasterIsOn(specifiers, master)) forKey:@"enabled"];
+        if (RFIsDependent(specifier)) {
+            [specifier setProperty:@(RFSpecifierEnabled(specifiers, specifier)) forKey:@"enabled"];
         }
     }
     return specifiers;
@@ -44,18 +57,18 @@ static BOOL RFMasterIsOn(NSArray *specifiers, NSString *master) {
 
 - (void)updateDependents {
     for (PSSpecifier *specifier in self.specifiers) {
-        NSString *master = [specifier propertyForKey:@"disabledWhenOn"];
-        if (!master) continue;
+        if (!RFIsDependent(specifier)) continue;
+        BOOL enabled = RFSpecifierEnabled(self.specifiers, specifier);
         NSString *key = [specifier propertyForKey:@"key"];
-        BOOL locked = RFMasterIsOn(self.specifiers, master);
-        if (key && RFIsSwitch(specifier) && locked && RFBoolPreference(key, NO)) {
+        BOOL fallback = [[specifier propertyForKey:@"default"] boolValue];
+        if (!enabled && key && RFIsSwitch(specifier) && RFBoolPreference(key, fallback)) {
             CFPreferencesSetAppValue((__bridge CFStringRef)key, kCFBooleanFalse, RF_PREFS_DOMAIN);
             CFPreferencesAppSynchronize(RF_PREFS_DOMAIN);
             RFPostReload();
             [self reloadSpecifier:specifier];
         }
-        if ([[specifier propertyForKey:@"enabled"] boolValue] == locked) {
-            [specifier setProperty:@(!locked) forKey:@"enabled"];
+        if ([[specifier propertyForKey:@"enabled"] boolValue] != enabled) {
+            [specifier setProperty:@(enabled) forKey:@"enabled"];
             [self reloadSpecifier:specifier];
         }
     }

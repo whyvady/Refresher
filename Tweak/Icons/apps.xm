@@ -11,21 +11,25 @@ static NSCache *RFAppsCache;
 static NSMutableDictionary *RFAppsNames;
 static NSString *RFAppsSignature;
 static __thread BOOL RFAppsIgnoreAlternative;
-static NSString *RFAppsDisplayName(NSString *bundleID, NSString *displayName) {
+static void RFAppsRemember(NSString *bundleID, SBIcon *icon) {
+    NSString *key = bundleID.lowercaseString;
     @synchronized (RFAppsNames) {
-        if (displayName.length) RFAppsNames[bundleID] = displayName;
-        return RFAppsNames[bundleID];
+        if (RFAppsNames[key]) return;
+    }
+    NSString *name = [icon displayName];
+    if (!name.length) return;
+    @synchronized (RFAppsNames) {
+        RFAppsNames[key] = name;
     }
 }
-static UIImage *RFAppsCompose(NSString *bundleID, NSString *displayName, CGSize size, CGFloat scale) {
+static UIImage *RFAppsCompose(NSString *bundleID, CGSize size, CGFloat scale) {
     if (!bundleID.length || size.width <= 0 || size.height <= 0) return nil;
-    NSString *name = RFAppsDisplayName(bundleID, displayName);
     NSString *alternative = RFAppsIgnoreAlternative ? nil : RFAlternativeIcon(bundleID);
     NSString *key = [NSString stringWithFormat:@"%@|%@|%@|%.0fx%.0f@%.0f",
                      RFIconTheme(), bundleID, alternative ?: @"", size.width, size.height, scale];
     id cached = [RFAppsCache objectForKey:key];
     if (cached) return cached == [NSNull null] ? nil : cached;
-    UIImage *source = RFIconSource(bundleID, name, alternative);
+    UIImage *source = RFIconSource(bundleID, alternative);
     UIImage *result = nil;
     if (source) {
         UIGraphicsBeginImageContextWithOptions(size, NO, scale);
@@ -34,18 +38,13 @@ static UIImage *RFAppsCompose(NSString *bundleID, NSString *displayName, CGSize 
         result = UIGraphicsGetImageFromCurrentImageContext();
         UIGraphicsEndImageContext();
     }
-    if (result) {
-        [RFAppsCache setObject:result forKey:key];
-    } else if (name.length) {
-        [RFAppsCache setObject:[NSNull null] forKey:key];
-    }
+    [RFAppsCache setObject:result ?: [NSNull null] forKey:key];
     return result;
 }
 static UIImage *RFAppsApply(SBIcon *icon, NSString *bundleID, UIImage *original) {
     if (!original || !bundleID.length) return original;
-    NSString *name = RFAppsDisplayName(bundleID, nil);
-    if (!name.length) name = [icon displayName];
-    return RFAppsCompose(bundleID, name, original.size, original.scale) ?: original;
+    RFAppsRemember(bundleID, icon);
+    return RFAppsCompose(bundleID, original.size, original.scale) ?: original;
 }
 UIImage *RFAppsDefaultIcon(id icon) {
     RFAppsIgnoreAlternative = YES;
@@ -57,15 +56,18 @@ NSArray *RFAppsOwnIconNames(id icon) {
     SBIcon *source = icon;
     NSString *bundleID = [source leafIdentifier];
     if (!bundleID.length) return @[];
-    NSString *name = RFAppsDisplayName(bundleID, [source displayName]);
-    for (NSString *candidate in RFIconCandidates(bundleID, name)) {
-        if (!candidate.length) continue;
-        if (RFIconImage(nil, RFIconVariantName(candidate, @"Light")) ||
-            RFIconImage(nil, RFIconVariantName(candidate, @"Dark"))) {
-            return @[candidate];
-        }
+    RFAppsRemember(bundleID, source);
+    NSString *identifier = bundleID.lowercaseString;
+    for (NSString *theme in @[@"Light", @"Dark"]) {
+        if (RFAppIconImage(RFIconVariantName(identifier, theme))) return @[identifier];
     }
     return @[];
+}
+NSString *RFAppsTitle(NSString *identifier) {
+    if (!identifier.length) return nil;
+    @synchronized (RFAppsNames) {
+        return RFAppsNames[identifier.lowercaseString];
+    }
 }
 void RFAppsRefresh(NSString *bundleID) {
     RFAppsSignature = RFAlternativeSignature();

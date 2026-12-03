@@ -8,6 +8,18 @@
     <array>
         <dict>
             <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>Show Dock</string>
+            <key>key</key>
+            <string>showDock</string>
+            <key>default</key>
+            <true/>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
             <string>PSLinkListCell</string>
             <key>detail</key>
             <string>PSListItemsController</string>
@@ -17,6 +29,10 @@
             <string>dockStyle</string>
             <key>default</key>
             <string>System</string>
+            <key>enabledWhenOn</key>
+            <string>showDock</string>
+            <key>enabledWhenOnDefault</key>
+            <true/>
             <key>validValues</key>
             <array>
                 <string>Default</string>
@@ -45,6 +61,10 @@
             <string>dockSuggestion</string>
             <key>default</key>
             <string>Show</string>
+            <key>enabledWhenOn</key>
+            <string>showDock</string>
+            <key>enabledWhenOnDefault</key>
+            <true/>
             <key>validValues</key>
             <array>
                 <string>Show</string>

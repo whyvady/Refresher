@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>title</key>
+    <string>Lock Screen</string>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>Enable</string>
+            <key>key</key>
+            <string>lockEnabled</string>
+            <key>default</key>
+            <false/>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>When Screen Is Off</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>Single Tap</string>
+            <key>key</key>
+            <string>lockSingleTap</string>
+            <key>default</key>
+            <string>Turn On Screen</string>
+            <key>enabledWhenOn</key>
+            <string>lockEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>validValues</key>
+            <array><string>None</string><string>Turn On Screen</string><string>Unlock Device</string><string>Show Control Center</string><string>Show Notification Center</string></array>
+            <key>validTitles</key>
+            <array><string>None</string><string>Turn On Screen</string><string>Unlock Device</string><string>Show Control Center</string><string>Show Notification Center</string></array>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>Double Tap</string>
+            <key>key</key>
+            <string>lockDoubleTap</string>
+            <key>default</key>
+            <string>Unlock Device</string>
+            <key>enabledWhenOn</key>
+            <string>lockEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>validValues</key>
+            <array><string>None</string><string>Turn On Screen</string><string>Unlock Device</string><string>Show Control Center</string><string>Show Notification Center</string></array>
+            <key>validTitles</key>
+            <array><string>None</string><string>Turn On Screen</string><string>Unlock Device</string><string>Show Control Center</string><string>Show Notification Center</string></array>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>Swipe Up</string>
+            <key>key</key>
+            <string>lockSwipeUp</string>
+            <key>default</key>
+            <string>Show Control Center</string>
+            <key>enabledWhenOn</key>
+            <string>lockEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>validValues</key>
+            <array><string>None</string><string>Turn On Screen</string><string>Unlock Device</string><string>Show Control Center</string><string>Show Notification Center</string></array>
+            <key>validTitles</key>
+            <array><string>None</string><string>Turn On Screen</string><string>Unlock Device</string><string>Show Control Center</string><string>Show Notification Center</string></array>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>Swipe Down</string>
+            <key>key</key>
+            <string>lockSwipeDown</string>
+            <key>default</key>
+            <string>Show Notification Center</string>
+            <key>enabledWhenOn</key>
+            <string>lockEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>validValues</key>
+            <array><string>None</string><string>Turn On Screen</string><string>Unlock Device</string><string>Show Control Center</string><string>Show Notification Center</string></array>
+            <key>validTitles</key>
+            <array><string>None</string><string>Turn On Screen</string><string>Unlock Device</string><string>Show Control Center</string><string>Show Notification Center</string></array>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>When Screen Is On</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>Double Tap Home Screen to Lock</string>
+            <key>key</key>
+            <string>lockDoubleTapHome</string>
+            <key>default</key>
+            <false/>
+            <key>enabledWhenOn</key>
+            <string>lockEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>Double Tap Lock Screen to Lock</string>
+            <key>key</key>
+            <string>lockDoubleTapLock</string>
+            <key>default</key>
+            <true/>
+            <key>enabledWhenOn</key>
+            <string>lockEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>Power</string>
+            <key>footerText</key>
+            <string>Touches with the screen off need the device to stay awake. A longer time uses more battery.</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>Idle After Sleep</string>
+            <key>key</key>
+            <string>lockIdle</string>
+            <key>default</key>
+            <integer>5</integer>
+            <key>enabledWhenOn</key>
+            <string>lockEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>validValues</key>
+            <array><integer>1</integer><integer>5</integer><integer>10</integer><integer>30</integer><integer>60</integer><integer>0</integer></array>
+            <key>validTitles</key>
+            <array><string>1 minute</string><string>5 minutes</string><string>10 minutes</string><string>30 minutes</string><string>1 hour</string><string>Never</string></array>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>Stay Awake While Charging</string>
+            <key>key</key>
+            <string>lockCharging</string>
+            <key>default</key>
+            <false/>
+            <key>enabledWhenOn</key>
+            <string>lockEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>Sleep Hours</string>
+            <key>footerText</key>
+            <string>The device is not kept awake during these hours.</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>Scheduled</string>
+            <key>key</key>
+            <string>lockSleepEnabled</string>
+            <key>default</key>
+            <false/>
+            <key>enabledWhenOn</key>
+            <string>lockEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>From</string>
+            <key>key</key>
+            <string>lockSleepFrom</string>
+            <key>default</key>
+            <integer>23</integer>
+            <key>enabledWhenOn</key>
+            <string>lockSleepEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>validValues</key>
+            <array><integer>0</integer><integer>1</integer><integer>2</integer><integer>3</integer><integer>4</integer><integer>5</integer><integer>6</integer><integer>7</integer><integer>8</integer><integer>9</integer><integer>10</integer><integer>11</integer><integer>12</integer><integer>13</integer><integer>14</integer><integer>15</integer><integer>16</integer><integer>17</integer><integer>18</integer><integer>19</integer><integer>20</integer><integer>21</integer><integer>22</integer><integer>23</integer></array>
+            <key>validTitles</key>
+            <array><string>00:00</string><string>01:00</string><string>02:00</string><string>03:00</string><string>04:00</string><string>05:00</string><string>06:00</string><string>07:00</string><string>08:00</string><string>09:00</string><string>10:00</string><string>11:00</string><string>12:00</string><string>13:00</string><string>14:00</string><string>15:00</string><string>16:00</string><string>17:00</string><string>18:00</string><string>19:00</string><string>20:00</string><string>21:00</string><string>22:00</string><string>23:00</string></array>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSLinkListCell</string>
+            <key>detail</key>
+            <string>PSListItemsController</string>
+            <key>label</key>
+            <string>To</string>
+            <key>key</key>
+            <string>lockSleepTo</string>
+            <key>default</key>
+            <integer>7</integer>
+            <key>enabledWhenOn</key>
+            <string>lockSleepEnabled</string>
+            <key>enabledWhenOnDefault</key>
+            <false/>
+            <key>validValues</key>
+            <array><integer>0</integer><integer>1</integer><integer>2</integer><integer>3</integer><integer>4</integer><integer>5</integer><integer>6</integer><integer>7</integer><integer>8</integer><integer>9</integer><integer>10</integer><integer>11</integer><integer>12</integer><integer>13</integer><integer>14</integer><integer>15</integer><integer>16</integer><integer>17</integer><integer>18</integer><integer>19</integer><integer>20</integer><integer>21</integer><integer>22</integer><integer>23</integer></array>
+            <key>validTitles</key>
+            <array><string>00:00</string><string>01:00</string><string>02:00</string><string>03:00</string><string>04:00</string><string>05:00</string><string>06:00</string><string>07:00</string><string>08:00</string><string>09:00</string><string>10:00</string><string>11:00</string><string>12:00</string><string>13:00</string><string>14:00</string><string>15:00</string><string>16:00</string><string>17:00</string><string>18:00</string><string>19:00</string><string>20:00</string><string>21:00</string><string>22:00</string><string>23:00</string></array>
+            <key>PostNotification</key>
+            <string>com.refresher.tweak/reload</string>
+        </dict>
+    </array>
+</dict>
+</plist>

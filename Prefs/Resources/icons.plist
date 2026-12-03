@@ -46,7 +46,7 @@
             <key>label</key>
             <string>Icon Size</string>
             <key>footerText</key>
-            <string>Match Dock uses the size of the icons in the Dock. Otherwise the sizes below are used for each orientation.</string>
+            <string>Match Dock uses the size of the icons in the Dock and is unavailable while the Dock is hidden. Otherwise the sizes below are used for each orientation.</string>
         </dict>
         <dict>
             <key>cell</key>
@@ -57,6 +57,10 @@
             <string>iconSizeMatchDock</string>
             <key>default</key>
             <false/>
+            <key>enabledWhenOn</key>
+            <string>showDock</string>
+            <key>enabledWhenOnDefault</key>
+            <true/>
             <key>PostNotification</key>
             <string>com.refresher.tweak/reload</string>
         </dict>

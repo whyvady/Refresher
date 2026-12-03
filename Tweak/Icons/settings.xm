@@ -6,17 +6,17 @@
 #import "icon-shape.h"
 #import "preferences.h"
 #import "shared.h"
-
 static const CGFloat RFSettingsMaxIconWidth = 40;
 static NSString *const RFSettingsCalendarBundle = @"com.apple.mobilecal";
 static NSCache *RFSettingsCache;
 static NSString *RFSettingsSignature;
-
 static NSDictionary *RFSettingsBundles(void) {
     static NSDictionary *bundles;
     static dispatch_once_t token;
     dispatch_once(&token, ^{
         bundles = @{
+            @"General": @"com.apple.Preferences",
+            @"ACCOUNTS_AND_PASSWORDS": @"com.apple.passwords",
             @"MAIL": @"com.apple.mobilemail",
             @"CONTACTS": @"com.apple.MobileAddressBook",
             @"CALENDAR": RFSettingsCalendarBundle,
@@ -34,56 +34,31 @@ static NSDictionary *RFSettingsBundles(void) {
     });
     return bundles;
 }
-
-static NSDictionary *RFSettingsNames(void) {
-    static NSDictionary *names;
-    static dispatch_once_t token;
-    dispatch_once(&token, ^{
-        names = @{
-            @"General": @"settings",
-            @"GAMECENTER": @"games",
-            @"STORE": @"app-store",
-            @"ACCOUNTS_AND_PASSWORDS": @"passwords"
-        };
-    });
-    return names;
-}
-
 static NSString *RFSettingsString(id value) {
     return [value isKindOfClass:[NSString class]] ? value : nil;
 }
-
 static NSString *RFSettingsBundleID(PSSpecifier *specifier) {
     NSString *bundleID = RFSettingsString([specifier propertyForKey:@"appIDForLazyIcon"]);
     if (!bundleID.length) bundleID = RFSettingsString([specifier propertyForKey:@"AppBundleID"]);
     if (!bundleID.length) bundleID = RFSettingsBundles()[specifier.identifier ?: @""];
     return bundleID;
 }
-
 static BOOL RFSettingsIsDynamicCalendar(NSString *bundleID, NSString *alternative) {
     return !alternative.length
         && [bundleID isEqualToString:RFSettingsCalendarBundle]
         && RFBoolPreference(@"customCalendar", YES);
 }
-
 static UIImage *RFSettingsSource(PSSpecifier *specifier, NSString *bundleID, NSString *alternative, UIImage *original) {
     if (RFSettingsIsDynamicCalendar(bundleID, alternative)) {
         UIImage *calendar = RFCalendarIcon(original.size, original.scale);
         if (calendar) return calendar;
     }
     if (bundleID.length) {
-        UIImage *image = RFIconSource(bundleID, specifier.name, alternative);
+        UIImage *image = RFIconSource(bundleID, alternative);
         if (image) return image;
     }
-    NSArray *names = @[RFIconSlug(specifier.name ?: @""), RFSettingsNames()[specifier.identifier ?: @""] ?: @""];
-    for (NSString *name in names) {
-        if (!name.length) continue;
-        UIImage *image = RFIconImage(nil, name);
-        if (image) return image;
-    }
-    return nil;
+    return RFSettingsIconImage(RFIconSlug(specifier.name ?: @""));
 }
-
 static UIImage *RFSettingsDraw(UIImage *source, CGSize size, CGFloat scale) {
     CGRect bounds = CGRectMake(0, 0, size.width, size.height);
     UIGraphicsBeginImageContextWithOptions(size, NO, scale);
@@ -94,7 +69,6 @@ static UIImage *RFSettingsDraw(UIImage *source, CGSize size, CGFloat scale) {
     UIGraphicsEndImageContext();
     return image;
 }
-
 static UIImage *RFSettingsReplacement(PSSpecifier *specifier, UIImage *original) {
     if (!specifier || !original) return nil;
     NSString *bundleID = RFSettingsBundleID(specifier);
@@ -110,7 +84,6 @@ static UIImage *RFSettingsReplacement(PSSpecifier *specifier, UIImage *original)
     [RFSettingsCache setObject:result ?: [NSNull null] forKey:key];
     return result;
 }
-
 static void RFSettingsApply(PSTableCell *cell) {
     UIImageView *view = cell.imageView;
     UIImage *original = view.image;
@@ -118,7 +91,6 @@ static void RFSettingsApply(PSTableCell *cell) {
     UIImage *replacement = RFSettingsReplacement(cell.specifier, original);
     if (replacement && view.image != replacement) view.image = replacement;
 }
-
 static void RFSettingsReloadCells(UIView *view) {
     if ([view isKindOfClass:NSClassFromString(@"PSTableCell")]) {
         PSTableCell *cell = (PSTableCell *)view;
@@ -128,30 +100,23 @@ static void RFSettingsReloadCells(UIView *view) {
     }
     for (UIView *subview in view.subviews) RFSettingsReloadCells(subview);
 }
-
 static NSString *RFSettingsCurrentSignature(void) {
     return [NSString stringWithFormat:@"%@|%@", RFIconTheme(), RFAlternativeSignature()];
 }
-
 %hook PSTableCell
-
 - (void)refreshCellContentsWithSpecifier:(PSSpecifier *)specifier {
     %orig;
     RFSettingsApply(self);
 }
-
 - (void)setIcon:(UIImage *)icon {
     %orig;
     RFSettingsApply(self);
 }
-
 - (void)layoutSubviews {
     %orig;
     RFSettingsApply(self);
 }
-
 %end
-
 %ctor {
     if (![NSBundle.mainBundle.bundleIdentifier isEqualToString:@"com.apple.Preferences"]) return;
     if (!NSClassFromString(@"PSTableCell")) return;
