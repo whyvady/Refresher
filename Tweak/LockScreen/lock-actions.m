@@ -5,7 +5,7 @@
 #import "lock-private.h"
 #import "shared.h"
 #import "trace.h"
-#define RF_LOCK_DISMISS_DELAY 0.05
+#define RF_LOCK_DISMISS_DELAY 0.12
 #define RF_LOCK_PASSCODE_DELAY 0.5
 #define RF_LOCK_VERIFY_DELAY 0.5
 #define RF_LOCK_RESTORE_DELAY 1.5
@@ -16,6 +16,8 @@
 #define RF_LOCK_BLANKED_NOTIFICATION "com.apple.springboard.hasBlankedScreen"
 static NSArray<UIWindow *> *RFLockHiddenWindows;
 static NSInteger RFLockPasscodeState = -1;
+static BOOL RFLockUnlockPending;
+static NSUInteger RFLockUnlockToken;
 id RFLockSharedObject(NSString *className) {
     Class cls = NSClassFromString(className);
     if (!cls || ![cls respondsToSelector:@selector(sharedInstance)]) return nil;
@@ -112,27 +114,36 @@ static void RFLockRequestUnlock(id<RFLockManager> manager) {
     [manager unlockUIFromSource:6 withOptions:nil];
     RFTrace("lock action unlock requested");
 }
+static void RFLockFinishUnlock(BOOL final) {
+    if (!RFLockUnlockPending) return;
+    id<RFLockManager> manager = RFLockSharedObject(@"SBLockScreenManager");
+    if (!RFLockIsLocked(manager)) {
+        if (!final) return;
+        RFLockUnlockPending = NO;
+        RFTrace("lock action unlock skipped, not locked");
+        RFLockShowSheet();
+        return;
+    }
+    RFLockUnlockPending = NO;
+    if (!RFLockDismissSheet(NO, NO)) RFTrace("lock action unlock sheet unavailable");
+    RFTrace("lock action unlock sheet dismissed (%s)", final ? "timer" : "event");
+    RFLockAfter(RF_LOCK_VERIFY_DELAY, ^{
+        BOOL locked = RFLockIsLocked(manager);
+        RFTrace("lock action unlock result locked=%d", locked);
+        RFLockShowSheet();
+        if (locked) RFLockRequestUnlock(manager);
+    });
+}
 static void RFLockUnlockByButton(void) {
     RFLockHideSheet();
     RFLockAfter(RF_LOCK_RESTORE_DELAY, ^{
         RFLockShowSheet();
     });
+    RFLockUnlockPending = YES;
+    NSUInteger token = ++RFLockUnlockToken;
     RFLockTurnOnScreen();
     RFLockAfter(RF_LOCK_DISMISS_DELAY, ^{
-        id<RFLockManager> manager = RFLockSharedObject(@"SBLockScreenManager");
-        if (!RFLockIsLocked(manager)) {
-            RFTrace("lock action unlock skipped, not locked");
-            RFLockShowSheet();
-            return;
-        }
-        if (!RFLockDismissSheet(NO, NO)) RFTrace("lock action unlock sheet unavailable");
-        RFTrace("lock action unlock sheet dismissed");
-        RFLockAfter(RF_LOCK_VERIFY_DELAY, ^{
-            BOOL locked = RFLockIsLocked(manager);
-            RFTrace("lock action unlock result locked=%d", locked);
-            RFLockShowSheet();
-            if (locked) RFLockRequestUnlock(manager);
-        });
+        if (token == RFLockUnlockToken) RFLockFinishUnlock(YES);
     });
 }
 static void RFLockUnlock(void) {
@@ -194,6 +205,12 @@ void RFLockDevice(void) {
 }
 __attribute__((constructor)) static void RFLockActionsInit(void) {
     if (!RFIsSpringBoard()) return;
+    int token = 0;
+    notify_register_dispatch(RF_LOCK_BLANKED_NOTIFICATION, &token, dispatch_get_main_queue(), ^(int value) {
+        uint64_t state = 0;
+        notify_get_state(value, &state);
+        if (state == 0) RFLockFinishUnlock(NO);
+    });
     RFLockAfter(RF_LOCK_PRIME_DELAY, ^{
         RFLockRefreshPasscode();
     });

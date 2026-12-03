@@ -13,7 +13,7 @@
 #define RF_TAP_DISTANCE 0.05
 #define RF_TAP_DURATION 0.4
 #define RF_TAP_INTERVAL 0.4
-#define RF_SINGLE_DELAY 0.45
+#define RF_SINGLE_DELAY 0.3
 #define RF_SWIPE_DISTANCE 0.12
 #define RF_SWIPE_DURATION 1.0
 #define RF_SWIPE_RATIO 1.5
@@ -219,6 +219,8 @@ static void RFLockHandle(void *target, void *refcon, void *service, RFHIDRef eve
     if (range != 0) {
         if (!RFLockTouching) {
             RFLockTouching = YES;
+            [RFLockSingleTimer invalidate];
+            RFLockSingleTimer = nil;
             RFLockStartX = x;
             RFLockStartY = y;
             RFLockStartTime = now;
